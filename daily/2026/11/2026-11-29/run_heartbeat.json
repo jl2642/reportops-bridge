@@ -48,6 +48,28 @@
         "verification": "OPENED_EXACT_DOCUMENT",
         "support": "MATERIAL",
         "source_group": "北京日报报业集团"
+      },
+      {
+        "url": "https://www.shana.ir/news/3317937/",
+        "title": "صنعت نفت با ۵ طرح تازه ظرفیت تولید گاز را افزایش داد",
+        "publisher": "Shana",
+        "published_at": "2026-11-28T16:53:00+03:30",
+        "published_utc": "2026-11-28T13:23:00Z",
+        "beijing_time": "2026-11-28T21:23:00+08:00",
+        "claim": "政府公布五项目启用，目标增加甜气日产能3200万立方米；未披露持续实产、出口增量。",
+        "verification": "OPENED_EXACT_DOCUMENT; publisher displayed short URL",
+        "substantive_update": null
+      },
+      {
+        "url": "https://finance.sina.com.cn/money/future/nyzx/2026-11-28/doc-inkahvme4818949.shtml",
+        "title": "生意社液化天然气11月28日均差为-249.30元/吨 由负向扩大转为缩小",
+        "publisher": "新浪财经",
+        "source_group": "生意社",
+        "published_at": "2026-11-28T18:12:00+08:00",
+        "published_utc": "2026-11-28T10:12:00Z",
+        "claim": "同一序列M10减M20为负249.30元/吨，负差收窄；不是实货交收价差。",
+        "verification": "OPENED_EXACT_DOCUMENT",
+        "substantive_update": null
       }
     ],
     "gaps": [
