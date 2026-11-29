@@ -1,8 +1,59 @@
 {
-  "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+  "status": "MANUAL_WORK_RESEARCH_IN_PROGRESS",
   "date": "2026-11-29",
   "window_start": "2026-11-28T10:00:00+08:00",
   "window_end": "2026-11-29T10:00:00+08:00",
   "started_at": "2026-11-29T10:16:40+08:00",
-  "queue_for_12_30_work": []
+  "queue_for_12_30_work": [],
+  "original_scheduled_run": {
+    "heartbeat": {
+      "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+      "date": "2026-11-29",
+      "window_start": "2026-11-28T10:00:00+08:00",
+      "window_end": "2026-11-29T10:00:00+08:00",
+      "started_at": "2026-11-29T10:16:40+08:00",
+      "queue_for_12_30_work": []
+    },
+    "blob_sha": "dcb5569f40a65932e3eb3f9c3382bf807e6eb43a",
+    "outcome": "FAILED_ZERO_CHECKPOINT",
+    "final_failed_heartbeat_written": false
+  },
+  "production_provenance": "MANUAL_WORK",
+  "work_started_at": "2026-11-29T03:06:28.920Z",
+  "work_quota_before": "UNKNOWN",
+  "research_checkpoint": {
+    "date": "2026-11-29",
+    "window_start": "2026-11-28T10:00:00+08:00",
+    "window_end": "2026-11-29T10:00:00+08:00",
+    "authority_version": 118,
+    "authority_sha256": "0af09558d522a5f213af1a4219dd1db1927e133022f1676564f75d957942bc28",
+    "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+    "channels_searched": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "verified_sources": [
+      {
+        "url": "https://news.bjd.com.cn/2026/11/28/12046731.shtml",
+        "title": "新增600万立方米日外输量，唐山液化天然气接收站保供北京再添“底气”",
+        "publisher": "北京日报客户端",
+        "host": "京报网",
+        "published_at": "2026-11-28T10:26:00+08:00",
+        "published_utc": "2026-11-28T02:26:00Z",
+        "substantive_update": null,
+        "claim": "11月28日报道11月26日唐山接收站最大日外输能力从4200万增至4800万立方米；区分额定能力与实际流量。",
+        "verification": "OPENED_EXACT_DOCUMENT",
+        "support": "MATERIAL",
+        "source_group": "北京日报报业集团"
+      }
+    ],
+    "gaps": [
+      "LPG现货价差",
+      "国际同交付期LNG价格",
+      "原油窗口内供给增量"
+    ]
+  }
 }
