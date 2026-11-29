@@ -1,10 +1,18 @@
 {
-  "status": "MANUAL_WORK_RESEARCH_IN_PROGRESS",
+  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
   "date": "2026-11-29",
   "window_start": "2026-11-28T10:00:00+08:00",
   "window_end": "2026-11-29T10:00:00+08:00",
   "started_at": "2026-11-29T10:16:40+08:00",
-  "queue_for_12_30_work": [],
+  "queue_for_12_30_work": [
+    {
+      "cycle": "DAILY",
+      "target_date": "2026-11-29",
+      "manifest_path": "daily/2026/11/2026-11-29/manifest.json",
+      "manifest_sha256": "41fa9b3263d554582c9c90409f460e782422e5f5f3d0767e095a4dad8997ba53",
+      "product_status": "PRODUCER_CANDIDATE_PENDING_WORK"
+    }
+  ],
   "original_scheduled_run": {
     "heartbeat": {
       "status": "RUN_STARTED_BEFORE_PREFLIGHT",
@@ -77,5 +85,163 @@
       "国际同交付期LNG价格",
       "原油窗口内供给增量"
     ]
-  }
+  },
+  "authority_file_id": "file_00000000f54881f6b244d92a1f28a7ef",
+  "authority_version": 118,
+  "authority_sha256": "0af09558d522a5f213af1a4219dd1db1927e133022f1676564f75d957942bc28",
+  "authority_pointer_sha256": "e3eb4aa7920b5eefe87afa60d7f51ee50c36e084f2d6c6638dd56b1c4975ad52",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "execution_mode": "MANUAL_WORK",
+  "target_date": "2026-11-29",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "post_run_self_audit_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_id_url_check": "3/3",
+  "source_matrix_status": "PASS",
+  "source_binding_status": "PASS",
+  "policy_drift_status": "PASS",
+  "source_url_count_distinct": 3,
+  "evidence_record_count": 3,
+  "ledger_column_count": 43,
+  "ledger_row_count": 3,
+  "cjk_characters_actual": 2570,
+  "signal_card_count": 3,
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "周五结算与会前谈判未取得当窗实质更新"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "缺少同组分丙丁烷配对及可执行交付价"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "无同月亚欧现货运费与实际新增出口量"
+    }
+  ],
+  "native_gate_execution": {
+    "policy": "PASS",
+    "identity": "PASS",
+    "evidence": "PASS",
+    "v4": "PASS",
+    "citation": "PASS",
+    "temporal": "PASS",
+    "content": "PASS",
+    "encoding": "PASS"
+  },
+  "completed_at": "2026-11-29T03:12:23.405Z",
+  "original_scheduled_run_status": "FAILED",
+  "scheduled_final_heartbeat_written": false,
+  "scheduled_run_id": "1af13138-0040-8327-ae57-ea9b232fd521",
+  "original_heartbeat_blob": "dcb5569f40a65932e3eb3f9c3382bf807e6eb43a",
+  "original_failure_stage": "PRE_RESEARCH_ZERO_CHECKPOINT",
+  "failure_stage": null,
+  "failure_reason": null,
+  "verified_sources": [
+    {
+      "url": "https://news.bjd.com.cn/2026/11/28/12046731.shtml",
+      "title": "新增600万立方米日外输量，唐山液化天然气接收站保供北京再添“底气”",
+      "publisher": "北京日报客户端",
+      "host": "京报网",
+      "published_at": "2026-11-28T10:26:00+08:00",
+      "published_utc": "2026-11-28T02:26:00Z",
+      "substantive_update": null,
+      "claim": "11月28日报道11月26日唐山接收站最大日外输能力从4200万增至4800万立方米；区分额定能力与实际流量。",
+      "verification": "OPENED_EXACT_DOCUMENT",
+      "support": "MATERIAL",
+      "source_group": "北京日报报业集团"
+    },
+    {
+      "url": "https://www.shana.ir/news/3317937/",
+      "title": "صنعت نفت با ۵ طرح تازه ظرفیت تولید گاز را افزایش داد",
+      "publisher": "Shana",
+      "published_at": "2026-11-28T16:53:00+03:30",
+      "published_utc": "2026-11-28T13:23:00Z",
+      "beijing_time": "2026-11-28T21:23:00+08:00",
+      "claim": "政府公布五项目启用，目标增加甜气日产能3200万立方米；未披露持续实产、出口增量。",
+      "verification": "OPENED_EXACT_DOCUMENT; publisher displayed short URL",
+      "substantive_update": null
+    },
+    {
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-11-28/doc-inkahvme4818949.shtml",
+      "title": "生意社液化天然气11月28日均差为-249.30元/吨 由负向扩大转为缩小",
+      "publisher": "新浪财经",
+      "source_group": "生意社",
+      "published_at": "2026-11-28T18:12:00+08:00",
+      "published_utc": "2026-11-28T10:12:00Z",
+      "claim": "同一序列M10减M20为负249.30元/吨，负差收窄；不是实货交收价差。",
+      "verification": "OPENED_EXACT_DOCUMENT",
+      "substantive_update": null
+    }
+  ],
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "candidate_files": [
+    {
+      "name": "public_core.md",
+      "bytes": 10530,
+      "sha256": "28e272b60cdc77c78388d9ea1765a0d073a0383a2fa3f0afd196e4c4f2b41e85",
+      "git_blob_sha": "510b92dab850839bb26f8182fe2cb67b124ec641"
+    },
+    {
+      "name": "evidence.json",
+      "bytes": 5958,
+      "sha256": "384028ef05116fa59e1db0b40ebcd4e347e3318e6d8134baf6572402c7d52469",
+      "git_blob_sha": "9419497f00dacaf2b4abfb0d9944063291151620"
+    },
+    {
+      "name": "evidence_ledger_v2_2026-11-29.csv",
+      "bytes": 2993,
+      "sha256": "c29c5fab9a83400f500c0c856b94c9d86ece121b0086c9a9e76a092e04caa140",
+      "git_blob_sha": "3b325176a18265fe9ed63a242a1fad9609a45fd4"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 5163,
+      "sha256": "41fa9b3263d554582c9c90409f460e782422e5f5f3d0767e095a4dad8997ba53",
+      "git_blob_sha": "c3e6a5049b1bc87f48094ed4f490051ac426a174"
+    }
+  ],
+  "files": {
+    "public_core.md": {
+      "sha256": "28e272b60cdc77c78388d9ea1765a0d073a0383a2fa3f0afd196e4c4f2b41e85",
+      "blob": "510b92dab850839bb26f8182fe2cb67b124ec641"
+    },
+    "evidence.json": {
+      "sha256": "384028ef05116fa59e1db0b40ebcd4e347e3318e6d8134baf6572402c7d52469",
+      "blob": "9419497f00dacaf2b4abfb0d9944063291151620"
+    },
+    "evidence_ledger_v2_2026-11-29.csv": {
+      "sha256": "c29c5fab9a83400f500c0c856b94c9d86ece121b0086c9a9e76a092e04caa140",
+      "blob": "3b325176a18265fe9ed63a242a1fad9609a45fd4"
+    },
+    "manifest.json": {
+      "sha256": "41fa9b3263d554582c9c90409f460e782422e5f5f3d0767e095a4dad8997ba53",
+      "blob": "c3e6a5049b1bc87f48094ed4f490051ac426a174"
+    }
+  },
+  "candidate_files_sha256": {
+    "public_core.md": "28e272b60cdc77c78388d9ea1765a0d073a0383a2fa3f0afd196e4c4f2b41e85",
+    "evidence.json": "384028ef05116fa59e1db0b40ebcd4e347e3318e6d8134baf6572402c7d52469",
+    "evidence_ledger_v2_2026-11-29.csv": "c29c5fab9a83400f500c0c856b94c9d86ece121b0086c9a9e76a092e04caa140",
+    "manifest.json": "41fa9b3263d554582c9c90409f460e782422e5f5f3d0767e095a4dad8997ba53"
+  },
+  "candidate_readback_status": "PASS_4_OF_4_RAW_BYTES",
+  "manual_recovery_status": "CANDIDATE_PENDING_WORK",
+  "research_recovery_method": "MANUAL_WORK_FROM_ZERO_ONE_TIME_AUTHORIZED",
+  "research_rounds": 2,
+  "work_quota_after": "UNKNOWN",
+  "work_quota_consumed": "UNKNOWN",
+  "formal_promotion_performed": false,
+  "site_publication_performed": false,
+  "p2_status": "NOT_RUN"
 }
