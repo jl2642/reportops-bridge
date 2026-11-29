@@ -94,7 +94,7 @@
   "scheduled_date": "2026-11-29",
   "target_date": "2026-11-29",
   "current_day_status": "FORMAL_PROMOTED__SITE_PUBLISHED_VERIFIED",
-  "formal_status": "FORMAL_PROMOTED_DAILY_2026_11_28",
+  "formal_status": "FORMAL_PROMOTED_DAILY_2026_11_29",
   "public_daily_2026_10_14_download_sha256": "7198e935f91376c06aad940c241be3066617a338a4e6977e3edacd42295927fd",
   "public_weekly_2026_w41_download_sha256": "cc05e865be0ca86e17d9ca1c83a5f5a77d67b9f176a8058edf5482921f911fc0",
   "products_preflighted": [
@@ -168,7 +168,7 @@
     }
   },
   "current_pointer_sha256": "36b50823473c3a2966e11978ddfb90d3f262051bcbd29a3159d601a4da4a23bc",
-  "package_status": "FORMAL_CURRENT_2026_11_27",
+  "package_status": "FORMAL_CURRENT_2026_11_29",
   "site_status": "PUBLISHED_VERIFIED",
   "w43_work_preflight": {
     "chat_final_assets_readback": "PASS_11_OF_11",
@@ -3293,5 +3293,18 @@
     "remote_provenance": "PRIOR_WORK_VERIFIED_NOT_INDEPENDENTLY_REPEATED",
     "full_library_mirror_readback": "PASS_15_OF_15_EXACT_V117_BYTES"
   },
-  "public_daily_2026_11_29_download_sha256": "37b14ddb8a7a01144e1a3939411289ab1aaa24fbc79ae37fa66c9a34ceba19b8"
+  "public_daily_2026_11_29_download_sha256": "37b14ddb8a7a01144e1a3939411289ab1aaa24fbc79ae37fa66c9a34ceba19b8",
+  "post_commit_reconciliation_20261129": {
+    "authority_version": 119,
+    "authority_file_id": "file_00000000b41c81f5af1725cfd3af1c37",
+    "authority_sha256": "7827016e016485765ebfdcbf68ec9b3a4c0be2a72a72d6bc7667aa16be02e2af",
+    "pointer_sha256": "36b50823473c3a2966e11978ddfb90d3f262051bcbd29a3159d601a4da4a23bc",
+    "site_version": 130,
+    "site_status": "PUBLISHED_VERIFIED_PER_EXISTING_WORK_RECEIPT",
+    "remote_zip_sha256": "37b14ddb8a7a01144e1a3939411289ab1aaa24fbc79ae37fa66c9a34ceba19b8",
+    "producer_manifest_unchanged": true,
+    "original_scheduled_failure_preserved": true,
+    "natural_run_acceptance": "0/7",
+    "remote_provenance": "PRIOR_WORK_VERIFIED_NOT_INDEPENDENTLY_REPEATED"
+  }
 }
