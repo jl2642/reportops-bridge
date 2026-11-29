@@ -4,15 +4,7 @@
   "window_start": "2026-11-28T10:00:00+08:00",
   "window_end": "2026-11-29T10:00:00+08:00",
   "started_at": "2026-11-29T10:16:40+08:00",
-  "queue_for_12_30_work": [
-    {
-      "cycle": "DAILY",
-      "target_date": "2026-11-29",
-      "manifest_path": "daily/2026/11/2026-11-29/manifest.json",
-      "manifest_sha256": "41fa9b3263d554582c9c90409f460e782422e5f5f3d0767e095a4dad8997ba53",
-      "product_status": "PRODUCER_CANDIDATE_PENDING_WORK"
-    }
-  ],
+  "queue_for_12_30_work": [],
   "original_scheduled_run": {
     "heartbeat": {
       "status": "RUN_STARTED_BEFORE_PREFLIGHT",
@@ -94,7 +86,7 @@
   "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
   "execution_mode": "MANUAL_WORK",
   "target_date": "2026-11-29",
-  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_status": "FORMAL_PROMOTED",
   "post_run_self_audit_status": "PASS",
   "producer_self_audit_status": "PASS",
   "evidence_claim_role_status": "PASS",
@@ -243,5 +235,18 @@
   "work_quota_consumed": "UNKNOWN",
   "formal_promotion_performed": false,
   "site_publication_performed": false,
-  "p2_status": "NOT_RUN"
+  "p2_status": "NOT_RUN",
+  "formal_release_reconciliation": {
+    "authority_version": 119,
+    "authority_file_id": "file_00000000b41c81f5af1725cfd3af1c37",
+    "authority_sha256": "7827016e016485765ebfdcbf68ec9b3a4c0be2a72a72d6bc7667aa16be02e2af",
+    "pointer_sha256": "36b50823473c3a2966e11978ddfb90d3f262051bcbd29a3159d601a4da4a23bc",
+    "site_version": 130,
+    "site_status": "PUBLISHED_VERIFIED_PER_EXISTING_WORK_RECEIPT",
+    "remote_zip_sha256": "37b14ddb8a7a01144e1a3939411289ab1aaa24fbc79ae37fa66c9a34ceba19b8",
+    "producer_manifest_unchanged": true,
+    "original_scheduled_failure_preserved": true,
+    "natural_run_acceptance": "0/7",
+    "remote_provenance": "PRIOR_WORK_VERIFIED_NOT_INDEPENDENTLY_REPEATED"
+  }
 }
