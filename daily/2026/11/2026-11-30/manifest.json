@@ -1,0 +1,142 @@
+{
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "target_date": "2026-11-30",
+  "window_start": "2026-11-29T10:00:00+08:00",
+  "window_end": "2026-11-30T10:00:00+08:00",
+  "scheduled_for": "10:15 Asia/Shanghai",
+  "execution_mode": "MANUAL_CHAT",
+  "original_scheduled_run_status": "FAILED",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "cjk_characters_actual": 2786,
+  "signal_card_cjk_actual": [
+    458,
+    493,
+    472
+  ],
+  "signal_card_count": 3,
+  "evidence_record_count": 3,
+  "source_url_count_distinct": 3,
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "source_identity_gate_status": "PASS_V2",
+  "inline_citation_gate_status": "PASS",
+  "inline_clickable_evidence_count": 19,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "signal_priority_ranking": [
+    "原油配额政策",
+    "欧洲储气缓冲",
+    "运输保险成本"
+  ],
+  "source_binding_id_url_check": "3/3",
+  "window_status": "PASS_FOR_3_UNIQUE_IN_WINDOW_SOURCE_DOCUMENTS",
+  "window_eligible_unique_source_count": 3,
+  "window_eligible_evidence_record_count": 3,
+  "ledger_column_count": 43,
+  "ledger_row_count": 3,
+  "unverified_source_count": 0,
+  "guessed_url_count": 0,
+  "unverified_external_source_count": 0,
+  "authority_version": 119,
+  "producer_authority_version": 119,
+  "authority_sha256": "7827016e016485765ebfdcbf68ec9b3a4c0be2a72a72d6bc7667aa16be02e2af",
+  "producer_authority_sha256": "7827016e016485765ebfdcbf68ec9b3a4c0be2a72a72d6bc7667aa16be02e2af",
+  "authority_file_id": "file_00000000b41c81f5af1725cfd3af1c37",
+  "authority_pointer_sha256": "36b50823473c3a2966e11978ddfb90d3f262051bcbd29a3159d601a4da4a23bc",
+  "candidate_files_sha256": {
+    "public_core.md": "6dacd214944ae9b04d009ad9f2971f3ced311468d870b16a7953faffe584328f",
+    "evidence.json": "73693f87a7c73e2fc836e1fbfa5cfcca34daa00088bf07875fda2c636b8ecf2f",
+    "evidence_ledger_v2_2026-11-30.csv": "d2af0d69a05028b4a585ed39ec962c4549f61bfa5c51a6b610c522cb238a174c"
+  },
+  "warnings": [
+    "ORIGINAL_SCHEDULED_RUN_FAILED",
+    "SINGLE_SOURCE_MATERIAL_ONLY"
+  ],
+  "source_gaps": [
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "未取得当窗可复核国内厂站成交及新保供增量；唐山转载时间早于窗口。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "未取得同交付条件丙丁烷配对；页面实际日期不符。"
+    },
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "无当窗新结算及独立核实实际增减产。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "缺同交付期亚欧可执行报价及直接GIE原始序列；动态进气页面修订时点不明。"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "运输声明不提供可执行运费与保险报价；未取得其他项目新增。"
+    }
+  ],
+  "native_gate_execution": {
+    "policy": "PASS",
+    "identity": "PASS",
+    "evidence": "PASS",
+    "v4": "PASS",
+    "citation": "PASS",
+    "temporal": "PASS",
+    "content": "PASS",
+    "encoding": "PASS"
+  },
+  "legacy_evidence_truthfulness_status": "NOT_APPLICABLE_PUBLIC_V4",
+  "product_v3_gate_status": "NOT_APPLICABLE_PUBLIC_V4",
+  "encoding_integrity_status": "PASS_PUBLIC_V4_FILES",
+  "unsupported_core_claims": 0,
+  "unsupported_core_claims_provenance": {
+    "method": "PRODUCER_CLAIM_GROUPED_EVIDENCE_V2",
+    "core_claim_ids": [],
+    "evidence_records": 3,
+    "unique_claim_ids": 3,
+    "native_evidence_blocking": 0,
+    "ledger_sha256": "d2af0d69a05028b4a585ed39ec962c4549f61bfa5c51a6b610c522cb238a174c",
+    "body_sha256": "6dacd214944ae9b04d009ad9f2971f3ced311468d870b16a7953faffe584328f"
+  },
+  "manual_recovery_status": "CANDIDATE_PENDING_WORK",
+  "completed_at": "2026-11-30T02:42:17.384598+00:00",
+  "next_work_action": "Consume exact candidate under pinned Authority; apply existing Consumer and formal gates.",
+  "executive_cjk_actual": 198,
+  "key_signal_cjk_actual": 1432,
+  "china_chain_cjk_actual": 180,
+  "global_energy_cjk_actual": 143,
+  "industry_operator_cjk_actual": 177,
+  "exact_v4_machine_structure_status": "PASS",
+  "strict_v2_ledger_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "evidence_status": "PASS",
+  "policy_drift_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "post_run_self_audit_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_matrix_status": "PASS",
+  "source_binding_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "canonical_mutation_performed": false,
+  "site_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "work_may_rewrite": false,
+  "consumer_status": "NOT_RUN__WORK_NATIVE_CONSUMER_REQUIRED",
+  "reader_status": "NOT_RUN__WORK_NATIVE_CONSUMER_REQUIRED",
+  "lineage_status": "NOT_RUN__WORK_NATIVE_CONSUMER_REQUIRED",
+  "p8g_status": "NOT_RUN__WORK_NATIVE_CONSUMER_REQUIRED"
+}
