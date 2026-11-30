@@ -1,10 +1,18 @@
 {
-  "status": "RESEARCH_IN_PROGRESS",
+  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
   "date": "2026-11-30",
   "window_start": "2026-11-29T10:00:00+08:00",
   "window_end": "2026-11-30T10:00:00+08:00",
   "started_at": "2026-11-30T02:13:57.224Z",
-  "queue_for_12_30_work": [],
+  "queue_for_12_30_work": [
+    {
+      "cycle": "DAILY",
+      "target_date": "2026-11-30",
+      "manifest_path": "daily/2026/11/2026-11-30/manifest.json",
+      "manifest_sha256": "02915182f07312cdb79d8bea5073ce8c795992f3a6736cf2f086efc2c1ccd135",
+      "product_status": "PRODUCER_CANDIDATE_PENDING_WORK"
+    }
+  ],
   "original_scheduled_run": {
     "heartbeat": {
       "status": "RUN_STARTED_BEFORE_PREFLIGHT",
@@ -106,5 +114,178 @@
         "reason": "运输声明不提供可执行运费与保险报价；未取得其他项目新增。"
       }
     ]
-  }
+  },
+  "production_provenance": "RUN_NOW_INLINE_INTERACTIVE",
+  "authority_file_id": "file_00000000b41c81f5af1725cfd3af1c37",
+  "authority_version": 119,
+  "authority_sha256": "7827016e016485765ebfdcbf68ec9b3a4c0be2a72a72d6bc7667aa16be02e2af",
+  "authority_pointer_sha256": "36b50823473c3a2966e11978ddfb90d3f262051bcbd29a3159d601a4da4a23bc",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "target_date": "2026-11-30",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "post_run_self_audit_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_id_url_check": "3/3",
+  "source_matrix_status": "PASS",
+  "source_binding_status": "PASS",
+  "policy_drift_status": "PASS",
+  "source_url_count_distinct": 3,
+  "evidence_record_count": 3,
+  "ledger_column_count": 43,
+  "ledger_row_count": 3,
+  "cjk_characters_actual": 2786,
+  "signal_card_count": 3,
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "source_gaps": [
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "未取得当窗可复核国内厂站成交及新保供增量；唐山转载时间早于窗口。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "未取得同交付条件丙丁烷配对；页面实际日期不符。"
+    },
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "无当窗新结算及独立核实实际增减产。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "缺同交付期亚欧可执行报价及直接GIE原始序列；动态进气页面修订时点不明。"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "运输声明不提供可执行运费与保险报价；未取得其他项目新增。"
+    }
+  ],
+  "native_gate_execution": {
+    "policy": "PASS",
+    "identity": "PASS",
+    "evidence": "PASS",
+    "v4": "PASS",
+    "citation": "PASS",
+    "temporal": "PASS",
+    "content": "PASS",
+    "encoding": "PASS"
+  },
+  "completed_at": "2026-11-30T02:43:37Z",
+  "original_scheduled_run_status": "FAILED",
+  "scheduled_final_heartbeat_written": false,
+  "scheduled_run_id": "0ccddfce-bb24-832e-8f71-8c8227de69ec",
+  "original_heartbeat_blob": "faa34823697c712ac65c550f5515c4a2520039f6",
+  "original_failure_stage": "PRE_RESEARCH_CHECKPOINT_ZERO",
+  "failure_stage": null,
+  "failure_reason": null,
+  "verified_sources": [
+    {
+      "id": "E01",
+      "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+      "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
+      "publisher": "Reuters",
+      "publication_time": "2026-11-29T08:28:25+00:00",
+      "beijing_time": "2026-11-29T16:28:25+08:00",
+      "claim": "路透社报道会议延后决定后续产量目标，现行目标暂未调整。",
+      "support_excerpt": "会议延后以产能评估确定后续产量目标的决定；报道引述代表称一季度目标维持。",
+      "boundary": "媒体报道及代表口径，非正式逐国新配额或已实现增减产。",
+      "notes": "首发时点来自搜索结果UTC元数据；11月29日9:57 EST StreetInsider同署名全文确认同一主张当窗可见。原文最后更新时间未显示；不采用无法验证的后来新增事实。",
+      "verification": "OPENED_EXACT_DOCUMENT",
+      "support": "MATERIAL"
+    },
+    {
+      "id": "E02",
+      "url": "https://tass.com/economy/2226561",
+      "title": "Europe spent 10 bln cubic meters of gas over heating season’s month",
+      "publisher": "TASS",
+      "publication_time": "2026-11-29T08:14:19+00:00",
+      "beijing_time": "2026-11-29T16:14:19+08:00",
+      "claim": "塔斯社援引GIE数据称欧洲地下储气设施11月27日库存率65.97%，上年同期76.4%。",
+      "support_excerpt": "报道称11月27日储气比例65.97%，去年同期76.4%。",
+      "boundary": "媒体引用和计算的GIE数据，未独立重建原始序列；不代表当日实时库存或确定断供。",
+      "notes": "精确原文已打开；Situation Monitor TASS RSS同文显示2026-11-29T08:14:19Z，点击原文核实；未显示独立更新时间。",
+      "verification": "OPENED_EXACT_DOCUMENT",
+      "support": "MATERIAL"
+    },
+    {
+      "id": "E03",
+      "url": "https://apnews.com/article/opec-oil-production-iran-russia-2027-e5c80bd54ebd8c28e051ccdc209a0baa",
+      "title": "Major oil exporters warn of ongoing threats to global energy supplies",
+      "publisher": "Associated Press",
+      "publication_time": "2026-11-29T19:52:03+00:00",
+      "beijing_time": "2026-11-30T03:52:03+08:00",
+      "claim": "美联社报道七个产油国在会议声明中强调能源运输中断及高运费和保险成本风险。",
+      "support_excerpt": "报道引述七国对能源流通中断、航运与保险费用的担忧。",
+      "boundary": "成员国公开声明，非独立实测运价、保险报价或新增实物损失。",
+      "notes": "搜索结果UTC元数据19:52:03；ABC News同一AP署名全文显示11月29日14:52，主张一致；原文跳转到当前精确文档，标题更新；未显示独立实质更新时间。",
+      "verification": "CANONICAL_REDIRECT_CONFIRMED",
+      "support": "MATERIAL"
+    }
+  ],
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "candidate_files": [
+    {
+      "name": "public_core.md",
+      "bytes": 11797,
+      "sha256": "6dacd214944ae9b04d009ad9f2971f3ced311468d870b16a7953faffe584328f",
+      "git_blob_sha": "7af935f77df796eb9dbc785f1f3d54ed70167f1c"
+    },
+    {
+      "name": "evidence.json",
+      "bytes": 6569,
+      "sha256": "73693f87a7c73e2fc836e1fbfa5cfcca34daa00088bf07875fda2c636b8ecf2f",
+      "git_blob_sha": "b0a535858a180aae8d7ca1fa35a6e7b3f9c309ae"
+    },
+    {
+      "name": "evidence_ledger_v2_2026-11-30.csv",
+      "bytes": 3542,
+      "sha256": "d2af0d69a05028b4a585ed39ec962c4549f61bfa5c51a6b610c522cb238a174c",
+      "git_blob_sha": "542b70449aabeabe5bcab10e6469af007cce16a8"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 5552,
+      "sha256": "02915182f07312cdb79d8bea5073ce8c795992f3a6736cf2f086efc2c1ccd135",
+      "git_blob_sha": "b27ec427eb2e42dc832697ea0ce849a0502b6baf"
+    }
+  ],
+  "files": {
+    "public_core.md": {
+      "sha256": "6dacd214944ae9b04d009ad9f2971f3ced311468d870b16a7953faffe584328f",
+      "blob": "7af935f77df796eb9dbc785f1f3d54ed70167f1c"
+    },
+    "evidence.json": {
+      "sha256": "73693f87a7c73e2fc836e1fbfa5cfcca34daa00088bf07875fda2c636b8ecf2f",
+      "blob": "b0a535858a180aae8d7ca1fa35a6e7b3f9c309ae"
+    },
+    "evidence_ledger_v2_2026-11-30.csv": {
+      "sha256": "d2af0d69a05028b4a585ed39ec962c4549f61bfa5c51a6b610c522cb238a174c",
+      "blob": "542b70449aabeabe5bcab10e6469af007cce16a8"
+    },
+    "manifest.json": {
+      "sha256": "02915182f07312cdb79d8bea5073ce8c795992f3a6736cf2f086efc2c1ccd135",
+      "blob": "b27ec427eb2e42dc832697ea0ce849a0502b6baf"
+    }
+  },
+  "candidate_files_sha256": {
+    "public_core.md": "6dacd214944ae9b04d009ad9f2971f3ced311468d870b16a7953faffe584328f",
+    "evidence.json": "73693f87a7c73e2fc836e1fbfa5cfcca34daa00088bf07875fda2c636b8ecf2f",
+    "evidence_ledger_v2_2026-11-30.csv": "d2af0d69a05028b4a585ed39ec962c4549f61bfa5c51a6b610c522cb238a174c",
+    "manifest.json": "02915182f07312cdb79d8bea5073ce8c795992f3a6736cf2f086efc2c1ccd135"
+  },
+  "candidate_readback_status": "PASS_4_OF_4_RAW_BYTES",
+  "manual_recovery_status": "CANDIDATE_PENDING_WORK",
+  "research_recovery_method": "RUN_NOW_INLINE_INTERACTIVE_CHAT_ONE_TIME",
+  "research_rounds": 2,
+  "formal_promotion_performed": false,
+  "site_publication_performed": false,
+  "p2_status": "NOT_RUN"
 }
