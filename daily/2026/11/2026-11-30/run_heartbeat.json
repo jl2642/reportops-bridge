@@ -1,8 +1,56 @@
 {
-  "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+  "status": "RESEARCH_IN_PROGRESS",
   "date": "2026-11-30",
   "window_start": "2026-11-29T10:00:00+08:00",
   "window_end": "2026-11-30T10:00:00+08:00",
   "started_at": "2026-11-30T02:13:57.224Z",
-  "queue_for_12_30_work": []
+  "queue_for_12_30_work": [],
+  "original_scheduled_run": {
+    "heartbeat": {
+      "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+      "date": "2026-11-30",
+      "window_start": "2026-11-29T10:00:00+08:00",
+      "window_end": "2026-11-30T10:00:00+08:00",
+      "started_at": "2026-11-30T02:13:57.224Z",
+      "queue_for_12_30_work": []
+    },
+    "blob_sha": "faa34823697c712ac65c550f5515c4a2520039f6",
+    "outcome": "FAILED_ZERO_CHECKPOINT",
+    "run_id": "0ccddfce-bb24-832e-8f71-8c8227de69ec",
+    "final_failed_heartbeat_written": false
+  },
+  "execution_mode": "MANUAL_CHAT",
+  "recovery_method": "RUN_NOW_INLINE_INTERACTIVE",
+  "research_checkpoint": {
+    "date": "2026-11-30",
+    "window_start": "2026-11-29T10:00:00+08:00",
+    "window_end": "2026-11-30T10:00:00+08:00",
+    "authority_version": 119,
+    "authority_sha256": "7827016e016485765ebfdcbf68ec9b3a4c0be2a72a72d6bc7667aa16be02e2af",
+    "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+    "channels_searched": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "verified_sources": [
+      {
+        "url": "https://www.streetinsider.com/Reuters/OPEC%2B%2Bfails%2Bto%2Bmake%2Bprogress%2Bon%2Bkey%2B2027%2Bdecisions%2Bas%C2%A0rifts%2Bemerge/27409686.html",
+        "publisher": "Reuters",
+        "host": "StreetInsider",
+        "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
+        "published_at": "2026-11-29T09:57:00-05:00",
+        "claim": "会议推迟以产能评估确定后续产量目标的决定，报道引述代表称现行目标延续至2027年一季度；非已公布逐国配额。",
+        "support": "MATERIAL",
+        "verification": "OPENED_EXACT_DOCUMENT",
+        "substantive_update": null
+      }
+    ],
+    "gaps": [
+      "其他通道待原文核验",
+      "AP原文时间需复核"
+    ]
+  }
 }
