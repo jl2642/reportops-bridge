@@ -1,5 +1,5 @@
 {
-  "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+  "status": "RESEARCH_IN_PROGRESS",
   "date": "2026-12-01",
   "window_start": "2026-11-30T10:00:00+08:00",
   "window_end": "2026-12-01T10:00:00+08:00",
@@ -17,5 +17,35 @@
     "create_file": "NOT_RUN",
     "outcome": "FAILED_ZERO_CHECKPOINT"
   },
-  "queue_for_12_30_work": []
+  "queue_for_12_30_work": [],
+  "research_checkpoint": {
+    "date": "2026-12-01",
+    "window_start": "2026-11-30T10:00:00+08:00",
+    "window_end": "2026-12-01T10:00:00+08:00",
+    "authority_version": 120,
+    "authority_sha256": "d01879d7dbebccc3fac8a9b9ae838e1c4877f8004d941c5ed305abc3bdef9392",
+    "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+    "channels_searched": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "verified_sources": [
+      {
+        "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html",
+        "title": "Eni, YPF and XRG announce the Final Investment Decision for Argentina LNG",
+        "publisher": "Eni",
+        "publication_time": "2026-11-30T15:00:00+01:00",
+        "claim": "三方宣布阿根廷LNG已作出FID，初期规划1200万吨/年，计划2030年首次供气。",
+        "support": "DIRECT",
+        "boundary": "企业正式宣布及计划，不是已投产或融资全额交割。",
+        "verification": "OPENED_EXACT_DOCUMENT"
+      }
+    ],
+    "gaps": [
+      "其他来源正在核验时点与支持边界"
+    ]
+  }
 }
