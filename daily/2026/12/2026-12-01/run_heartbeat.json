@@ -1,0 +1,21 @@
+{
+  "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+  "date": "2026-12-01",
+  "window_start": "2026-11-30T10:00:00+08:00",
+  "window_end": "2026-12-01T10:00:00+08:00",
+  "execution_mode": "MANUAL_CHAT",
+  "original_scheduled_run_status": "FAILED",
+  "original_scheduled_run": {
+    "run_id": "48f6aadd-7e54-8332-8026-d1c02688ec1f",
+    "scheduled_for": "2026-12-01T02:15:00Z",
+    "started_at": "2026-12-01T02:11:52.535747Z",
+    "completed_at": "2026-12-01T02:12:06.655031Z",
+    "platform_status": "completed",
+    "failure_stage": "HEARTBEAT_INITIALIZATION",
+    "heartbeat_exists": false,
+    "original_query": "HTTP 404",
+    "create_file": "NOT_RUN",
+    "outcome": "FAILED_ZERO_CHECKPOINT"
+  },
+  "queue_for_12_30_work": []
+}
