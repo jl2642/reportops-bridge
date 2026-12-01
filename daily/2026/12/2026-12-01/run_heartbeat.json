@@ -17,15 +17,7 @@
     "create_file": "NOT_RUN",
     "outcome": "FAILED_ZERO_CHECKPOINT"
   },
-  "queue_for_12_30_work": [
-    {
-      "cycle": "DAILY",
-      "target_date": "2026-12-01",
-      "manifest_path": "daily/2026/12/2026-12-01/manifest.json",
-      "manifest_sha256": "edf534fd23fa74eebdb8afa55afb3cb0e63bd5183ca7ebed686236082d6b0e41",
-      "product_status": "PRODUCER_CANDIDATE_PENDING_WORK"
-    }
-  ],
+  "queue_for_12_30_work": [],
   "research_checkpoint": {
     "date": "2026-12-01",
     "window_start": "2026-11-30T10:00:00+08:00",
@@ -291,7 +283,7 @@
   "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
   "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
   "target_date": "2026-12-01",
-  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_status": "FORMAL_PROMOTED",
   "post_run_self_audit_status": "PASS",
   "producer_self_audit_status": "PASS",
   "evidence_claim_role_status": "PASS",
@@ -624,7 +616,23 @@
   "manual_recovery_status": "CANDIDATE_PENDING_WORK",
   "research_recovery_method": "INTERACTIVE_CHAT",
   "research_rounds": 2,
-  "formal_promotion_performed": false,
-  "site_publication_performed": false,
-  "p2_status": "NOT_RUN"
+  "formal_promotion_performed": true,
+  "site_publication_performed": true,
+  "p2_status": "NOT_RUN",
+  "formal_release_reconciliation": {
+    "target_date": "2026-12-01",
+    "authority_version": 121,
+    "authority_file_id": "file_000000004aa081f5bd64dfffbc3cc5ea",
+    "authority_sha256": "8b6260bb3b2fe9c0103e11e4ce9ddce40accc21e1e74a7b6c517b1f7d9106224",
+    "pointer_sha256": "c3766650b449d194ff1f3859cb51430696ccf9f6e4fe937638670f3d9a4c4d69",
+    "site_version": 132,
+    "site_deployment_id": "appgdep_6b0e525699dc8191885c418118c2edb8",
+    "remote_zip_sha256": "9cae4d1de760436e40eec8cbc26f5355322804cf911554c048f86bfc17365e8f",
+    "formal_status": "FORMAL_PROMOTED",
+    "site_status": "SITE_PUBLISHED",
+    "frozen_heartbeat_blob": "8f343486c6ca8f480f9a95bd0b20960c338fd85b",
+    "weekly_current": "2026-W47",
+    "weekly_candidate": "2026-W48",
+    "weekly_status": "BLOCKED_PRODUCT_LOCAL__VISUAL_NOT_RUN"
+  }
 }
