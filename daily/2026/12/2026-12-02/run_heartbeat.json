@@ -4,5 +4,245 @@
   "window_start": "2026-12-01T10:00:00+08:00",
   "window_end": "2026-12-02T10:00:00+08:00",
   "started_at": "2026-12-02T02:16:16.979Z",
-  "queue_for_12_30_work": []
+  "queue_for_12_30_work": [],
+  "execution_mode": "MANUAL_CHAT_RECOVERY_CHECKPOINT_ONLY",
+  "original_scheduled_run_status": "FAILED",
+  "original_scheduled_run": {
+    "blob_sha": "1bec6f84a961359f2df6fd0a252eb7aa866ffef7",
+    "heartbeat": {
+      "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+      "date": "2026-12-02",
+      "window_start": "2026-12-01T10:00:00+08:00",
+      "window_end": "2026-12-02T10:00:00+08:00",
+      "started_at": "2026-12-02T02:16:16.979Z",
+      "queue_for_12_30_work": []
+    },
+    "reported_failure_stage": "C_CHANNEL_SOURCE_VERIFICATION",
+    "reported_result": "P1 0/4; no final heartbeat; no persisted checkpoint",
+    "reported_by": "user_supplied_scheduled_run_receipt"
+  },
+  "authority_version": 126,
+  "authority_file_id": "file_0000000073e081fd857f8eb4fe59aec2",
+  "authority_sha256": "9f26bd307505f3080b09983fc2b413b400a89b19f94ce2b766d6e547b12a2246",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "research_checkpoint": {
+    "date": "2026-12-02",
+    "window_start": "2026-12-01T10:00:00+08:00",
+    "window_end": "2026-12-02T10:00:00+08:00",
+    "authority_version": 126,
+    "authority_sha256": "9f26bd307505f3080b09983fc2b413b400a89b19f94ce2b766d6e547b12a2246",
+    "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+    "channels_searched": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "status": "UNACCEPTED_RESEARCH_CHECKPOINT",
+    "verified_sources": [
+      {
+        "channel": "C",
+        "title": "How soaring diesel prices have raised costs across the US oil patch",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/business/energy/how-soaring-diesel-prices-have-raised-costs-across-us-oil-patch-2026-12-01/",
+        "publication_time": "2026-12-01T11:03:03Z",
+        "beijing_time": "2026-12-01T19:03:03+08:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "claim": "Reuters援引Enverus分析师称，美国陆上油井平均投产成本约930万美元，一年前约880万美元；报道指出柴油成本挤压利润。",
+        "support_excerpt": "报道明确列示930万美元及880万美元，统计为平均估计。",
+        "boundary": "非全行业审计值、非当日成本变化；不从个案推导全国供应量。",
+        "time_notes": "Reuters原页独立修改时间未显示；同稿MarketScreener页面明确首发06:04 EST、修改06:17 EST（北京时间19:04、19:17），所用成本数字一致。",
+        "corroboration_url": "https://ca.marketscreener.com/news/how-soaring-diesel-prices-have-raised-costs-across-the-us-oil-patch-ce7851dfdd8bf123",
+        "ownership_group": "Reuters",
+        "support": "DIRECT",
+        "canonical_url": "https://www.reuters.com/business/energy/how-soaring-diesel-prices-have-raised-costs-across-us-oil-patch-2026-12-01/",
+        "claim_role": "MATERIAL",
+        "url_verified_date": "2026-12-02",
+        "source_identity_receipt": {
+          "verification_method": "OPENED_EXACT_DOCUMENT",
+          "observed_url": "https://www.reuters.com/business/energy/how-soaring-diesel-prices-have-raised-costs-across-us-oil-patch-2026-12-01/",
+          "canonical_url": "https://www.reuters.com/business/energy/how-soaring-diesel-prices-have-raised-costs-across-us-oil-patch-2026-12-01/",
+          "observed_title": "How soaring diesel prices have raised costs across the US oil patch",
+          "observed_publisher": "Reuters",
+          "title_match_status": "EXACT",
+          "verified_at": "2026-12-02T02:29:49Z"
+        },
+        "checkpoint_only": true
+      },
+      {
+        "channel": "A",
+        "title": "[LNG日评]：国产资源销售受阻 销售价格仍有下行预期（20261201）",
+        "publisher": "隆众资讯",
+        "url": "https://nenghua.mysteel.com/a/26120117/70A20E387C063930.html",
+        "publication_time": "2026-12-01T17:37:00+08:00",
+        "beijing_time": "2026-12-01T17:37:00+08:00",
+        "verification_method": "SEARCH_RESULT_OBSERVED",
+        "claim": "隆众资讯12月1日日评摘要列示全国LNG接货均价6956元/吨，较上一工作日下调65元/吨。",
+        "support_excerpt": "搜索结果可见17:37、隆众资讯署名、6956及下调65。",
+        "boundary": "原页访问411；只用摘要可见均价，非实际单笔成交或库存数据。",
+        "time_notes": "中文站点当地时间按北京时间解释；摘要未显示独立修改时点。",
+        "ownership_group": "隆众资讯",
+        "support": "PARTIAL",
+        "price_value": 6956,
+        "price_currency": "CNY",
+        "price_unit": "元/吨",
+        "price_basis": "AVERAGE",
+        "price_geography": "全国LNG接货均价",
+        "price_observation_time": "2026-12-01",
+        "canonical_url": "https://nenghua.mysteel.com/a/26120117/70A20E387C063930.html",
+        "claim_role": "MATERIAL",
+        "url_verified_date": "2026-12-02",
+        "source_identity_receipt": {
+          "verification_method": "SEARCH_RESULT_OBSERVED",
+          "observed_url": "https://nenghua.mysteel.com/a/26120117/70A20E387C063930.html",
+          "canonical_url": "https://nenghua.mysteel.com/a/26120117/70A20E387C063930.html",
+          "observed_title": "[LNG日评]：国产资源销售受阻 销售价格仍有下行预期（20261201）",
+          "observed_publisher": "隆众资讯",
+          "title_match_status": "EXACT",
+          "verified_at": "2026-12-02T02:29:49Z"
+        },
+        "checkpoint_only": true
+      },
+      {
+        "channel": "B",
+        "title": "[液化气]：华南液化气市场午间评述（20261201）",
+        "publisher": "隆众资讯",
+        "url": "https://www.oilchem.net/26-1201-13-b1dcfb42af41efdc.html",
+        "publication_time": "2026-12-01T13:40:00+08:00",
+        "beijing_time": "2026-12-01T13:40:00+08:00",
+        "verification_method": "SEARCH_RESULT_OBSERVED",
+        "claim": "隆众资讯华南液化气午评摘要显示国产气主流7550至7700元/吨，进口气主流成交7580至8100元/吨，普遍上涨至少200元/吨。",
+        "support_excerpt": "精确搜索摘要可见发布时间13:40、国产及进口价格区间。",
+        "boundary": "原页411；华南午间区域口径，非纯丙烷、非全国平均或进口CFR。",
+        "time_notes": "中文站点当地时间按北京时间解释。",
+        "ownership_group": "隆众资讯",
+        "support": "PARTIAL",
+        "price_range": {
+          "currency": "CNY",
+          "unit": "元/吨",
+          "geography": "华南民用液化气市场",
+          "basis": "区域主流成交/报价区间",
+          "observation_date": "2026-12-01",
+          "domestic": [
+            7550,
+            7700
+          ],
+          "imported": [
+            7580,
+            8100
+          ]
+        },
+        "canonical_url": "https://www.oilchem.net/26-1201-13-b1dcfb42af41efdc.html",
+        "claim_role": "MATERIAL",
+        "url_verified_date": "2026-12-02",
+        "source_identity_receipt": {
+          "verification_method": "SEARCH_RESULT_OBSERVED",
+          "observed_url": "https://www.oilchem.net/26-1201-13-b1dcfb42af41efdc.html",
+          "canonical_url": "https://www.oilchem.net/26-1201-13-b1dcfb42af41efdc.html",
+          "observed_title": "[液化气]：华南液化气市场午间评述（20261201）",
+          "observed_publisher": "隆众资讯",
+          "title_match_status": "EXACT",
+          "verified_at": "2026-12-02T02:29:49Z"
+        },
+        "checkpoint_only": true
+      },
+      {
+        "channel": "E",
+        "title": "US Department of Energy approves additional LNG exports from Cheniere Texas plant",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/business/energy/us-department-energy-approves-additional-lng-exports-cheniere-texas-plant-2026-12-01/",
+        "publication_time": "2026-12-01T16:25:43Z",
+        "beijing_time": "2026-12-02T00:25:43+08:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "claim": "DOE批准Corpus Christi LNG新增出口许可上限0.69 Bcf/d，许可量增幅15.45%。",
+        "support_excerpt": "Reuters及DOE公告明确新增许可量和百分比。",
+        "boundary": "批准上限，不等于实际新增装船量，DOE原文仅日期。",
+        "time_notes": "Reuters原文16:25 UTC；Investing.com转载页面11:31 AM首发、04:49 PM更新，页面未明示时区，按EST解释在窗口内但需最终核定。DOE原文日期为12月1日，缺精确时分，仅作原始事实核对。",
+        "corroboration_url": "https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng",
+        "reprint_url": "https://www.investing.com/news/stock-market-news/us-department-of-energy-approves-additional-lng-exports-from-cheniere-texas-plant-5059223",
+        "ownership_group": "Reuters",
+        "support": "DIRECT",
+        "canonical_url": "https://www.reuters.com/business/energy/us-department-energy-approves-additional-lng-exports-cheniere-texas-plant-2026-12-01/",
+        "claim_role": "MATERIAL",
+        "url_verified_date": "2026-12-02",
+        "source_identity_receipt": {
+          "verification_method": "OPENED_EXACT_DOCUMENT",
+          "observed_url": "https://www.reuters.com/business/energy/us-department-energy-approves-additional-lng-exports-cheniere-texas-plant-2026-12-01/",
+          "canonical_url": "https://www.reuters.com/business/energy/us-department-energy-approves-additional-lng-exports-cheniere-texas-plant-2026-12-01/",
+          "observed_title": "US Department of Energy approves additional LNG exports from Cheniere Texas plant",
+          "observed_publisher": "Reuters",
+          "title_match_status": "EXACT",
+          "verified_at": "2026-12-02T02:29:49Z"
+        },
+        "checkpoint_only": true
+      }
+    ],
+    "pending_sources": [
+      {
+        "channel": "D",
+        "title": "US LNG exports reach record as Europe draws cargoes from Asia",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/legal/litigation/us-lng-exports-reach-record-europe-draws-cargoes-asia-2026-12-01/",
+        "publication_time": "2026-12-01T17:12:55Z",
+        "beijing_time": "2026-12-02T01:12:55+08:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "claim": "Reuters援引LSEG初步数据：11月美国LNG出口1206万吨，欧洲933万吨，亚洲146万吨。",
+        "support_excerpt": "原文列出11月出口量及地区分布，欧洲约占77%。",
+        "boundary": "月度初步船舶追踪数据；非当日现货成交、不是最终海关数据。",
+        "time_notes": "原页显示17:12 UTC，未独立展示修改时间；BOE Report同稿列出相同数字及12月1日11:11，未明示时区，不能作为独立时间或来源证明；需按正式合同最终判定。",
+        "corroboration_url": "https://boereport.com/2026/12/01/us-lng-exports-reach-record-as-europe-draws-cargoes-from-asia/amp/",
+        "ownership_group": "Reuters",
+        "support": "DIRECT",
+        "qualification": "TIME_UPDATE_PENDING",
+        "canonical_url": "https://www.reuters.com/legal/litigation/us-lng-exports-reach-record-europe-draws-cargoes-asia-2026-12-01/",
+        "claim_role": "MATERIAL",
+        "url_verified_date": "2026-12-02",
+        "source_identity_receipt": {
+          "verification_method": "OPENED_EXACT_DOCUMENT",
+          "observed_url": "https://www.reuters.com/legal/litigation/us-lng-exports-reach-record-europe-draws-cargoes-asia-2026-12-01/",
+          "canonical_url": "https://www.reuters.com/legal/litigation/us-lng-exports-reach-record-europe-draws-cargoes-asia-2026-12-01/",
+          "observed_title": "US LNG exports reach record as Europe draws cargoes from Asia",
+          "observed_publisher": "Reuters",
+          "title_match_status": "EXACT",
+          "verified_at": "2026-12-02T02:29:49Z"
+        },
+        "checkpoint_only": true
+      }
+    ],
+    "gaps": [
+      {
+        "channel": "A",
+        "status": "DATA_GAP",
+        "reason": "原页411，缺同口径独立指数及真实成交库存"
+      },
+      {
+        "channel": "B",
+        "status": "DATA_GAP",
+        "reason": "原页411，缺组分及船期匹配的CFR/运费/丙烯净回值"
+      },
+      {
+        "channel": "C",
+        "status": "DATA_GAP",
+        "reason": "缺当窗同一合约结算价格与独立实物供应数据"
+      },
+      {
+        "channel": "D",
+        "status": "DATA_GAP",
+        "reason": "原始修改时间及同月实时价差待核；初步船舶数据不能替代最终统计"
+      },
+      {
+        "channel": "E",
+        "status": "DATA_GAP",
+        "reason": "许可量并非实际装船，需确认实际新增出口和原料气"
+      }
+    ],
+    "source_exclusions": [
+      {
+        "reason": "Reuters 12月2日02:21 UTC油价稿晚于02:00 UTC窗口截止",
+        "url": "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/"
+      }
+    ]
+  }
 }
