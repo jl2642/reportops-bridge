@@ -1,11 +1,19 @@
 {
-  "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
   "date": "2026-12-02",
   "window_start": "2026-12-01T10:00:00+08:00",
   "window_end": "2026-12-02T10:00:00+08:00",
   "started_at": "2026-12-02T02:16:16.979Z",
-  "queue_for_12_30_work": [],
-  "execution_mode": "MANUAL_CHAT_RECOVERY_CHECKPOINT_ONLY",
+  "queue_for_12_30_work": [
+    {
+      "cycle": "DAILY",
+      "target_date": "2026-12-02",
+      "manifest_path": "daily/2026/12/2026-12-02/manifest.json",
+      "manifest_sha256": "f5af83ae1ac552597de8fa48aef46b4b6623e5a3e901f200a2e498b6d4cdc780",
+      "product_status": "PRODUCER_CANDIDATE_PENDING_WORK"
+    }
+  ],
+  "execution_mode": "MANUAL_CHAT",
   "original_scheduled_run_status": "FAILED",
   "original_scheduled_run": {
     "blob_sha": "1bec6f84a961359f2df6fd0a252eb7aa866ffef7",
@@ -243,6 +251,352 @@
         "reason": "Reuters 12月2日02:21 UTC油价稿晚于02:00 UTC窗口截止",
         "url": "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/"
       }
-    ]
-  }
+    ],
+    "original_checkpoint_preserved": true,
+    "checkpoint_disposition": "SUPERSEDED_BY_ACCEPTED_P1",
+    "final_source_count": 5,
+    "excluded_pending_source": "US LNG November export preliminary data; independent update time not verified",
+    "accepted_candidate_manifest_sha256": "f5af83ae1ac552597de8fa48aef46b4b6623e5a3e901f200a2e498b6d4cdc780"
+  },
+  "production_provenance": "INTERACTIVE_CHAT_RECOVERY",
+  "authority_pointer_sha256": "969ddbf60e4da1e3350b9a1b69ea56943970f1c18810e3ee47318e1c1ffebd95",
+  "target_date": "2026-12-02",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "post_run_self_audit_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_id_url_check": "5/5",
+  "source_matrix_status": "PASS",
+  "source_binding_status": "PASS",
+  "policy_drift_status": "PASS",
+  "source_url_count_distinct": 5,
+  "evidence_record_count": 5,
+  "ledger_column_count": 43,
+  "ledger_row_count": 5,
+  "cjk_characters_actual": 2932,
+  "signal_card_count": 4,
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "source_gaps": [
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "缺全文样本、独立同口径接货指数、实际地区成交和库存数据。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "缺纯组分同船期CFR报价、运费及下游净回值。"
+    },
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "缺同一合约原油结算及实物供应，柴油成本仅为报道所引估计。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "缺精确同月JKM和TTF报价、实际运费；美国LNG月度初步出口稿独立更新时间未核定，不纳入正文。"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "缺许可对应的实际新增进气和装船量。"
+    }
+  ],
+  "native_gate_execution": {
+    "policy": "PASS",
+    "identity": "PASS",
+    "evidence": "PASS",
+    "v4": "PASS",
+    "citation": "PASS",
+    "temporal": "PASS",
+    "content": "PASS",
+    "encoding": "PASS"
+  },
+  "completed_at": "2026-12-02T02:41:51.129624+00:00",
+  "scheduled_final_heartbeat_written": false,
+  "original_failure_stage": "C_CHANNEL_SOURCE_VERIFICATION",
+  "original_heartbeat_blob": "1bec6f84a961359f2df6fd0a252eb7aa866ffef7",
+  "original_heartbeat_absence_verified": false,
+  "failure_stage": null,
+  "failure_reason": null,
+  "verified_sources": [
+    {
+      "id": "E01",
+      "claim_id": "D20261202-C001",
+      "claim_type": "PRICE",
+      "claim_role": "MATERIAL",
+      "publisher": "Oilprice.com",
+      "source_publisher": "Oilprice.com",
+      "title": "TTF Falls to $91 as Spot LNG Arbitrage Favors Europe Over Asia",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/TTF-Falls-to-91-as-Spot-LNG-Arbitrage-Favors-Europe-Over-Asia.html",
+      "canonical_url": "https://oilprice.com/Latest-Energy-News/World-News/TTF-Falls-to-91-as-Spot-LNG-Arbitrage-Favors-Europe-Over-Asia.html",
+      "publication_time": "2026-12-01T07:30:00-06:00",
+      "beijing_time": "2026-12-01T21:30:00+08:00",
+      "source_type": "ORIGINAL_MEDIA",
+      "source_tier": "T2_PROFESSIONAL",
+      "independence_group": "Oilprice.com",
+      "cross_check_required": false,
+      "cross_check_group": "",
+      "usage_policy": "PRIMARY",
+      "confidence": "MEDIUM",
+      "claim": "Oilprice.com报道12月1日欧洲TTF近月期货早盘报83.38欧元/兆瓦时，较前一观察下跌2.1%。",
+      "support_excerpt": "报道列明TTF近月早盘83.38欧元/兆瓦时及跌幅2.1%。",
+      "boundary": "媒体所报盘中报价，不是收盘结算或亚洲到岸现货成交。",
+      "notes": "原文署名Tsvetana Paraskova，12月1日07:30 CST；未显示独立更新时点，不使用网页动态行情组件。",
+      "url_identity_status": "PASS",
+      "url_verified_date": "2026-12-02",
+      "source_identity_receipt": {
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "observed_url": "https://oilprice.com/Latest-Energy-News/World-News/TTF-Falls-to-91-as-Spot-LNG-Arbitrage-Favors-Europe-Over-Asia.html",
+        "canonical_url": "https://oilprice.com/Latest-Energy-News/World-News/TTF-Falls-to-91-as-Spot-LNG-Arbitrage-Favors-Europe-Over-Asia.html",
+        "observed_title": "TTF Falls to $91 as Spot LNG Arbitrage Favors Europe Over Asia",
+        "observed_publisher": "Oilprice.com",
+        "title_match_status": "EXACT",
+        "verified_at": "2026-12-02T02:37:16.085349+00:00"
+      },
+      "support": "DIRECT",
+      "proxy_disclosure": "NOT_A_PROXY",
+      "data_period_end": "2026-12-01",
+      "price_value": 83.38,
+      "price_unit": "EUR/MWh",
+      "price_currency": "EUR",
+      "price_geography": "欧洲TTF近月期货",
+      "price_basis": "LIVE",
+      "price_observation_time": "2026-12-01"
+    },
+    {
+      "id": "E02",
+      "claim_id": "D20261202-C002",
+      "claim_type": "MARKET_DATA",
+      "claim_role": "MATERIAL",
+      "publisher": "MarketScreener",
+      "source_publisher": "MarketScreener",
+      "title": "How soaring diesel prices have raised costs across the US oil patch",
+      "url": "https://ca.marketscreener.com/news/how-soaring-diesel-prices-have-raised-costs-across-the-us-oil-patch-ce7851dfdd8bf123",
+      "canonical_url": "https://ca.marketscreener.com/news/how-soaring-diesel-prices-have-raised-costs-across-the-us-oil-patch-ce7851dfdd8bf123",
+      "publication_time": "2026-12-01T06:04:00-05:00",
+      "beijing_time": "2026-12-01T19:04:00+08:00",
+      "source_type": "REPRINT",
+      "source_tier": "T3_TRACEABLE_SECONDARY",
+      "independence_group": "Reuters",
+      "cross_check_required": false,
+      "cross_check_group": "",
+      "usage_policy": "PRIMARY",
+      "confidence": "MEDIUM",
+      "claim": "MarketScreener刊载Reuters援引Enverus估计，美国陆上油井平均投产成本约930万美元，一年前约880万美元。",
+      "support_excerpt": "转载原文列出930万美元及880万美元两项平均估计。",
+      "boundary": "行业估计而非审计成本，非当日新增成本或实际产量变化。",
+      "notes": "Reuters原文11:03 UTC已打开；同稿转载明确06:04 EST首发、06:17 EST修改，均在窗口内，选取该有明确修改时间版本；同集团不计独立来源。原文：https://www.reuters.com/business/energy/how-soaring-diesel-prices-have-raised-costs-across-us-oil-patch-2026-12-01/",
+      "url_identity_status": "PASS",
+      "url_verified_date": "2026-12-02",
+      "source_identity_receipt": {
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "observed_url": "https://ca.marketscreener.com/news/how-soaring-diesel-prices-have-raised-costs-across-the-us-oil-patch-ce7851dfdd8bf123",
+        "canonical_url": "https://ca.marketscreener.com/news/how-soaring-diesel-prices-have-raised-costs-across-the-us-oil-patch-ce7851dfdd8bf123",
+        "observed_title": "How soaring diesel prices have raised costs across the US oil patch",
+        "observed_publisher": "MarketScreener",
+        "title_match_status": "EXACT",
+        "verified_at": "2026-12-02T02:37:16.085349+00:00"
+      },
+      "support": "DIRECT",
+      "proxy_disclosure": "NOT_A_PROXY",
+      "data_period_end": "2026-12-01"
+    },
+    {
+      "id": "E03",
+      "claim_id": "D20261202-C003",
+      "claim_type": "PRICE",
+      "claim_role": "MATERIAL",
+      "publisher": "隆众资讯",
+      "source_publisher": "隆众资讯",
+      "title": "[LNG日评]：国产资源销售受阻 销售价格仍有下行预期（20261201）",
+      "url": "https://nenghua.mysteel.com/a/26120117/70A20E387C063930.html",
+      "canonical_url": "https://nenghua.mysteel.com/a/26120117/70A20E387C063930.html",
+      "publication_time": "2026-12-01T17:37:00+08:00",
+      "beijing_time": "2026-12-01T17:37:00+08:00",
+      "source_type": "PROFESSIONAL_DATA",
+      "source_tier": "T2_PROFESSIONAL",
+      "independence_group": "隆众资讯",
+      "cross_check_required": false,
+      "cross_check_group": "",
+      "usage_policy": "PRIMARY",
+      "confidence": "MEDIUM",
+      "claim": "隆众资讯12月1日摘要列示全国LNG接货均价6956元/吨，较上一工作日下降65元/吨。",
+      "support_excerpt": "精确搜索摘要显示日期、17:37、来源及6956和下调65。",
+      "boundary": "原页访问411，仅限搜索摘要可见数字；全国接货均价非个别厂站成交。",
+      "notes": "中文当地时间按北京时间解释；未获原页完整样本和更新时点。",
+      "url_identity_status": "PASS",
+      "url_verified_date": "2026-12-02",
+      "source_identity_receipt": {
+        "verification_method": "SEARCH_RESULT_OBSERVED",
+        "observed_url": "https://nenghua.mysteel.com/a/26120117/70A20E387C063930.html",
+        "canonical_url": "https://nenghua.mysteel.com/a/26120117/70A20E387C063930.html",
+        "observed_title": "[LNG日评]：国产资源销售受阻 销售价格仍有下行预期（20261201）",
+        "observed_publisher": "隆众资讯",
+        "title_match_status": "EXACT",
+        "verified_at": "2026-12-02T02:37:16.085349+00:00"
+      },
+      "support": "PARTIAL",
+      "proxy_disclosure": "NOT_A_PROXY",
+      "data_period_end": "2026-12-01",
+      "price_value": 6956,
+      "price_unit": "元/吨",
+      "price_currency": "CNY",
+      "price_geography": "中国全国LNG接货均价",
+      "price_basis": "AVERAGE",
+      "price_observation_time": "2026-12-01"
+    },
+    {
+      "id": "E04",
+      "claim_id": "D20261202-C004",
+      "claim_type": "MARKET_DATA",
+      "claim_role": "MATERIAL",
+      "publisher": "隆众资讯",
+      "source_publisher": "隆众资讯",
+      "title": "[液化气]：华南液化气市场午间评述（20261201）",
+      "url": "https://www.oilchem.net/26-1201-13-b1dcfb42af41efdc.html",
+      "canonical_url": "https://www.oilchem.net/26-1201-13-b1dcfb42af41efdc.html",
+      "publication_time": "2026-12-01T13:40:00+08:00",
+      "beijing_time": "2026-12-01T13:40:00+08:00",
+      "source_type": "PROFESSIONAL_DATA",
+      "source_tier": "T2_PROFESSIONAL",
+      "independence_group": "隆众资讯",
+      "cross_check_required": false,
+      "cross_check_group": "",
+      "usage_policy": "PRIMARY",
+      "confidence": "MEDIUM",
+      "claim": "隆众资讯华南液化气午评摘要显示进口气主流成交区间7580至8100元/吨。",
+      "support_excerpt": "摘要明确13:40、进口气主流成交7580至8100元/吨。",
+      "boundary": "区域午间市场区间，非进口CFR、纯丙烷或全国均价。原页411。",
+      "notes": "精确搜索结果，中文当地时间按北京时间解释；区间不转换为单点价格。；数值为区间7580—8100，非单点，price_value留空，区间见Evidence JSON。",
+      "url_identity_status": "PASS",
+      "url_verified_date": "2026-12-02",
+      "source_identity_receipt": {
+        "verification_method": "SEARCH_RESULT_OBSERVED",
+        "observed_url": "https://www.oilchem.net/26-1201-13-b1dcfb42af41efdc.html",
+        "canonical_url": "https://www.oilchem.net/26-1201-13-b1dcfb42af41efdc.html",
+        "observed_title": "[液化气]：华南液化气市场午间评述（20261201）",
+        "observed_publisher": "隆众资讯",
+        "title_match_status": "EXACT",
+        "verified_at": "2026-12-02T02:37:16.085349+00:00"
+      },
+      "support": "PARTIAL",
+      "proxy_disclosure": "NOT_A_PROXY",
+      "data_period_end": "2026-12-01",
+      "price_unit": "元/吨",
+      "price_currency": "CNY",
+      "price_geography": "中国华南液化气进口气午间主流成交区间",
+      "price_basis": "ASSESSED",
+      "price_observation_time": "2026-12-01",
+      "price_range": {
+        "low": 7580,
+        "high": 8100,
+        "unit": "元/吨",
+        "currency": "CNY",
+        "basis": "ASSESSED",
+        "observation_date": "2026-12-01",
+        "geography": "中国华南液化气进口气午间主流成交区间"
+      }
+    },
+    {
+      "id": "E05",
+      "claim_id": "D20261202-C005",
+      "claim_type": "POLICY",
+      "claim_role": "MATERIAL",
+      "publisher": "Reuters",
+      "source_publisher": "Reuters",
+      "title": "US Department of Energy approves additional LNG exports from Cheniere Texas plant",
+      "url": "https://www.reuters.com/business/energy/us-department-energy-approves-additional-lng-exports-cheniere-texas-plant-2026-12-01/",
+      "canonical_url": "https://www.reuters.com/business/energy/us-department-energy-approves-additional-lng-exports-cheniere-texas-plant-2026-12-01/",
+      "publication_time": "2026-12-01T16:25:43+00:00",
+      "beijing_time": "2026-12-02T00:25:43+08:00",
+      "source_type": "WIRE",
+      "source_tier": "T2_PROFESSIONAL",
+      "independence_group": "Reuters",
+      "cross_check_required": false,
+      "cross_check_group": "",
+      "usage_policy": "PRIMARY",
+      "confidence": "MEDIUM",
+      "claim": "Reuters报道DOE批准Corpus Christi LNG新增出口许可上限0.69 Bcf/d，许可量提高15.45%。",
+      "support_excerpt": "Reuters原文列明0.69 Bcf/d及15.45%，DOE公告一致。",
+      "boundary": "行政许可上限，并非当日实际增加的出口装船或进气量。",
+      "notes": "DOE原文仅显示日期12月1日，作为事实核对，不作独立时间证据：https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng；Investing.com转载11:31 AM首发及04:49 PM更新，按美国当地EST解释（与Reuters首发16:25 UTC相符，更新21:49 UTC早于截止），转载不是独立所有权来源：https://www.investing.com/news/stock-market-news/us-department-of-energy-approves-additional-lng-exports-from-cheniere-texas-plant-5059223",
+      "url_identity_status": "PASS",
+      "url_verified_date": "2026-12-02",
+      "source_identity_receipt": {
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "observed_url": "https://www.reuters.com/business/energy/us-department-energy-approves-additional-lng-exports-cheniere-texas-plant-2026-12-01/",
+        "canonical_url": "https://www.reuters.com/business/energy/us-department-energy-approves-additional-lng-exports-cheniere-texas-plant-2026-12-01/",
+        "observed_title": "US Department of Energy approves additional LNG exports from Cheniere Texas plant",
+        "observed_publisher": "Reuters",
+        "title_match_status": "EXACT",
+        "verified_at": "2026-12-02T02:37:16.085349+00:00"
+      },
+      "support": "DIRECT",
+      "proxy_disclosure": "NOT_A_PROXY",
+      "data_period_end": "2026-12-01"
+    }
+  ],
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "candidate_files": [
+    {
+      "name": "public_core.md",
+      "bytes": 14409,
+      "sha256": "cfa0cf99c06b3c570dbb0a1b3315c3558ab5116bbed90c6b20716381b91cc632",
+      "git_blob_sha": "ada9799f8f17145c0d9279b7bf64fe638fc1e45c"
+    },
+    {
+      "name": "evidence.json",
+      "bytes": 13324,
+      "sha256": "40e0fef917ade91bdd1136044d9d1eccb7e34e9b79e59a80ab83ab15d2ea1898",
+      "git_blob_sha": "0758b897fc71807a3e4a465454a40fcb3e7edc10"
+    },
+    {
+      "name": "evidence_ledger_v2_2026-12-02.csv",
+      "bytes": 6143,
+      "sha256": "1b3fa28e12220f9822250f8dee7d877d1a93daadd004492d29d766b25820a866",
+      "git_blob_sha": "cd999919ac04324d63480c3575a55cccde964a41"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 6004,
+      "sha256": "f5af83ae1ac552597de8fa48aef46b4b6623e5a3e901f200a2e498b6d4cdc780",
+      "git_blob_sha": "ff8d8a142aa713ec786a633bb71f212e082e7f76"
+    }
+  ],
+  "files": {
+    "public_core.md": {
+      "sha256": "cfa0cf99c06b3c570dbb0a1b3315c3558ab5116bbed90c6b20716381b91cc632",
+      "blob": "ada9799f8f17145c0d9279b7bf64fe638fc1e45c"
+    },
+    "evidence.json": {
+      "sha256": "40e0fef917ade91bdd1136044d9d1eccb7e34e9b79e59a80ab83ab15d2ea1898",
+      "blob": "0758b897fc71807a3e4a465454a40fcb3e7edc10"
+    },
+    "evidence_ledger_v2_2026-12-02.csv": {
+      "sha256": "1b3fa28e12220f9822250f8dee7d877d1a93daadd004492d29d766b25820a866",
+      "blob": "cd999919ac04324d63480c3575a55cccde964a41"
+    },
+    "manifest.json": {
+      "sha256": "f5af83ae1ac552597de8fa48aef46b4b6623e5a3e901f200a2e498b6d4cdc780",
+      "blob": "ff8d8a142aa713ec786a633bb71f212e082e7f76"
+    }
+  },
+  "candidate_files_sha256": {
+    "public_core.md": "cfa0cf99c06b3c570dbb0a1b3315c3558ab5116bbed90c6b20716381b91cc632",
+    "evidence.json": "40e0fef917ade91bdd1136044d9d1eccb7e34e9b79e59a80ab83ab15d2ea1898",
+    "evidence_ledger_v2_2026-12-02.csv": "1b3fa28e12220f9822250f8dee7d877d1a93daadd004492d29d766b25820a866",
+    "manifest.json": "f5af83ae1ac552597de8fa48aef46b4b6623e5a3e901f200a2e498b6d4cdc780"
+  },
+  "candidate_readback_status": "PASS_4_OF_4_RAW_BYTES",
+  "manual_recovery_status": "CANDIDATE_PENDING_WORK",
+  "research_recovery_method": "INTERACTIVE_CHAT",
+  "research_rounds": 2,
+  "formal_promotion_performed": false,
+  "site_publication_performed": false,
+  "p2_status": "NOT_RUN"
 }
