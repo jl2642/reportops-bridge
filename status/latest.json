@@ -51,7 +51,7 @@
   "formal_status": "FORMAL_PROMOTED_DAILY_2026_12_02",
   "canonical_promotion_performed": true,
   "site_publication_performed": true,
-  "public_site_version": 135,
+  "public_site_version": 136,
   "public_site_status": "PUBLISHED_VERIFIED",
   "manifest_reconciliation_status": "FROZEN_PRODUCER_MANIFEST_RETAINED__FORMAL_STATE_FROM_V117",
   "metadata_freshness": "PASS_V127_MIRROR_BYTE_PARITY__NATIVE_EMBEDDED_RECEIPT_FRESHNESS_NOT_RETESTED",
@@ -63,7 +63,7 @@
   "queue_remaining": [],
   "pending_product": null,
   "manual_intervention_required": false,
-  "authority_package_sha256": "ccbcbcbc94caab682537164c9a86384e663ac0579de1ad59de1861aefab0388d",
+  "authority_package_sha256": "7a46d179b0f8f2fd34ce8c1f1a1ce41057118773779e91a59a02b059213bd803",
   "queue_initial": [
     "Daily 2026-10-23"
   ],
@@ -91,7 +91,7 @@
   "real_remote_readback_status": "PASS",
   "download_sha_status": "PASS",
   "public_daily_2026_09_25_download_sha256": "3751ca19db9b690c9b9ac15f1314431df8b0cc1fc32f5d120107a20a731fc281",
-  "public_weekly_2026_w38_download_sha256": "b9fc5c235a71247ec6a84eecaab6a14edd16db5789cfdc5995aad8ab474e2442",
+  "public_weekly_2026_w38_download_sha256": "b328db513afe5011ea3ab9e6b583f0d1a668e394a1fce149d9b6f99ea440dc52",
   "higher_cycle_dependency_state": "W45_FORMAL_PROMOTED_7_OF_7_DAILY_DEPENDENCIES",
   "correction_provenance": {
     "corrected_at": "2026-09-26T14:08:00+08:00",
@@ -157,7 +157,7 @@
     "2026-12-02"
   ],
   "github_write_status": "PASS",
-  "github_readback_status": "V127_RUNTIME_IDENTITY_FIELDS_RECONCILED",
+  "github_readback_status": "V128_RUNTIME_IDENTITY_FIELDS_RECONCILED",
   "concurrency_reconciliation": {
     "detected": true,
     "issue": "LATE_HEARTBEAT_STALE_STATUS_OVERWRITE_FROM_IN_FLIGHT_10_15_RUN",
@@ -175,11 +175,11 @@
   "public_daily_2026_09_30_download_sha256": "c9cb876285ccf713b651bfc8b551c2fad8525e7149979fc6388ceb507724014d",
   "public_daily_2026_10_01_download_sha256": "98851fc1d8897fd2402c53b9e457a31e1cbc4136c48f4c2f58b5574289e18725",
   "authority_sha_runtime_reconciliation": {
-    "authority": "ccbcbcbc94caab682537164c9a86384e663ac0579de1ad59de1861aefab0388d",
-    "sidecar": "ccbcbcbc94caab682537164c9a86384e663ac0579de1ad59de1861aefab0388d",
+    "authority": "7a46d179b0f8f2fd34ce8c1f1a1ce41057118773779e91a59a02b059213bd803",
+    "sidecar": "7a46d179b0f8f2fd34ce8c1f1a1ce41057118773779e91a59a02b059213bd803",
     "status": "PASS"
   },
-  "runtime_sync_status": "V127_V135_IDENTITY_AND_LIBRARY_MIRRORS_RECONCILED",
+  "runtime_sync_status": "V128_V136_IDENTITY_AND_LIBRARY_MIRRORS_RECONCILED",
   "recovery_provenance_2026_10_02": {
     "mode": "BOUNDED_INTERACTIVE_CONTINUITY_RECOVERY",
     "original_scheduled_run_observed": true,
@@ -280,7 +280,7 @@
   "monthly_2026_09_exact_source_status": "PASS__LIBRARY_CHAT_FINAL_R3_PRESERVED",
   "current_daily_canonical": "2026-12-02",
   "current_quarterly_public": "2026-Q3",
-  "library_sidecar_sha256": "ccbcbcbc94caab682537164c9a86384e663ac0579de1ad59de1861aefab0388d",
+  "library_sidecar_sha256": "7a46d179b0f8f2fd34ce8c1f1a1ce41057118773779e91a59a02b059213bd803",
   "stale_views": [],
   "candidate_2026_10_05": {
     "product_status": "PUBLIC_CORE_ACCEPTED_PENDING_WORK",
@@ -476,7 +476,7 @@
   "last_updated": "2026-12-02T04:57:47.483Z",
   "final_closure_status": "R6_FORMAL_T11_PASS",
   "status": "FORMAL_PROMOTED__SITE_PUBLISHED_VERIFIED",
-  "public_site_publication_receipt_status": "V135_LIVE_VERIFIED",
+  "public_site_publication_receipt_status": "V136_LIVE_VERIFIED",
   "public_daily_2026_10_13_download_sha256": "9f208040c99e46ce8752577be3b77387592d25776f3fb89940e91f727add246d",
   "public_weekly_2026_w41_download_sha256": "cc05e865be0ca86e17d9ca1c83a5f5a77d67b9f176a8058edf5482921f911fc0",
   "upstream_producer_status": "MANUAL_RECOVERY_AFTER_SCHEDULED_FAILED__FORMALLY_CONSUMED",
@@ -493,14 +493,14 @@
     "monthly_body": "PASS",
     "download_center": "PASS",
     "target_zip_sha256": "22eeba333ac65c88989976fd368f8ffa9e93ffd73f7bb48a0684bc02eea41f45",
-    "monthly_zip_sha256": "e583d5a5dab960a387bde03ef89633ddf1fd388f08a9e61c0ddfd0e54d796fab",
+    "monthly_zip_sha256": "f0265308c83c9ff456bdc13dd2d139b73b0dfbce48d22877b0994451dc0fb7ed",
     "target_zip_exact_bytes": true,
     "site_pending_cleared": true
   },
   "download_integrity": "PASS_REMOTE_BYTES_SHA256",
   "public_daily_2026_10_14_download_sha256": "7198e935f91376c06aad940c241be3066617a338a4e6977e3edacd42295927fd",
   "public_daily_2026_10_15_download_sha256": "85bf61157397670325c5c7cfb7853e1436f69c99efacad464ceb55678954b00b",
-  "authority_sha_runtime_reconciliation_status": "PASS_V127_LIBRARY_AUTHORITY_AND_SIDECAR_SHA",
+  "authority_sha_runtime_reconciliation_status": "PASS_V128_LIBRARY_AUTHORITY_AND_SIDECAR_SHA",
   "current_derived_views_status": "PASS_13_OF_13_EXACT_V127_BYTES",
   "producer_automation_status": "UNATTENDED_RELIABILITY_NOT_ACCEPTED",
   "public_daily_2026_10_16_download_sha256": "5ee3f31227ba541f8e3b79a6045c5f25dd13d9c066322327bbf7354b366896ba",
@@ -791,18 +791,19 @@
   "package_status": "FORMAL_CURRENT_2026_12_01",
   "pending_work_runtime_formalization": false,
   "site_deployment_receipt": {
-    "id": "appgdep_6b0fa4fffd44819193ab68ab2186b941",
+    "id": "appgdep_6b0fb00d949c8191a52c864f1fb658e3",
     "project_id": "appgprj_6a5893ab380c8191b03a261860f67102",
     "title": "能源周期报告中心·分享版",
-    "version_id": "appgprj_6a5893ab380c8191b03a261860f67102~appgver_7718d1db98a88191b217cd8188164053",
+    "version_id": "appgprj_6a5893ab380c8191b03a261860f67102~appgver_36326bd71aa88191b979d5b68cc5089d",
     "type": "publish",
     "status": "succeeded",
     "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site",
     "has_mcp": false,
+    "screenshot_asset_pointer": null,
     "provider_deployment_id": "ljjx2020--energy-cycle-report-share",
     "failure_message": null,
     "env_set_revision": 0,
-    "updated_at": "2026-12-02T04:56:38.574653+00:00"
+    "updated_at": "2026-12-02T05:43:47.770623+00:00"
   },
   "remaining_product_debt": [],
   "current_run_promoted_products": [
@@ -873,7 +874,7 @@
   "public_daily_2026_08_01_download_sha256": "ec03001faacd3c4839fd1c0619d4fe2dfd954f991511aab1c21f4f396d079397",
   "public_daily_2026_07_31_download_sha256": "fb5c2ccd4750eb3e5fdaa946054d1ca44fb01b29195ab9b46af5863caecae764",
   "public_daily_2026_07_30_download_sha256": "1c25bdab48bb6e34acdea76686f0b98a6d0d947831dceb751a2487935ee7a23e",
-  "public_daily_2026_07_29_download_sha256": "da7e3be969e32957fe0970acac1e964d7a638db19a4f97c84a37d22390e2e573",
+  "public_daily_2026_07_29_download_sha256": "3fc17cb162f5318a0346a95f38966603961b869874a8d24ba230daeed9e08d53",
   "public_daily_2026_07_28_download_sha256": "b91c00e997f642fae69291d83e67ad9e47f1e8fa1b5d46238ef8900754f9dadd",
   "public_daily_2026_07_27_download_sha256": "910a4b5abc3f15491fa8f5cd25bca8c10661d7063b8e7d70a4a24d7926bcc3a2",
   "public_daily_2026_07_26_download_sha256": "ad5ae9983c53b5c05f41e07fe55f23c142253269aa672aca3b47f274ed49f5de",
@@ -907,7 +908,7 @@
   "public_daily_2026_06_25_download_sha256": "3f287501441e68b1d6bdca9543f44b58e8b0e98f737398cd72dc7a7aba2858fe",
   "public_daily_2026_06_24_download_sha256": "a55e0f6e3753239a222c2bede8a6b2fc9167ab01968a33180fbaab247907cde2",
   "public_daily_2026_06_23_download_sha256": "6efb11dbbdc4b0d329f96e069dec982d1837d9ce1560d7889388efd80b485d65",
-  "public_daily_2026_06_22_download_sha256": "d95486ac5c4e7a0f71b267ffca4f0131e99fd0656111a0c0285922462a62ff3a",
+  "public_daily_2026_06_22_download_sha256": "d241dfc4161da7de58cd5cad03a21e5dbcf15274423e099458f8c60c1bb15fde",
   "public_daily_2026_06_21_download_sha256": "eb919ceff2b64dd42c87f1f182d90c120129025de1966c0335a4f29321da017d",
   "public_daily_2026_06_20_download_sha256": "f80cddec5e4c1f3c7dcfc12911bcf9b6dd3ee6b15fba69d8902f20c24cddb940",
   "public_daily_2026_06_19_download_sha256": "b7662a7318953cbc5f64caffd90a8f56252d974ed250ba115319373d71f56983",
@@ -959,10 +960,10 @@
   "public_weekly_2026_w23_download_sha256": "1124850e2806bb9fd701ded9858d0cf3865e882a2be113b051c4c13f1cecc57b",
   "public_weekly_2026_w22_download_sha256": "6446f86b9a9f2f4df9e1c312ae2a7b25c2d9fd27da85bbe6cad13f6bc79004bc",
   "public_weekly_2026_w21_download_sha256": "b05a37e5a3fdb5e9f2358e86b1e7158c6f85fea4cbce1b8550ce7e4369564717",
-  "public_monthly_2026_09_download_sha256": "88084d99b86177f11d52c81acd4a2f3c9ce22985d906401fc26df5e05409ac5f",
+  "public_monthly_2026_09_download_sha256": "28399775a7cc1cb936e7db51565a88326f07c6f1a594a88ade39dc8ec654731d",
   "public_monthly_2026_08_download_sha256": "c8e0bda4fa87a8847d9f8df04723877f85d0f3738616a6845a361e28490d69a7",
   "public_monthly_2026_05_download_sha256": "bb7aa1fa8eabe654b57946bc0a77ca32d57f23bff81b784e5296e8db5dfea01b",
-  "public_quarterly_2026_q3_download_sha256": "82fa55d98ecedbd272298003113a44f1294b9a4addb9e0f0ed000a57d3b3ebf2",
+  "public_quarterly_2026_q3_download_sha256": "e2fbf0f14ad53e166f59b1158c0ec9e9db6f509e7b70b44b797648970a13b3d1",
   "public_quarterly_2026_q2_download_sha256": "dde4ab07709b7a898edc433287f6eef43dd943f256f36c5eb947ae8c57e4993c",
   "recovery_provenance_2026_11_03": {
     "mode": "BOUNDED_INTERACTIVE_CONTINUITY_RECOVERY",
@@ -4445,8 +4446,8 @@
   "current_weekly_canonical": "2026-W48",
   "current_monthly": "2026-11",
   "current_quarterly": "2026-Q3",
-  "authority_version": 127,
-  "authority_file_id": "file_000000006a9c81f5ad8f67acfc3e436c",
+  "authority_version": 128,
+  "authority_file_id": "file_00000000a74481fb98cd09f5b5448953",
   "authority_commit_rule": "R3_SINGLE_AUTHORITY_CAS_ACTIVE",
   "current_read_rule": "PIN_AUTHORITY_VERSION_AND_INTERNAL_POINTER",
   "external_pointer_role": "REPAIRABLE_DERIVED_MIRROR",
@@ -4461,7 +4462,7 @@
   "library_mirror_sync_updated_at": "2026-11-25T08:41:49.022Z",
   "pointer_sha256": "e6c5d62b2c04b8d79468c6f97ef8a0dba81f1e668a3905d91410afcf2dbd91b7",
   "consumer_status": "FORMAL_CONSUMED",
-  "last_site_runtime_reconciliation_at": "2026-11-26T03:13:27.050Z",
+  "last_site_runtime_reconciliation_at": "2026-12-02T05:43:47.770623+00:00",
   "public_daily_2026_11_12_download_sha256": "ecfcf21f125cbd0e1955cf1514b99d57a83fede292fdd56a7f63e84e4d20a377",
   "public_daily_2026_11_13_download_sha256": "eb75824f7c47c4d6c24dfbf8e40db8bcbf3c9170733d2508e4751f8e622740a3",
   "reader_gate_v2": {
@@ -4471,7 +4472,7 @@
   },
   "public_daily_2026_11_14_download_sha256": "eecdd5d1aef592f75fa567a7bd1a5dd8995299a63706396e8ee8e43174cc6e78",
   "public_daily_2026_11_15_download_sha256": "42d3fc42b4341ca95825f33d696ab5cb9dc6703edc2a7d45da5d27e9e594a037",
-  "site_version": 135,
+  "site_version": 136,
   "public_daily_2026_11_20_download_sha256": "bc9724fc7b90837ffd28c910e5f3acb4cf393f5b93fda339a0ff3c07619258d8",
   "manual_recovery_2026_11_20": {
     "scheduled_attempt_status": "FAILED",
@@ -4724,9 +4725,9 @@
     "weekly_candidate": "2026-W48",
     "weekly_status": "BLOCKED_PRODUCT_LOCAL__VISUAL_NOT_RUN"
   },
-  "public_weekly_2026_w48_download_sha256": "9d274aa96eabab86dd529ae0701595340aaa6a5290fc12e855a2e13c4551701c",
+  "public_weekly_2026_w48_download_sha256": "81b75b3021f8197cc2847fcb5d3a872681fe0cfe407ee3cd8caae78fa80a65eb",
   "public_daily_2026_12_02_download_sha256": "22eeba333ac65c88989976fd368f8ffa9e93ffd73f7bb48a0684bc02eea41f45",
-  "public_monthly_2026_11_download_sha256": "e583d5a5dab960a387bde03ef89633ddf1fd388f08a9e61c0ddfd0e54d796fab",
+  "public_monthly_2026_11_download_sha256": "f0265308c83c9ff456bdc13dd2d139b73b0dfbce48d22877b0994451dc0fb7ed",
   "post_commit_reconciliation_20261202": {
     "target_date": "2026-12-02",
     "authority_version": 127,
@@ -4742,5 +4743,63 @@
     "execution_mode": "MANUAL_WORK",
     "browser_review": "NOT_RUN",
     "visual_disposition": "INHERITED_LOW_RISK_DAILY_LAYOUT"
-  }
+  },
+  "t2a_public_correction": {
+    "closed": [
+      {
+        "cycle": "daily",
+        "period": "2026-07-29",
+        "html_sha256": "329b56da892de06710f25db6e23f306e80829f09bc63a0a74e360a53450e2d10",
+        "zip_sha256": "3fc17cb162f5318a0346a95f38966603961b869874a8d24ba230daeed9e08d53"
+      },
+      {
+        "cycle": "daily",
+        "period": "2026-06-22",
+        "html_sha256": "651380cdea6a3d37466b51446f8d4ce504049e2ba951392ad2b37831466b20c7",
+        "zip_sha256": "d241dfc4161da7de58cd5cad03a21e5dbcf15274423e099458f8c60c1bb15fde"
+      },
+      {
+        "cycle": "weekly",
+        "period": "2026-W48",
+        "html_sha256": "3ff1e80067227c8a958780cb999dfc0c06791f8a9eebb0ac2d964cc7dc70eca2",
+        "zip_sha256": "81b75b3021f8197cc2847fcb5d3a872681fe0cfe407ee3cd8caae78fa80a65eb"
+      },
+      {
+        "cycle": "weekly",
+        "period": "2026-W47",
+        "html_sha256": "4074e740b9c59c92ce2b10ca1f2cb42adac8b3bb38bb3959f56ad4e7b22a8a64",
+        "zip_sha256": "03a3a032e68a8f67b8da9987258ba569d5e26932c13f6413acff92d4f4791fef"
+      },
+      {
+        "cycle": "weekly",
+        "period": "2026-W38",
+        "html_sha256": "29efd87bdd68abaa6cff892e089428366cc91ccf4d0c75ba368f1c0aae94df05",
+        "zip_sha256": "b328db513afe5011ea3ab9e6b583f0d1a668e394a1fce149d9b6f99ea440dc52"
+      },
+      {
+        "cycle": "monthly",
+        "period": "2026-11",
+        "html_sha256": "cfa609b86c9b3d22ab82e2f5500e22a9dca4d40c5928fc7291fef21ab5eaa36d",
+        "zip_sha256": "f0265308c83c9ff456bdc13dd2d139b73b0dfbce48d22877b0994451dc0fb7ed"
+      },
+      {
+        "cycle": "monthly",
+        "period": "2026-09",
+        "html_sha256": "daa0ba0d083ef6dec2d25c3eb17471c24512079a4f30b173892d16dccdb394a1",
+        "zip_sha256": "28399775a7cc1cb936e7db51565a88326f07c6f1a594a88ade39dc8ec654731d"
+      },
+      {
+        "cycle": "quarterly",
+        "period": "2026-Q3",
+        "html_sha256": "fecd6af59221dfd412b132235d40f0a0e7a44d1d3320fe9e3f5798737e2e749a",
+        "zip_sha256": "e2fbf0f14ad53e166f59b1158c0ec9e9db6f509e7b70b44b797648970a13b3d1"
+      }
+    ],
+    "deferred": [
+      "2026-W22"
+    ],
+    "browser_review": "NOT_RUN",
+    "remote_html_zip_verified": 16
+  },
+  "public_weekly_2026_w47_download_sha256": "03a3a032e68a8f67b8da9987258ba569d5e26932c13f6413acff92d4f4791fef"
 }
