@@ -4,15 +4,7 @@
   "window_start": "2026-12-01T10:00:00+08:00",
   "window_end": "2026-12-02T10:00:00+08:00",
   "started_at": "2026-12-02T02:16:16.979Z",
-  "queue_for_12_30_work": [
-    {
-      "cycle": "DAILY",
-      "target_date": "2026-12-02",
-      "manifest_path": "daily/2026/12/2026-12-02/manifest.json",
-      "manifest_sha256": "f5af83ae1ac552597de8fa48aef46b4b6623e5a3e901f200a2e498b6d4cdc780",
-      "product_status": "PRODUCER_CANDIDATE_PENDING_WORK"
-    }
-  ],
+  "queue_for_12_30_work": [],
   "execution_mode": "MANUAL_CHAT",
   "original_scheduled_run_status": "FAILED",
   "original_scheduled_run": {
@@ -261,7 +253,7 @@
   "production_provenance": "INTERACTIVE_CHAT_RECOVERY",
   "authority_pointer_sha256": "969ddbf60e4da1e3350b9a1b69ea56943970f1c18810e3ee47318e1c1ffebd95",
   "target_date": "2026-12-02",
-  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_status": "FORMAL_PROMOTED",
   "post_run_self_audit_status": "PASS",
   "producer_self_audit_status": "PASS",
   "evidence_claim_role_status": "PASS",
@@ -596,7 +588,23 @@
   "manual_recovery_status": "CANDIDATE_PENDING_WORK",
   "research_recovery_method": "INTERACTIVE_CHAT",
   "research_rounds": 2,
-  "formal_promotion_performed": false,
-  "site_publication_performed": false,
-  "p2_status": "NOT_RUN"
+  "formal_promotion_performed": true,
+  "site_publication_performed": true,
+  "p2_status": "NOT_RUN",
+  "formal_release_reconciliation": {
+    "target_date": "2026-12-02",
+    "authority_version": 127,
+    "authority_file_id": "file_000000006a9c81f5ad8f67acfc3e436c",
+    "authority_sha256": "ccbcbcbc94caab682537164c9a86384e663ac0579de1ad59de1861aefab0388d",
+    "pointer_sha256": "e6c5d62b2c04b8d79468c6f97ef8a0dba81f1e668a3905d91410afcf2dbd91b7",
+    "site_version": 135,
+    "formal_status": "FORMAL_PROMOTED",
+    "site_status": "SITE_PUBLISHED_VERIFIED",
+    "remote_zip_sha256": "22eeba333ac65c88989976fd368f8ffa9e93ffd73f7bb48a0684bc02eea41f45",
+    "remote_provenance": "PRIOR_WORK_VERIFIED_NOT_INDEPENDENTLY_REPEATED",
+    "frozen_heartbeat_blob": "c2783573dce639b570351185dda71ecb5752c2f1",
+    "producer_manifest_unchanged": true,
+    "original_scheduled_failure_preserved": true,
+    "natural_run_acceptance": "0/7"
+  }
 }
