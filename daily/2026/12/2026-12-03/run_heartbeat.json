@@ -4,5 +4,82 @@
   "window_start": "2026-12-02T10:00:00+08:00",
   "window_end": "2026-12-03T10:00:00+08:00",
   "started_at": "2026-12-03T02:10:23.781Z",
-  "queue_for_12_30_work": []
+  "queue_for_12_30_work": [],
+  "execution_mode": "MANUAL_CHAT_RECOVERY",
+  "original_scheduled_run_status": "FAILED",
+  "original_scheduled_run": {
+    "run_id": "ac9fe91f-7638-832a-b004-c237b4b90811",
+    "blob_sha": "d7eb64664a3af4ab6b2b1d4f98097215974b2fb9",
+    "heartbeat": {
+      "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+      "date": "2026-12-03",
+      "window_start": "2026-12-02T10:00:00+08:00",
+      "window_end": "2026-12-03T10:00:00+08:00",
+      "started_at": "2026-12-03T02:10:23.781Z",
+      "queue_for_12_30_work": []
+    },
+    "reported_failure_stage": "AUTHORITY_TOOL_DISCOVERY_BEFORE_MATERIALIZATION",
+    "reported_result": "P1 0/4; no research checkpoint; no final FAILED",
+    "platform_status": "completed",
+    "started_at": "2026-12-03T02:10:07.427654Z",
+    "completed_at": "2026-12-03T02:10:35.293537Z"
+  },
+  "authority_version": 129,
+  "authority_file_id": "file_00000000d8a481f5bc836ed4895a2d16",
+  "authority_sha256": "a9a6a1f99f59ada50110ba2d4f5e428e1b693c7cad82b2770aed8c4895bc752e",
+  "research_checkpoint": {
+    "status": "UNACCEPTED_RESEARCH_CHECKPOINT",
+    "date": "2026-12-03",
+    "window_start": "2026-12-02T10:00:00+08:00",
+    "window_end": "2026-12-03T10:00:00+08:00",
+    "channels_searched": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "verified_sources": [
+      {
+        "channel": "C",
+        "title": "Oil Prices Extend Rally as Strait of Hormuz Shipping Attacks Push WTI Above $87 and Brent Above $96",
+        "publisher": "EnergyNow Media",
+        "url": "https://energynow.com/2026/12/oil-prices-extend-rally-as-strait-of-hormuz-shipping-attacks-push-wti-above-87-and-brent-above-96/",
+        "publication_time": "2026-12-02T06:04:00-06:00",
+        "observation_time": "2026-12-02T11:05:00Z",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "claim": "WTI 2027-01 87.70 USD/bbl; Brent 2027-02 96.30 USD/bbl; observations 11:05 UTC, NOT settlements.",
+        "boundary": "EnergyNow marked prices Reuters-derived; no independent corroboration; page labels MDT despite December, use explicitly stated UTC observation; publication timestamp zone needs confirmation."
+      }
+    ],
+    "pending_sources": [
+      {
+        "channel": "D",
+        "url": "https://www.wsj.com/finance/commodities-futures/european-gas-falls-on-stronger-lng-supplies-5cff8ffc",
+        "claim": "TTF intraday 82.71 EUR/MWh at 0918 GMT; U.S. gas later update at 1530 ET",
+        "status": "EXACT_DOCUMENT_AND_TIME_PENDING"
+      },
+      {
+        "channel": "A",
+        "url": "https://nenghua.mysteel.com/a/26120217/F43F179279FCCC94.html",
+        "claim": "LNG接货均价6892元/吨，降64元/吨，12/02 17:25",
+        "status": "SEARCH_RESULT_OBSERVED_FULL_PAGE_UNAVAILABLE"
+      },
+      {
+        "channel": "B",
+        "url": "https://nenghua.mysteel.com/a/26120213/0744A47EE6CCF2A6.html",
+        "claim": "华南国产7650–7800，进口7700–8200元/吨",
+        "status": "SEARCH_RESULT_OBSERVED_EXACT_TIME_PENDING"
+      },
+      {
+        "channel": "E",
+        "url": "https://www.reuters.com/business/energy/nigerias-utm-signs-15-year-gas-supply-financing-deal-with-petrochina-lng-project-2026-12-02/",
+        "claim": "UTM称签署15年承购框架，PetroChina拟承购80%并提供5亿美元夹层融资；FID尚未完成",
+        "publication_time": "2026-12-02T14:53:15Z",
+        "status": "OPENED_EXACT_DOCUMENT_UPDATE_TIME_PENDING",
+        "corroboration_url": "https://www.marketscreener.com/news/nigeria-s-utm-signs-15-year-gas-supply-financing-deal-with-petrochina-for-lng-project-ce7851dcdf8cf725"
+      }
+    ],
+    "qualification": "CHECKPOINT_ONLY_NOT_P1"
+  }
 }
