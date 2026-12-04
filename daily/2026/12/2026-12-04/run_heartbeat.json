@@ -1,10 +1,22 @@
 {
-  "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
   "date": "2026-12-04",
   "window_start": "2026-12-03T10:00:00+08:00",
   "window_end": "2026-12-04T10:00:00+08:00",
   "started_at": "2026-12-04T02:18:27.747Z",
-  "queue_for_12_30_work": [],
+  "queue_for_12_30_work": [
+    {
+      "target_date": "2026-12-04",
+      "cycle": "daily",
+      "status": "PRODUCER_CANDIDATE_PENDING_WORK",
+      "candidate_files_sha256": {
+        "public_core.md": "170aa18ca8221fa3af0e3389bc77629d789f4729783a4b54c85099d215382569",
+        "evidence.json": "0a20a38fe625707b3c292d938fe3903854b2bd5077ee30414207e47153644f96",
+        "evidence_ledger_v2_2026-12-04.csv": "0493e2c5825d089d1bcf7e516b37f32d108baf64f736149a0c9f760aff723800",
+        "manifest.json": "616e51ee44e9312628f1636a656dd117bc431c2a41b3a99476df36632cdee807"
+      }
+    }
+  ],
   "research_checkpoint": {
     "status": "UNACCEPTED",
     "authority_version": 130,
@@ -42,5 +54,262 @@
       "CORE cross-check",
       "native gates"
     ]
-  }
+  },
+  "target_date": "2026-12-04",
+  "execution_mode": "MANUAL_CHAT",
+  "production_provenance": "INTERACTIVE_CHAT_RECOVERY",
+  "original_scheduled_run_status": "FAILED",
+  "original_scheduled_run": {
+    "run_id": "ef6ce789-c2b0-8330-8fcc-a83d9ee807ff",
+    "blob_sha": "41ca24cc52a75db71c44a5331dc637b79d966118",
+    "heartbeat": {
+      "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+      "date": "2026-12-04",
+      "window_start": "2026-12-03T10:00:00+08:00",
+      "window_end": "2026-12-04T10:00:00+08:00",
+      "started_at": "2026-12-04T02:18:27.747Z",
+      "queue_for_12_30_work": [],
+      "research_checkpoint": {
+        "status": "UNACCEPTED",
+        "authority_version": 130,
+        "authority_sha256": "e1c85c32f9aaab299d69e2048f9657983d43b9b5dcce8619db7d6bc588dbb842",
+        "policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+        "searches": [
+          "C"
+        ],
+        "sources": [
+          {
+            "source_id": "E01",
+            "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/03/wti-hits-85-amid-mounting-crude",
+            "title": "WTI Hits Below $85 Amid Mounting Crude Builds",
+            "author": "Barani Krishnan",
+            "publisher": "DTN",
+            "independence_group": "DTN",
+            "publication_original": "12/3/2026 9:32 AM CST",
+            "publication_utc": "2026-12-03T15:32:00Z",
+            "publication_beijing": "2026-12-03T23:32:00+08:00",
+            "update": "not displayed",
+            "claim": "WTI January futures traded at USD85.07/bbl at 9:20 EST December 3",
+            "support_excerpt": "NYMEX WTI crude for January delivery fell $1.92, or 2.22%, to $85.07 per barrel",
+            "role": "MATERIAL",
+            "support": "DIRECT",
+            "observation": "2026-12-03T09:20:00-05:00",
+            "basis": "LIVE",
+            "verification_method": "OPENED_EXACT_DOCUMENT"
+          }
+        ],
+        "pending": [
+          "D",
+          "A",
+          "B",
+          "E",
+          "CORE cross-check",
+          "native gates"
+        ]
+      }
+    },
+    "platform_status": "completed",
+    "started_at": "2026-12-04T02:18:16.908184Z",
+    "completed_at": "2026-12-04T02:19:09.364555Z",
+    "reported_result": "P1 0/4; C checkpoint persisted; final FAILED not written"
+  },
+  "original_work_recovery": {
+    "run_id": "bf4879e0-675c-8323-97e1-ee8b93d76381",
+    "platform_status": "completed",
+    "started_at": "2026-12-04T04:33:58.942753Z",
+    "completed_at": "2026-12-04T04:36:36.083314Z",
+    "reported_result": "P1 0/4; no additional persisted checkpoint; no formal transaction"
+  },
+  "original_failure_stage": "SOURCE_ACQUISITION_INCOMPLETE",
+  "original_heartbeat_blob": "41ca24cc52a75db71c44a5331dc637b79d966118",
+  "scheduled_final_heartbeat_written": false,
+  "authority_version": 130,
+  "authority_file_id": "file_00000000aac4821298998acd8344d10a",
+  "authority_sha256": "e1c85c32f9aaab299d69e2048f9657983d43b9b5dcce8619db7d6bc588dbb842",
+  "authority_pointer_sha256": "2a01c4fd84e4bf517ef3624d4dc1377f9200b967f2021692b1810f891d326098",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "post_run_self_audit_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_id_url_check": "11/11",
+  "source_matrix_status": "PASS",
+  "source_binding_status": "PASS",
+  "policy_drift_status": "PASS",
+  "source_url_count_distinct": 8,
+  "evidence_record_count": 11,
+  "ledger_column_count": 43,
+  "ledger_row_count": 11,
+  "cjk_characters_actual": 3387,
+  "signal_card_count": 4,
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "native_gate_execution": {
+    "policy": "PASS",
+    "identity": "PASS",
+    "evidence": "PASS",
+    "v4": "PASS",
+    "citation": "PASS",
+    "temporal": "PASS",
+    "content": "PASS",
+    "encoding": "PASS"
+  },
+  "completed_at": "2026-12-04T10:47:55.428991+00:00",
+  "failure_stage": null,
+  "failure_reason": null,
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "candidate_files": [
+    {
+      "name": "public_core.md",
+      "bytes": 17770,
+      "sha256": "170aa18ca8221fa3af0e3389bc77629d789f4729783a4b54c85099d215382569",
+      "git_blob_sha": "e904fc01c70e1710405ad8279248e731b0366c40"
+    },
+    {
+      "name": "evidence.json",
+      "bytes": 24322,
+      "sha256": "0a20a38fe625707b3c292d938fe3903854b2bd5077ee30414207e47153644f96",
+      "git_blob_sha": "a3755100f7b46060a42922a034841f09f6c6ed79"
+    },
+    {
+      "name": "evidence_ledger_v2_2026-12-04.csv",
+      "bytes": 10259,
+      "sha256": "0493e2c5825d089d1bcf7e516b37f32d108baf64f736149a0c9f760aff723800",
+      "git_blob_sha": "aad8d82523a132ee3e184f0cba9386262e268265"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 6071,
+      "sha256": "616e51ee44e9312628f1636a656dd117bc431c2a41b3a99476df36632cdee807",
+      "git_blob_sha": "3cdff7dda76a42d8ac94ea0694016657dd21bcc8"
+    }
+  ],
+  "files": {
+    "public_core.md": {
+      "sha256": "170aa18ca8221fa3af0e3389bc77629d789f4729783a4b54c85099d215382569",
+      "blob": "e904fc01c70e1710405ad8279248e731b0366c40"
+    },
+    "evidence.json": {
+      "sha256": "0a20a38fe625707b3c292d938fe3903854b2bd5077ee30414207e47153644f96",
+      "blob": "a3755100f7b46060a42922a034841f09f6c6ed79"
+    },
+    "evidence_ledger_v2_2026-12-04.csv": {
+      "sha256": "0493e2c5825d089d1bcf7e516b37f32d108baf64f736149a0c9f760aff723800",
+      "blob": "aad8d82523a132ee3e184f0cba9386262e268265"
+    },
+    "manifest.json": {
+      "sha256": "616e51ee44e9312628f1636a656dd117bc431c2a41b3a99476df36632cdee807",
+      "blob": "3cdff7dda76a42d8ac94ea0694016657dd21bcc8"
+    }
+  },
+  "candidate_files_sha256": {
+    "public_core.md": "170aa18ca8221fa3af0e3389bc77629d789f4729783a4b54c85099d215382569",
+    "evidence.json": "0a20a38fe625707b3c292d938fe3903854b2bd5077ee30414207e47153644f96",
+    "evidence_ledger_v2_2026-12-04.csv": "0493e2c5825d089d1bcf7e516b37f32d108baf64f736149a0c9f760aff723800",
+    "manifest.json": "616e51ee44e9312628f1636a656dd117bc431c2a41b3a99476df36632cdee807"
+  },
+  "candidate_readback_status": "PASS_4_OF_4_RAW_BYTES",
+  "manual_recovery_status": "CANDIDATE_PENDING_WORK",
+  "research_recovery_method": "REVALIDATED_ORIGINAL_C_CHECKPOINT_AND_COMPLETED_MISSING_CHANNELS",
+  "research_rounds": {
+    "channels": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "initial_and_targeted_gap_followup": true
+  },
+  "verified_sources": [
+    {
+      "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/03/wti-hits-85-amid-mounting-crude",
+      "title": "WTI Hits Below $85 Amid Mounting Crude Builds",
+      "publisher": "DTN",
+      "publication_time": "2026-12-03T09:32:00-06:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/03/wti-settles-85-growing-us-supplies",
+      "title": "WTI Settles Below $85 on Growing US Supplies",
+      "publisher": "DTN",
+      "publication_time": "2026-12-03T14:40:00-06:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae",
+      "title": "Crude Oil Settles Lower on Supply View",
+      "publisher": "Dow Jones",
+      "publication_time": "2026-12-03T15:01:00-05:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-03/doc-inkavunf2309796.shtml",
+      "title": "生意社：内需疲软叠加地缘扰动 本周液化天然气市场分化运行",
+      "publisher": "生意社",
+      "publication_time": "2026-12-03T15:41:00+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://energy.cngold.org/c/2026-12-03/c10920035.html",
+      "title": "成交受油价持续上涨氛围带动改善 液化气价格偏强运行",
+      "publisher": "金投网",
+      "publication_time": "2026-12-03T11:45:38+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://nenghua.mysteel.com/a/26120317/DF24FDDC3FA0CCB9.html",
+      "title": "[液化气周报]：隆众资讯液化气（LPG）周报（20261127-1203）",
+      "publisher": "隆众资讯",
+      "publication_time": "2026-12-03T17:39:00+08:00",
+      "verification_method": "SEARCH_RESULT_OBSERVED"
+    },
+    {
+      "url": "https://www.wsj.com/finance/commodities-futures/natural-gas-lower-on-mild-december-weather-outlook-dcd12bc4",
+      "title": "Natural Gas Gains 3% After Storage Report",
+      "publisher": "Dow Jones",
+      "publication_time": "2026-12-03T10:49:00-05:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://cj.sina.com.cn/articles/view/5182171545/134e1a99902002lx3c",
+      "title": "广州发展：全资子公司签订天然气长期购销合同",
+      "publisher": "界面新闻",
+      "publication_time": "2026-12-03T17:54:00+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    }
+  ],
+  "source_gaps": [
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "CLP原页只有日期，无当窗发布时间；生意社单点08:30早于窗口；缺当窗确认的国内新价格及实际成交。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "缺同船期纯丙丁烷CFR及成交；CP周报仅摘要。"
+    },
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "缺交易所结算原始数据、实际船流及可量化供应损失。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "缺当窗可核同交付期TTF/JKM、液化进气及EIA可读原文。"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "缺采购合同全文、数量弹性、定价系数及销售端传导条款。"
+    }
+  ],
+  "formal_promotion_performed": false,
+  "site_publication_performed": false,
+  "p2_status": "NOT_RUN"
 }
