@@ -4,5 +4,43 @@
   "window_start": "2026-12-03T10:00:00+08:00",
   "window_end": "2026-12-04T10:00:00+08:00",
   "started_at": "2026-12-04T02:18:27.747Z",
-  "queue_for_12_30_work": []
+  "queue_for_12_30_work": [],
+  "research_checkpoint": {
+    "status": "UNACCEPTED",
+    "authority_version": 130,
+    "authority_sha256": "e1c85c32f9aaab299d69e2048f9657983d43b9b5dcce8619db7d6bc588dbb842",
+    "policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+    "searches": [
+      "C"
+    ],
+    "sources": [
+      {
+        "source_id": "E01",
+        "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/03/wti-hits-85-amid-mounting-crude",
+        "title": "WTI Hits Below $85 Amid Mounting Crude Builds",
+        "author": "Barani Krishnan",
+        "publisher": "DTN",
+        "independence_group": "DTN",
+        "publication_original": "12/3/2026 9:32 AM CST",
+        "publication_utc": "2026-12-03T15:32:00Z",
+        "publication_beijing": "2026-12-03T23:32:00+08:00",
+        "update": "not displayed",
+        "claim": "WTI January futures traded at USD85.07/bbl at 9:20 EST December 3",
+        "support_excerpt": "NYMEX WTI crude for January delivery fell $1.92, or 2.22%, to $85.07 per barrel",
+        "role": "MATERIAL",
+        "support": "DIRECT",
+        "observation": "2026-12-03T09:20:00-05:00",
+        "basis": "LIVE",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      }
+    ],
+    "pending": [
+      "D",
+      "A",
+      "B",
+      "E",
+      "CORE cross-check",
+      "native gates"
+    ]
+  }
 }
