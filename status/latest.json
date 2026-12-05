@@ -1,8 +1,8 @@
 {
   "schema_version": "REPORTOPS_R3_1_CHAT_STATUS_V1_5_SINGLE_SITE",
-  "scheduled_date": "2026-12-04",
-  "target_date": "2026-12-04",
-  "current_day_status": "FORMAL_PROMOTED__SITE_PUBLISHED_VERIFIED",
+  "scheduled_date": "2026-12-05",
+  "target_date": "2026-12-05",
+  "current_day_status": "FORMAL_PROMOTED__SITE_PENDING",
   "scheduled_run_status": "SCHEDULED_ATTEMPTS_INCOMPLETE__MANUAL_P1__WORK_PUBLISHED",
   "correction_backlog": {
     "status": "RESOLVED_BY_CHAT_CORRECTION",
@@ -46,24 +46,26 @@
   "privacy_status": "PASS",
   "window_status": "PASS_12_OF_12",
   "data_gap_boundary_status": "PASS",
-  "current_daily_public": "2026-12-04",
+  "current_daily_public": "2026-12-05",
   "current_weekly_public": "2026-W48",
-  "formal_status": "FORMAL_PROMOTED_DAILY_2026_12_04",
+  "formal_status": "FORMAL_PROMOTED_DAILY_2026_12_05",
   "canonical_promotion_performed": true,
-  "site_publication_performed": true,
+  "site_publication_performed": false,
   "public_site_version": 138,
-  "public_site_status": "PUBLISHED_VERIFIED",
+  "public_site_status": "SITE_PENDING",
   "manifest_reconciliation_status": "FROZEN_PRODUCER_MANIFEST_RETAINED__FORMAL_STATE_FROM_V117",
   "metadata_freshness": "PASS_V127_MIRROR_BYTE_PARITY__NATIVE_EMBEDDED_RECEIPT_FRESHNESS_NOT_RETESTED",
-  "state_consistency_pointer_sha256": "bf7c6e44ab98f7c788064382f1671f6d8075a514538ea62974bbe5ab63561da0",
+  "state_consistency_pointer_sha256": "51b5de838ca1080d0967ae759aeb55a337f118b42548a07c86d99d5d56cfe8be",
   "failure_stage": null,
   "failure_reason": null,
-  "next_action": "NONE_FOR_2026_12_02_PUBLICATION",
-  "updated_at": "2026-12-04T11:04:19.369246+00:00",
-  "queue_remaining": [],
+  "next_action": "CHAT_PREPARE_CONTRACT_COMPLIANT_HISTORICAL_BASELINE_REMEDIATION_THEN_SITE_ONLY_RETRY",
+  "updated_at": "2026-12-05T04:45:08.859Z",
+  "queue_remaining": [
+    "SITE_PENDING: Daily 2026-12-05"
+  ],
   "pending_product": null,
   "manual_intervention_required": false,
-  "authority_package_sha256": "99291dd3ccb6d6afe9f371b6384af8db91137846e24f224653b4528f7c2d875b",
+  "authority_package_sha256": "1f79d049b25131fd401049b7b9ffc2d927626a1e73320e692a2d210a2055db53",
   "queue_initial": [
     "Daily 2026-10-23"
   ],
@@ -75,7 +77,9 @@
     "2026-12-04"
   ],
   "products_blocked_local": [],
-  "eligible_unpublished_products": [],
+  "eligible_unpublished_products": [
+    "Daily 2026-12-05"
+  ],
   "preflight_blocker_matrix": [],
   "recovery_provenance": {
     "mode": "BOUNDED_MANUAL_RECOVERY_20260927",
@@ -88,8 +92,8 @@
     "producer_automation_restored": true,
     "prior_2026_09_26_correction_preserved": true
   },
-  "real_remote_readback_status": "PASS",
-  "download_sha_status": "PASS",
+  "real_remote_readback_status": "TARGET_NOT_DEPLOYED_HTTP_404",
+  "download_sha_status": "NOT_RUN_REMOTE_404",
   "public_daily_2026_09_25_download_sha256": "3751ca19db9b690c9b9ac15f1314431df8b0cc1fc32f5d120107a20a731fc281",
   "public_weekly_2026_w38_download_sha256": "b328db513afe5011ea3ab9e6b583f0d1a668e394a1fce149d9b6f99ea440dc52",
   "higher_cycle_dependency_state": "W45_FORMAL_PROMOTED_7_OF_7_DAILY_DEPENDENCIES",
@@ -154,7 +158,7 @@
   ],
   "oldest_pending_date": null,
   "products_completed_this_run": [
-    "2026-12-04"
+    "2026-12-05"
   ],
   "github_write_status": "PASS",
   "github_readback_status": "V128_RUNTIME_IDENTITY_FIELDS_RECONCILED",
@@ -175,8 +179,8 @@
   "public_daily_2026_09_30_download_sha256": "c9cb876285ccf713b651bfc8b551c2fad8525e7149979fc6388ceb507724014d",
   "public_daily_2026_10_01_download_sha256": "98851fc1d8897fd2402c53b9e457a31e1cbc4136c48f4c2f58b5574289e18725",
   "authority_sha_runtime_reconciliation": {
-    "authority": "99291dd3ccb6d6afe9f371b6384af8db91137846e24f224653b4528f7c2d875b",
-    "sidecar": "99291dd3ccb6d6afe9f371b6384af8db91137846e24f224653b4528f7c2d875b",
+    "authority": "1f79d049b25131fd401049b7b9ffc2d927626a1e73320e692a2d210a2055db53",
+    "sidecar": "1f79d049b25131fd401049b7b9ffc2d927626a1e73320e692a2d210a2055db53",
     "status": "PASS"
   },
   "runtime_sync_status": "V128_V136_IDENTITY_AND_LIBRARY_MIRRORS_RECONCILED",
@@ -278,9 +282,9 @@
     "historical_rule_cross_check": "PASS__2026-09-27_AND_2026-09-28_USE_SAME_TERMINAL_LF_NORMALIZATION"
   },
   "monthly_2026_09_exact_source_status": "PASS__LIBRARY_CHAT_FINAL_R3_PRESERVED",
-  "current_daily_canonical": "2026-12-04",
+  "current_daily_canonical": "2026-12-05",
   "current_quarterly_public": "2026-Q3",
-  "library_sidecar_sha256": "99291dd3ccb6d6afe9f371b6384af8db91137846e24f224653b4528f7c2d875b",
+  "library_sidecar_sha256": "1f79d049b25131fd401049b7b9ffc2d927626a1e73320e692a2d210a2055db53",
   "stale_views": [],
   "candidate_2026_10_05": {
     "product_status": "PUBLIC_CORE_ACCEPTED_PENDING_WORK",
@@ -473,9 +477,9 @@
     "root_cause": "UNKNOWN__SCHEDULED_RUN_HISTORY_UNAVAILABLE"
   },
   "current_annual_public": "NO_FORMAL_2026_PRODUCT",
-  "last_updated": "2026-12-04T11:04:19.369246+00:00",
+  "last_updated": "2026-12-05T04:45:08.859Z",
   "final_closure_status": "R6_FORMAL_T11_PASS",
-  "status": "FORMAL_PROMOTED__SITE_PUBLISHED_VERIFIED",
+  "status": "FORMAL_PROMOTED__SITE_PENDING",
   "public_site_publication_receipt_status": "V136_LIVE_VERIFIED",
   "public_daily_2026_10_13_download_sha256": "9f208040c99e46ce8752577be3b77387592d25776f3fb89940e91f727add246d",
   "public_weekly_2026_w41_download_sha256": "cc05e865be0ca86e17d9ca1c83a5f5a77d67b9f176a8058edf5482921f911fc0",
@@ -484,22 +488,21 @@
   "stable_operation_accepted": false,
   "public_remote_readback": {
     "current_daily": "2026-12-04",
-    "homepage": "PASS",
-    "daily_archive": "PASS",
-    "target_body": "PASS",
-    "download_center": "PASS",
-    "target_zip_sha256": "3b0e21f164eb1f8831ca4fd32a0bfef1d3af1ff8855d7a3d8d500f9518864a8c",
-    "remote_body_sha256": "e76125ce156314aa7f06baf3903e293e6a956a8a48365271c40b55d030a87999"
+    "homepage": "PASS_V138",
+    "daily_archive": "PASS_V138_WITHOUT_2026_12_05",
+    "target_body": "HTTP_404",
+    "download_center": "PASS_V138_WITHOUT_2026_12_05",
+    "target_zip_sha256": null
   },
-  "download_integrity": "PASS_REMOTE_BYTES_SHA256",
+  "download_integrity": "NOT_VERIFIED_REMOTE_TARGET_404",
   "public_daily_2026_10_14_download_sha256": "7198e935f91376c06aad940c241be3066617a338a4e6977e3edacd42295927fd",
   "public_daily_2026_10_15_download_sha256": "85bf61157397670325c5c7cfb7853e1436f69c99efacad464ceb55678954b00b",
   "authority_sha_runtime_reconciliation_status": "PASS_V128_LIBRARY_AUTHORITY_AND_SIDECAR_SHA",
-  "current_derived_views_status": "PASS_13_OF_13_EXACT_V127_BYTES",
+  "current_derived_views_status": "PASS_13_OF_13_EXACT_V132_BYTES",
   "producer_automation_status": "UNATTENDED_RELIABILITY_NOT_ACCEPTED",
   "public_daily_2026_10_16_download_sha256": "5ee3f31227ba541f8e3b79a6045c5f25dd13d9c066322327bbf7354b366896ba",
   "public_daily_2026_10_17_download_sha256": "c5da3880a3439a600d27939eaa94df9cfdaf21687fc640813ca552e8073db5e0",
-  "current_package_site_publication_performed": true,
+  "current_package_site_publication_performed": false,
   "stable": false,
   "producer_recovery_2026_10_19": {
     "original_10_15_snapshot": {
@@ -523,7 +526,7 @@
     "completed_at": "2026-10-19T05:17:35.424Z"
   },
   "preflight_blocker_matrix_as_of": "2026-10-19T12:33:36+08:00__HISTORICAL_PRIOR_WORK_PREFLIGHT_DO_NOT_USE_FOR_2026_10_20",
-  "current_daily": "2026-12-04",
+  "current_daily": "2026-12-05",
   "current_weekly": "2026-W48",
   "public_daily_2026_10_20_download_sha256": "e6451e584fea7e43109aae2553c06c5b7fcfdc7353d6e73f8e03e3e2ecb0b93c",
   "public_weekly_2026_w42_download_sha256": "c240fd90c92fc3f61e54a0fc888c821c369cc0bac67e69ae6169d93f22855132",
@@ -591,7 +594,7 @@
     "checked_at": "2026-10-25T06:17:59.722Z",
     "warning": "Only exact Authority baseline SHA is tested; if Authority has moved, Work must reconcile rather than overwrite"
   },
-  "current_run_site_publication_performed": true,
+  "current_run_site_publication_performed": false,
   "reader_baseline_patch": {
     "status": "ALREADY_PRESENT_IN_AUTHORITY_V71__IDEMPOTENT_SKIP",
     "reader_validation": "PASS 2107/2107",
@@ -602,16 +605,16 @@
   "site_only_corrective_republish_attempted": true,
   "site_only_corrective_republish_deployed": true,
   "site_prepublication_audit": "PASS_V113_LOCAL_ONLY_NOT_REMOTE",
-  "site_failure_stage": null,
-  "site_failure_reason": null,
+  "site_failure_stage": "SITE_RELEASE_AUDIT",
+  "site_failure_reason": "SITE_RELEASE_AUDIT_FAIL: 6 historical sensitive-token findings in deployed V138 baseline (monthly/2026-08 and weekly/2026-W35 HTML/download HTML); outside approved legacy-four scope; historical bytes must not be altered.",
   "remote_zip_verification": {
-    "status": "PASS",
+    "status": "TARGET_NOT_DEPLOYED_HTTP_404",
     "last_verified_site_version": 138,
     "targets": [
-      "2026-12-04"
+      "2026-12-05"
     ],
     "sha256": {
-      "2026-12-04": "3b0e21f164eb1f8831ca4fd32a0bfef1d3af1ff8855d7a3d8d500f9518864a8c"
+      "2026-12-05": null
     }
   },
   "current_before": {
@@ -626,7 +629,7 @@
     "monthly": "2026-11",
     "quarterly": "2026-Q3"
   },
-  "current_pointer_sha256": "bf7c6e44ab98f7c788064382f1671f6d8075a514538ea62974bbe5ab63561da0",
+  "current_pointer_sha256": "51b5de838ca1080d0967ae759aeb55a337f118b42548a07c86d99d5d56cfe8be",
   "w43_work_preflight": {
     "chat_final_assets_readback": "PASS_11_OF_11",
     "round2_report_sha256": "05ca5e6d1c98d8cbbdc82503154cb81f312cff0b52cd953b016b8eabb5b8ac85",
@@ -647,12 +650,12 @@
   "public_site_url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site",
   "candidate_products_pending_gates": [],
   "current_run_canonical_promotion_performed": true,
-  "current_run_authority_sha256": "99291dd3ccb6d6afe9f371b6384af8db91137846e24f224653b4528f7c2d875b",
-  "current_run_pointer_sha256": "bf7c6e44ab98f7c788064382f1671f6d8075a514538ea62974bbe5ab63561da0",
+  "current_run_authority_sha256": "1f79d049b25131fd401049b7b9ffc2d927626a1e73320e692a2d210a2055db53",
+  "current_run_pointer_sha256": "51b5de838ca1080d0967ae759aeb55a337f118b42548a07c86d99d5d56cfe8be",
   "stability_status": "LONG_TERM_STABILITY_NOT_ACCEPTED",
-  "external_mirror_readback_status": "PASS_15_OF_15_EXACT_V127_BYTES",
+  "external_mirror_readback_status": "PASS_15_OF_15_EXACT_V132_BYTES",
   "stable_operation_status": "NATURAL_RUN_ACCEPTANCE_PENDING",
-  "derived_state_completeness_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V121",
+  "derived_state_completeness_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V132",
   "correction_backlog_status": "HISTORICAL_DAILY_AND_SITE_BACKLOG_ZERO_AS_OF_2026_11_13",
   "site_source_preparation": {
     "status": "PUSHED_AND_PACKAGED_SAME_ORIGINAL_SITE",
@@ -779,7 +782,7 @@
     }
   },
   "weekly_status": "FORMAL_CANONICAL_PUBLISHED",
-  "site_status": "SITE_PUBLISHED",
+  "site_status": "SITE_PENDING",
   "package_status": "FORMAL_CURRENT_2026_12_01",
   "pending_work_runtime_formalization": false,
   "site_deployment_receipt": {
@@ -799,7 +802,7 @@
   },
   "remaining_product_debt": [],
   "current_run_promoted_products": [
-    "2026-12-04"
+    "2026-12-05"
   ],
   "daily_reconsumed_this_run": false,
   "public_daily_2026_11_02_download_sha256": "dbc114f8d061c0bc60c6f0b5c81f28d8a8c71dc391d2ccd23d528d9642af347c",
@@ -4438,8 +4441,8 @@
   "current_weekly_canonical": "2026-W48",
   "current_monthly": "2026-11",
   "current_quarterly": "2026-Q3",
-  "authority_version": 131,
-  "authority_file_id": "file_00000000069c81fda00aa59b7041e1be",
+  "authority_version": 132,
+  "authority_file_id": "file_000000007fa881f8a24de4300c4eb18a",
   "authority_commit_rule": "R3_SINGLE_AUTHORITY_CAS_ACTIVE",
   "current_read_rule": "PIN_AUTHORITY_VERSION_AND_INTERNAL_POINTER",
   "external_pointer_role": "REPAIRABLE_DERIVED_MIRROR",
@@ -4478,23 +4481,32 @@
   "current_execution_environment": "UNVERIFIED",
   "public_daily_2026_11_21_download_sha256": "cf8e32a5a082d9032d44b27b31d72b9d104e18fb55c0ca9da8bfb83076686b52",
   "latest_reconciler_run": {
-    "target_date": "2026-12-04",
-    "authority_version": 131,
-    "authority_file_id": "file_00000000069c81fda00aa59b7041e1be",
-    "authority_sha256": "99291dd3ccb6d6afe9f371b6384af8db91137846e24f224653b4528f7c2d875b",
-    "pointer_sha256": "bf7c6e44ab98f7c788064382f1671f6d8075a514538ea62974bbe5ab63561da0",
-    "site_version": 138,
-    "public_remote_readback": {
-      "current_daily": "2026-12-04",
-      "homepage": "PASS",
-      "daily_archive": "PASS",
-      "target_body": "PASS",
-      "download_center": "PASS",
-      "target_zip_sha256": "3b0e21f164eb1f8831ca4fd32a0bfef1d3af1ff8855d7a3d8d500f9518864a8c",
-      "remote_body_sha256": "e76125ce156314aa7f06baf3903e293e6a956a8a48365271c40b55d030a87999"
+    "target_date": "2026-12-05",
+    "authority_version": 132,
+    "authority_file_id": "file_000000007fa881f8a24de4300c4eb18a",
+    "authority_sha256": "1f79d049b25131fd401049b7b9ffc2d927626a1e73320e692a2d210a2055db53",
+    "pointer_sha256": "51b5de838ca1080d0967ae759aeb55a337f118b42548a07c86d99d5d56cfe8be",
+    "formal_current": {
+      "daily": "2026-12-05",
+      "weekly": "2026-W48",
+      "monthly": "2026-11",
+      "quarterly": "2026-Q3"
     },
+    "consumer": "eligible=true",
+    "p8g_precommit": "10/10 PASS",
+    "p8g_commit_verification": "10/10 PASS",
     "mirror_readback": "15/15",
-    "target_browser": "NOT_RUN"
+    "target_browser": "NOT_RUN",
+    "site_version": 138,
+    "site_status": "SITE_PENDING",
+    "site_deployment_performed": false,
+    "live_site_current_daily": "2026-12-04",
+    "remote_target_body_http": 404,
+    "remote_target_zip_http": 404,
+    "target_zip_expected_sha256": "a61b3bca0b7c871c73686f813ccaf958181927fb60f86ae6c4152084484e798f",
+    "target_zip_remote_sha256": null,
+    "site_blocker": "SITE_RELEASE_AUDIT_FAIL: 6 historical sensitive-token findings in deployed V138 baseline (monthly/2026-08 and weekly/2026-W35 HTML/download HTML); outside approved legacy-four scope; historical bytes must not be altered.",
+    "environment": "WORK_MANUAL_CONTINUATION"
   },
   "recovery_provenance_2026_11_23": {
     "prior_scheduled_work": {
@@ -4652,9 +4664,10 @@
   "public_daily_2026_11_26_download_sha256": "5666c537b5dbbd9cc3a5653a03545b957a9b235dce6f249be4482fa796fb7f1c",
   "site_verified_on": "2026-12-02",
   "latest_producer_handoff": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
-    "work_consumption": "FORMALLY_PROMOTED"
+    "work_consumption": "FORMALLY_PROMOTED",
+    "original_scheduled_run_status": "FAILED_PRESERVED"
   },
   "post_commit_reconciliation_20261127": {
     "authority_version": 115,
@@ -4834,5 +4847,34 @@
     },
     "mirror_readback": "15/15",
     "target_browser": "NOT_RUN"
+  },
+  "public_daily_2026_12_05_download_sha256": "a61b3bca0b7c871c73686f813ccaf958181927fb60f86ae6c4152084484e798f",
+  "post_commit_reconciliation_20261205": {
+    "target_date": "2026-12-05",
+    "authority_version": 132,
+    "authority_file_id": "file_000000007fa881f8a24de4300c4eb18a",
+    "authority_sha256": "1f79d049b25131fd401049b7b9ffc2d927626a1e73320e692a2d210a2055db53",
+    "pointer_sha256": "51b5de838ca1080d0967ae759aeb55a337f118b42548a07c86d99d5d56cfe8be",
+    "formal_current": {
+      "daily": "2026-12-05",
+      "weekly": "2026-W48",
+      "monthly": "2026-11",
+      "quarterly": "2026-Q3"
+    },
+    "consumer": "eligible=true",
+    "p8g_precommit": "10/10 PASS",
+    "p8g_commit_verification": "10/10 PASS",
+    "mirror_readback": "15/15",
+    "target_browser": "NOT_RUN",
+    "site_version": 138,
+    "site_status": "SITE_PENDING",
+    "site_deployment_performed": false,
+    "live_site_current_daily": "2026-12-04",
+    "remote_target_body_http": 404,
+    "remote_target_zip_http": 404,
+    "target_zip_expected_sha256": "a61b3bca0b7c871c73686f813ccaf958181927fb60f86ae6c4152084484e798f",
+    "target_zip_remote_sha256": null,
+    "site_blocker": "SITE_RELEASE_AUDIT_FAIL: 6 historical sensitive-token findings in deployed V138 baseline (monthly/2026-08 and weekly/2026-W35 HTML/download HTML); outside approved legacy-four scope; historical bytes must not be altered.",
+    "environment": "WORK_MANUAL_CONTINUATION"
   }
 }
