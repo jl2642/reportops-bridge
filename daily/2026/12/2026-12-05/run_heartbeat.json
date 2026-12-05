@@ -4,5 +4,88 @@
   "window_start": "2026-12-04T10:00:00+08:00",
   "window_end": "2026-12-05T10:00:00+08:00",
   "started_at": "2026-12-05T02:11:09.644Z",
-  "queue_for_12_30_work": []
+  "queue_for_12_30_work": [],
+  "execution_mode": "MANUAL_CHAT_RECOVERY_IN_PROGRESS",
+  "original_scheduled_run": {
+    "blob_sha": "f0f011fb145ffced8c33425ccd6a69a364dea27c",
+    "heartbeat": {
+      "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+      "date": "2026-12-05",
+      "window_start": "2026-12-04T10:00:00+08:00",
+      "window_end": "2026-12-05T10:00:00+08:00",
+      "started_at": "2026-12-05T02:11:09.644Z",
+      "queue_for_12_30_work": []
+    },
+    "platform_status": "completed",
+    "run_id": "9351a98f-902c-8322-b28c-11ae422d8a08",
+    "reported_result": "P1 0/4, research 0/5, no final FAILED"
+  },
+  "research_checkpoint": {
+    "status": "UNACCEPTED",
+    "authority_version": 131,
+    "authority_sha256": "99291dd3ccb6d6afe9f371b6384af8db91137846e24f224653b4528f7c2d875b",
+    "policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+    "searches": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "sources": [
+      {
+        "url": "https://www.dtnpf.com/agriculture/web/AG/news/world-policy/article/2026/12/04/oil-snaps-4-week-decline-supply-stay",
+        "title": "Oil Snaps 4-Week Decline; Supply Pressures Stay",
+        "publisher": "DTN",
+        "author": "Barani Krishnan",
+        "publication_original": "12/4/2026 3:18 PM CST",
+        "publication_utc": "2026-12-04T21:18:00Z",
+        "publication_beijing": "2026-12-05T05:18:00+08:00",
+        "claim": "NYMEX January WTI settled at USD83.15/bbl on Dec 4",
+        "support_excerpt": "NYMEX January WTI settled down $1.21, or 1.43%, at $83.15 bbl",
+        "role": "MATERIAL",
+        "support": "DIRECT",
+        "basis": "SETTLEMENT",
+        "observation": "2026-12-04",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      },
+      {
+        "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-give-back-some-gains-65e64b7a",
+        "title": "U.S. Natural Gas Futures Give Back Some Gains",
+        "publisher": "Dow Jones",
+        "publication_original": "Dec 4 1521 ET entry; search timestamp Dec 4 20:24 UTC",
+        "claim": "January NYMEX natural gas settled at $3.5840/mmBtu",
+        "support_excerpt": "Nymex natural gas for January delivery settles down 2.1% at $3.5840/mmBtu",
+        "role": "MATERIAL",
+        "support": "DIRECT",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      },
+      {
+        "url": "https://goodsfu.10jqka.com.cn/20261204/c682572280.shtml",
+        "title": "12月4日全国地区液化气现货报价6866元/吨 较上一日上涨47元/吨",
+        "publisher": "同花顺iFind",
+        "publication_original": "2026-12-04 21:45:29 中国站",
+        "claim": "该机构12月4日全国现货报价6866元/吨",
+        "role": "MATERIAL",
+        "support": "DIRECT",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      },
+      {
+        "url": "https://www.newswire.ca/news-releases/kanata-lng-announces-major-steps-forward-for-proposed-northwest-b-c-energy-project-854943243.html",
+        "title": "Kanata LNG Announces Major Steps Forward for Proposed Northwest B.C. Energy Project",
+        "publisher": "Kanata Clean Power and Climate Technologies Corp",
+        "publication_original": "Dec 04 2026 12:00 ET",
+        "publication_utc": "2026-12-04T17:00:00Z",
+        "claim": "拟提交MPO，规划最高1200万吨/年；未FID",
+        "role": "MATERIAL",
+        "support": "DIRECT",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      }
+    ],
+    "pending": [
+      "A: CLP date-only not current; find timed original",
+      "CORE cross-check",
+      "native gates"
+    ]
+  }
 }
