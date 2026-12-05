@@ -1,11 +1,23 @@
 {
-  "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
   "date": "2026-12-05",
   "window_start": "2026-12-04T10:00:00+08:00",
   "window_end": "2026-12-05T10:00:00+08:00",
   "started_at": "2026-12-05T02:11:09.644Z",
-  "queue_for_12_30_work": [],
-  "execution_mode": "MANUAL_CHAT_RECOVERY_IN_PROGRESS",
+  "queue_for_12_30_work": [
+    {
+      "target_date": "2026-12-05",
+      "cycle": "daily",
+      "status": "PRODUCER_CANDIDATE_PENDING_WORK",
+      "candidate_files_sha256": {
+        "public_core.md": "078615708acd8953532c5d1a0231ddab37561a5cd38a415b6ecdfdf9771936b5",
+        "evidence.json": "ebbdc967449b8c1b7de3dea5c403b4f01e49e831c1ae78d541870f4d7d127572",
+        "evidence_ledger_v2_2026-12-05.csv": "fc9e95405315af034074adc961899a500cca770e2b909488b61d8a9538b25827",
+        "manifest.json": "54473ef91d66b023e90c017b5337f418d3eed222fd3507e81a7e312b759584c5"
+      }
+    }
+  ],
+  "execution_mode": "MANUAL_CHAT",
   "original_scheduled_run": {
     "blob_sha": "f0f011fb145ffced8c33425ccd6a69a364dea27c",
     "heartbeat": {
@@ -87,5 +99,186 @@
       "CORE cross-check",
       "native gates"
     ]
-  }
+  },
+  "target_date": "2026-12-05",
+  "production_provenance": "INTERACTIVE_CHAT_RECOVERY",
+  "original_scheduled_run_status": "FAILED",
+  "original_failure_stage": "BEFORE_POLICY_DRIFT_AND_RESEARCH",
+  "original_heartbeat_blob": "f0f011fb145ffced8c33425ccd6a69a364dea27c",
+  "scheduled_final_heartbeat_written": false,
+  "authority_version": 131,
+  "authority_file_id": "file_00000000069c81fda00aa59b7041e1be",
+  "authority_sha256": "99291dd3ccb6d6afe9f371b6384af8db91137846e24f224653b4528f7c2d875b",
+  "authority_pointer_sha256": "bf7c6e44ab98f7c788064382f1671f6d8075a514538ea62974bbe5ab63561da0",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "post_run_self_audit_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_id_url_check": "8/8",
+  "source_matrix_status": "PASS",
+  "source_binding_status": "PASS",
+  "policy_drift_status": "PASS",
+  "source_url_count_distinct": 6,
+  "evidence_record_count": 8,
+  "ledger_column_count": 43,
+  "ledger_row_count": 8,
+  "cjk_characters_actual": 3633,
+  "signal_card_count": 5,
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "native_gate_execution": {
+    "policy": "PASS",
+    "identity": "PASS",
+    "evidence": "PASS",
+    "v4": "PASS_WITH_WARNINGS",
+    "citation": "PASS",
+    "temporal": "PASS",
+    "content": "PASS",
+    "encoding": "PASS"
+  },
+  "completed_at": "2026-12-05T03:05:53.500898+00:00",
+  "failure_stage": null,
+  "failure_reason": null,
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "candidate_files": [
+    {
+      "name": "public_core.md",
+      "bytes": 17968,
+      "sha256": "078615708acd8953532c5d1a0231ddab37561a5cd38a415b6ecdfdf9771936b5",
+      "git_blob_sha": "77333a6a665a101cc99a17a6d833c12b86d09cc7"
+    },
+    {
+      "name": "evidence.json",
+      "bytes": 18483,
+      "sha256": "ebbdc967449b8c1b7de3dea5c403b4f01e49e831c1ae78d541870f4d7d127572",
+      "git_blob_sha": "608fa20fe3b4a69e1460715b7f240df3a5717b7a"
+    },
+    {
+      "name": "evidence_ledger_v2_2026-12-05.csv",
+      "bytes": 7600,
+      "sha256": "fc9e95405315af034074adc961899a500cca770e2b909488b61d8a9538b25827",
+      "git_blob_sha": "e3f1005a02135eb05050b3002c16c58a134451cf"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 5935,
+      "sha256": "54473ef91d66b023e90c017b5337f418d3eed222fd3507e81a7e312b759584c5",
+      "git_blob_sha": "034799705d3260011a5b0012e179532b2d968b29"
+    }
+  ],
+  "files": {
+    "public_core.md": {
+      "sha256": "078615708acd8953532c5d1a0231ddab37561a5cd38a415b6ecdfdf9771936b5",
+      "blob": "77333a6a665a101cc99a17a6d833c12b86d09cc7"
+    },
+    "evidence.json": {
+      "sha256": "ebbdc967449b8c1b7de3dea5c403b4f01e49e831c1ae78d541870f4d7d127572",
+      "blob": "608fa20fe3b4a69e1460715b7f240df3a5717b7a"
+    },
+    "evidence_ledger_v2_2026-12-05.csv": {
+      "sha256": "fc9e95405315af034074adc961899a500cca770e2b909488b61d8a9538b25827",
+      "blob": "e3f1005a02135eb05050b3002c16c58a134451cf"
+    },
+    "manifest.json": {
+      "sha256": "54473ef91d66b023e90c017b5337f418d3eed222fd3507e81a7e312b759584c5",
+      "blob": "034799705d3260011a5b0012e179532b2d968b29"
+    }
+  },
+  "candidate_files_sha256": {
+    "public_core.md": "078615708acd8953532c5d1a0231ddab37561a5cd38a415b6ecdfdf9771936b5",
+    "evidence.json": "ebbdc967449b8c1b7de3dea5c403b4f01e49e831c1ae78d541870f4d7d127572",
+    "evidence_ledger_v2_2026-12-05.csv": "fc9e95405315af034074adc961899a500cca770e2b909488b61d8a9538b25827",
+    "manifest.json": "54473ef91d66b023e90c017b5337f418d3eed222fd3507e81a7e312b759584c5"
+  },
+  "candidate_readback_status": "PASS_4_OF_4_RAW_BYTES",
+  "manual_recovery_status": "CANDIDATE_PENDING_WORK",
+  "research_recovery_method": "MANUAL_RESEARCH_AFTER_ZERO_SCHEDULED_RESEARCH",
+  "research_rounds": {
+    "channels": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "initial_and_targeted_gap_followup": true
+  },
+  "verified_sources": [
+    {
+      "url": "https://www.dtnpf.com/agriculture/web/AG/news/world-policy/article/2026/12/04/oil-snaps-4-week-decline-supply-stay",
+      "title": "Oil Snaps 4-Week Decline; Supply Pressures Stay",
+      "publisher": "DTN",
+      "publication_time": "2026-12-04T15:18:00-06:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://www.wsj.com/business/energy-oil/oil-prices-extend-losses-as-global-supply-concerns-ease-0ede290f",
+      "title": "Oil Posts Back-to-Back Losses on Abundant Supply Outlook",
+      "publisher": "Dow Jones",
+      "publication_time": "2026-12-04T20:35:00+00:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-give-back-some-gains-65e64b7a",
+      "title": "U.S. Natural Gas Futures Give Back Some Gains",
+      "publisher": "Dow Jones",
+      "publication_time": "2026-12-04T20:24:00+00:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://nenghua.mysteel.com/a/26120415/199B271A8F5EF873.html",
+      "title": "[液化天然气]：旺季不旺，暖冬主导冬季行情",
+      "publisher": "隆众资讯",
+      "publication_time": "2026-12-04T15:31:00+08:00",
+      "verification_method": "SEARCH_RESULT_OBSERVED"
+    },
+    {
+      "url": "https://goodsfu.10jqka.com.cn/20261204/c682572280.shtml",
+      "title": "12月4日全国地区液化气现货报价6866元/吨 较上一日上涨47元/吨",
+      "publisher": "同花顺",
+      "publication_time": "2026-12-04T21:45:29+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://www.newswire.ca/news-releases/kanata-lng-announces-major-steps-forward-for-proposed-northwest-b-c-energy-project-854943243.html",
+      "title": "Kanata LNG Announces Major Steps Forward for Proposed Northwest B.C. Energy Project",
+      "publisher": "Kanata Clean Power and Climate Technologies Corp",
+      "publication_time": "2026-12-04T12:00:00-05:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    }
+  ],
+  "source_gaps": [
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "CLP与交易公告原页仅日期；隆众原页不可读，价格缺确切可用原文。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "缺纯丙丁烷同船期CFR和真实成交；同花顺报价非统一成交。"
+    },
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "缺交易所原始结算和实物流量核验；不同合约周涨跌不比较。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "缺当窗TTF、JKM和液化进气；HH现货缺失。"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "Kanata尚未FID，无融资、承购和批准证据。"
+    }
+  ],
+  "formal_promotion_performed": false,
+  "site_publication_performed": false,
+  "p2_status": "NOT_RUN"
 }
