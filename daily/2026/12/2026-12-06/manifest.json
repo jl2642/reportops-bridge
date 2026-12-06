@@ -57,7 +57,7 @@
   "authority_pointer_sha256": "51b5de838ca1080d0967ae759aeb55a337f118b42548a07c86d99d5d56cfe8be",
   "candidate_files_sha256": {
     "public_core.md": "0f2f2aeae8ee58fc6cc73d7b689175526659658a6e9bf8111762a8ef85226ed4",
-    "evidence.json": "49831df3cf5b9e44b74578e0d1b0fe6dd2ef7aaf7d343fac53d98402d80a07f1",
+    "evidence.json": "63e4910c76000826d580e0e4a3181af6bbff6ee4c8cbe43ce9ffd072497d3736",
     "evidence_ledger_v2_2026-12-06.csv": "e8db2d4f7db18454684a5b88ca284927d0e7ddb4237270fc696f8bd14bfe1fda"
   },
   "warnings": [
@@ -66,7 +66,8 @@
     "CHINA_LNG_EFFECTIVE_DATE_ONLY_NOT_USED_AS_CURRENT",
     "LPG_INDICATIVE_NOT_TRANSACTION",
     "WEEKEND_NO_NEW_SETTLEMENT",
-    "OPEC_COMMENTARY_NOT_NEW_PRODUCTION_FACT"
+    "OPEC_COMMENTARY_NOT_NEW_PRODUCTION_FACT",
+    "E10_CONSUMER_REJECTED_FIRST_RECEIPT__DIRECT_EXACT_DOCUMENT_REOPENED__METADATA_ONLY"
   ],
   "source_gaps": [
     {
@@ -109,7 +110,7 @@
   "product_v3_gate_status": "NOT_APPLICABLE_PUBLIC_V4",
   "unsupported_core_claims": 0,
   "manual_recovery_status": "CANDIDATE_PENDING_WORK",
-  "completed_at": "2026-12-06T04:12:27.260197+00:00",
+  "completed_at": "2026-12-06T04:15:06.946804+00:00",
   "next_work_action": "Consume exact P1 under current Authority; preserve original scheduled failure. No rewrite.",
   "exact_v4_machine_structure_status": "PASS",
   "strict_v2_ledger_status": "PASS",
@@ -151,5 +152,11 @@
     "ledger_sha256": "e8db2d4f7db18454684a5b88ca284927d0e7ddb4237270fc696f8bd14bfe1fda",
     "body_sha256": "0f2f2aeae8ee58fc6cc73d7b689175526659658a6e9bf8111762a8ef85226ed4"
   },
-  "encoding_integrity_status": "PASS_PUBLIC_V4_FILES"
+  "encoding_integrity_status": "PASS_PUBLIC_V4_FILES",
+  "candidate_identity_correction": {
+    "source_id": "E10",
+    "original_evidence_sha256": "49831df3cf5b9e44b74578e0d1b0fe6dd2ef7aaf7d343fac53d98402d80a07f1",
+    "original_manifest_sha256": "2b679c3ac0c1fcb93f5a9bf2276ad538d5a352180da69721f30e453ba8856733",
+    "reason": "Consumer source_identity_receipt_url_mismatch:E10; direct exact canonical document re-opened, no changes to claim, URL, body or Ledger."
+  }
 }
