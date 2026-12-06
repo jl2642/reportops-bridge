@@ -1,22 +1,10 @@
 {
-  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
+  "status": "RUNNING_MANUAL_CANDIDATE_CORRECTION",
   "date": "2026-12-06",
   "window_start": "2026-12-05T10:00:00+08:00",
   "window_end": "2026-12-06T10:00:00+08:00",
   "started_at": "2026-12-06T02:16:33.291Z",
-  "queue_for_12_30_work": [
-    {
-      "target_date": "2026-12-06",
-      "cycle": "daily",
-      "status": "PRODUCER_CANDIDATE_PENDING_WORK",
-      "candidate_files_sha256": {
-        "public_core.md": "0f2f2aeae8ee58fc6cc73d7b689175526659658a6e9bf8111762a8ef85226ed4",
-        "evidence.json": "49831df3cf5b9e44b74578e0d1b0fe6dd2ef7aaf7d343fac53d98402d80a07f1",
-        "evidence_ledger_v2_2026-12-06.csv": "e8db2d4f7db18454684a5b88ca284927d0e7ddb4237270fc696f8bd14bfe1fda",
-        "manifest.json": "2b679c3ac0c1fcb93f5a9bf2276ad538d5a352180da69721f30e453ba8856733"
-      }
-    }
-  ],
+  "queue_for_12_30_work": [],
   "execution_mode": "MANUAL_CHAT",
   "original_scheduled_run": {
     "blob_sha": "e909fc9f65af9fe2d7f75a1427448140be1aa6c8",
@@ -152,7 +140,7 @@
   "failure_stage": null,
   "failure_reason": null,
   "candidate_count": 1,
-  "work_eligible_candidate_count": 1,
+  "work_eligible_candidate_count": 0,
   "candidate_files": [
     {
       "name": "public_core.md",
@@ -289,5 +277,16 @@
   ],
   "formal_promotion_performed": false,
   "site_publication_performed": false,
-  "p2_status": "NOT_RUN"
+  "p2_status": "NOT_RUN",
+  "original_candidate_correction": {
+    "original_heartbeat_blob": "3873163c7e1f947ff0a975733b4ba80962846d62",
+    "original_candidate_files_sha256": {
+      "public_core.md": "0f2f2aeae8ee58fc6cc73d7b689175526659658a6e9bf8111762a8ef85226ed4",
+      "evidence.json": "49831df3cf5b9e44b74578e0d1b0fe6dd2ef7aaf7d343fac53d98402d80a07f1",
+      "evidence_ledger_v2_2026-12-06.csv": "e8db2d4f7db18454684a5b88ca284927d0e7ddb4237270fc696f8bd14bfe1fda",
+      "manifest.json": "2b679c3ac0c1fcb93f5a9bf2276ad538d5a352180da69721f30e453ba8856733"
+    },
+    "consumer_rejection": "source_identity_receipt_url_mismatch:E10",
+    "correction_scope": "Receipt only; canonical document directly reopened; report and ledger unchanged"
+  }
 }
