@@ -4,19 +4,7 @@
   "window_start": "2026-12-04T10:00:00+08:00",
   "window_end": "2026-12-05T10:00:00+08:00",
   "started_at": "2026-12-05T02:11:09.644Z",
-  "queue_for_12_30_work": [
-    {
-      "target_date": "2026-12-05",
-      "cycle": "daily",
-      "status": "PRODUCER_CANDIDATE_PENDING_WORK",
-      "candidate_files_sha256": {
-        "public_core.md": "078615708acd8953532c5d1a0231ddab37561a5cd38a415b6ecdfdf9771936b5",
-        "evidence.json": "ebbdc967449b8c1b7de3dea5c403b4f01e49e831c1ae78d541870f4d7d127572",
-        "evidence_ledger_v2_2026-12-05.csv": "fc9e95405315af034074adc961899a500cca770e2b909488b61d8a9538b25827",
-        "manifest.json": "54473ef91d66b023e90c017b5337f418d3eed222fd3507e81a7e312b759584c5"
-      }
-    }
-  ],
+  "queue_for_12_30_work": [],
   "execution_mode": "MANUAL_CHAT",
   "original_scheduled_run": {
     "blob_sha": "f0f011fb145ffced8c33425ccd6a69a364dea27c",
@@ -112,7 +100,7 @@
   "authority_pointer_sha256": "bf7c6e44ab98f7c788064382f1671f6d8075a514538ea62974bbe5ab63561da0",
   "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
   "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
-  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_status": "FORMAL_PROMOTED",
   "post_run_self_audit_status": "PASS",
   "producer_self_audit_status": "PASS",
   "evidence_claim_role_status": "PASS",
@@ -278,7 +266,24 @@
       "reason": "Kanata尚未FID，无融资、承购和批准证据。"
     }
   ],
-  "formal_promotion_performed": false,
-  "site_publication_performed": false,
-  "p2_status": "NOT_RUN"
+  "formal_promotion_performed": true,
+  "site_publication_performed": true,
+  "p2_status": "NOT_RUN",
+  "formal_release_reconciliation": {
+    "target_date": "2026-12-05",
+    "authority_version": 132,
+    "authority_file_id": "file_000000007fa881f8a24de4300c4eb18a",
+    "authority_sha256": "1f79d049b25131fd401049b7b9ffc2d927626a1e73320e692a2d210a2055db53",
+    "pointer_sha256": "51b5de838ca1080d0967ae759aeb55a337f118b42548a07c86d99d5d56cfe8be",
+    "site_version": 139,
+    "current_verified_site_version": 140,
+    "formal_status": "FORMAL_PROMOTED",
+    "site_status": "SITE_PUBLISHED_VERIFIED",
+    "remote_zip_sha256": "a61b3bca0b7c871c73686f813ccaf958181927fb60f86ae6c4152084484e798f",
+    "remote_provenance": "WORK_V139_V140_VERIFIED__CHAT_CHECKED_V133_FORMAL_ZIP_AND_RUNTIME_RECEIPT__NOT_INDEPENDENT_REMOTE_RETEST",
+    "frozen_heartbeat_blob": "302f858abba92aa518786e5c38c496fe93a6d2ab",
+    "producer_manifest_unchanged": true,
+    "original_scheduled_failure_preserved": true,
+    "reconciled_at": "2026-12-06T07:07:10.955Z"
+  }
 }
