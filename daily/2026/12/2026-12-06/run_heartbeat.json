@@ -4,19 +4,7 @@
   "window_start": "2026-12-05T10:00:00+08:00",
   "window_end": "2026-12-06T10:00:00+08:00",
   "started_at": "2026-12-06T02:16:33.291Z",
-  "queue_for_12_30_work": [
-    {
-      "target_date": "2026-12-06",
-      "cycle": "daily",
-      "status": "PRODUCER_CANDIDATE_PENDING_WORK",
-      "candidate_files_sha256": {
-        "public_core.md": "0f2f2aeae8ee58fc6cc73d7b689175526659658a6e9bf8111762a8ef85226ed4",
-        "evidence.json": "63e4910c76000826d580e0e4a3181af6bbff6ee4c8cbe43ce9ffd072497d3736",
-        "evidence_ledger_v2_2026-12-06.csv": "e8db2d4f7db18454684a5b88ca284927d0e7ddb4237270fc696f8bd14bfe1fda",
-        "manifest.json": "6b5e1b6e7c9a3bb705073192cdc35102665ccf32bfc726ea87a5641249c528f3"
-      }
-    }
-  ],
+  "queue_for_12_30_work": [],
   "execution_mode": "MANUAL_CHAT",
   "original_scheduled_run": {
     "blob_sha": "e909fc9f65af9fe2d7f75a1427448140be1aa6c8",
@@ -121,7 +109,7 @@
   "authority_pointer_sha256": "51b5de838ca1080d0967ae759aeb55a337f118b42548a07c86d99d5d56cfe8be",
   "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
   "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
-  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_status": "FORMAL_PROMOTED",
   "post_run_self_audit_status": "PASS",
   "producer_self_audit_status": "PASS",
   "evidence_claim_role_status": "PASS",
@@ -287,8 +275,8 @@
       "reason": "扩建及维修工期、绿氨项目融资、承购与开工未核实。"
     }
   ],
-  "formal_promotion_performed": false,
-  "site_publication_performed": false,
+  "formal_promotion_performed": true,
+  "site_publication_performed": true,
   "p2_status": "PARTIAL_PREFLIGHT_CONSUMER_PASS_ISOLATED",
   "original_candidate_correction": {
     "original_heartbeat_blob": "3873163c7e1f947ff0a975733b4ba80962846d62",
@@ -308,5 +296,22 @@
     },
     "corrected_native_consumer": "eligible=true; PUBLIC_V4_NATIVE_CONTENT_IDENTITY_EVIDENCE_TEMPORAL_PASS; isolated only",
     "corrected_receipt_identity": "OPENED_EXACT_DOCUMENT"
+  },
+  "formal_release_reconciliation": {
+    "target_date": "2026-12-06",
+    "authority_version": 133,
+    "authority_file_id": "file_00000000770081fd994f97919d3cb3b8",
+    "authority_sha256": "5fa8a354c55a4bf39c81182562732bb86e3b3544e6c173c96b81afc8ee0b1ea5",
+    "pointer_sha256": "85d29c3acd0f459e82f09b748bac9283b662e8d621d16208a51dbcbc1f7ffb73",
+    "site_version": 140,
+    "current_verified_site_version": 140,
+    "formal_status": "FORMAL_PROMOTED",
+    "site_status": "SITE_PUBLISHED_VERIFIED",
+    "remote_zip_sha256": "a87ffcc62e5e9c0ecd91ff54ad4ad95fc1654d3b36eb1004ecd577422f4211de",
+    "remote_provenance": "WORK_V139_V140_VERIFIED__CHAT_CHECKED_V133_FORMAL_ZIP_AND_RUNTIME_RECEIPT__NOT_INDEPENDENT_REMOTE_RETEST",
+    "frozen_heartbeat_blob": "983e3398ffa66878b1d9a7f0127bc784b31368f1",
+    "producer_manifest_unchanged": true,
+    "original_scheduled_failure_preserved": true,
+    "reconciled_at": "2026-12-06T07:07:10.955Z"
   }
 }
