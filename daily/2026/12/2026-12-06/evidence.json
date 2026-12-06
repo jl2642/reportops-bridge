@@ -390,13 +390,13 @@
       "url_identity_status": "PASS",
       "url_verified_date": "2026-12-06",
       "source_identity_receipt": {
-        "verification_method": "CANONICAL_REDIRECT_CONFIRMED",
-        "observed_url": "https://t.co/G6f0JRGR2h",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "observed_url": "https://talkmarkets.com/article/the-cracks-in-opec-and-the-risks-for-us-oil-producers",
         "canonical_url": "https://talkmarkets.com/article/the-cracks-in-opec-and-the-risks-for-us-oil-producers",
         "observed_title": "The Cracks In OPEC And The Risks For U.S. Oil Producers",
         "observed_publisher": "Investing Daily",
         "title_match_status": "EXACT",
-        "verified_at": "2026-12-06T04:11:14.198168+00:00"
+        "verified_at": "2026-12-06T04:15:04.388345+00:00"
       },
       "support": "DIRECT",
       "proxy_disclosure": "NOT_A_PROXY",
