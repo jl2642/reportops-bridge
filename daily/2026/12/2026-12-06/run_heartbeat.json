@@ -4,5 +4,97 @@
   "window_start": "2026-12-05T10:00:00+08:00",
   "window_end": "2026-12-06T10:00:00+08:00",
   "started_at": "2026-12-06T02:16:33.291Z",
-  "queue_for_12_30_work": []
+  "queue_for_12_30_work": [],
+  "execution_mode": "MANUAL_CHAT_RECOVERY_IN_PROGRESS",
+  "original_scheduled_run": {
+    "blob_sha": "e909fc9f65af9fe2d7f75a1427448140be1aa6c8",
+    "heartbeat": {
+      "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+      "date": "2026-12-06",
+      "window_start": "2026-12-05T10:00:00+08:00",
+      "window_end": "2026-12-06T10:00:00+08:00",
+      "started_at": "2026-12-06T02:16:33.291Z",
+      "queue_for_12_30_work": []
+    },
+    "run_id": "51bf2853-c1bc-8328-88f0-96d246320733",
+    "platform_status": "completed",
+    "reported_result": "P1 0/4, research 0/5, no final FAILED"
+  },
+  "research_checkpoint": {
+    "status": "UNACCEPTED",
+    "authority_version": 132,
+    "authority_sha256": "1f79d049b25131fd401049b7b9ffc2d927626a1e73320e692a2d210a2055db53",
+    "policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+    "searches": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "sources": [
+      {
+        "url": "https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-",
+        "publisher": "Euronews",
+        "title": "Qatar Energy minister wishes he could erase 2026 from his memory as 'billions and billions' lost",
+        "publication_original": "5 December 2026 - 13:20 GMT+1; updated 13:31",
+        "publication_time": "2026-12-05T13:20:00+01:00",
+        "claim": "部长称North Field South及部分West设备运输受阻，扩建延迟；East仍预计2027上半年开始运行",
+        "support_excerpt": "vital construction equipment for North Field South and parts of North Field West unable to reach the country",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      },
+      {
+        "url": "https://www.reuters.com/business/energy/hormuz-disruption-delay-qatars-north-field-expansion-minister-says-2026-12-05/",
+        "publisher": "Reuters",
+        "title": "Hormuz disruption to delay Qatar's North Field expansion, minister says",
+        "publication_original": "Dec 5; clockwire publisher time 10:27 GMT",
+        "publication_time": "2026-12-05T10:27:00Z",
+        "timestamp_basis": "https://clockwire.news/story/443125-hormuz-disruption-to-delay-qatar-s-north-field-expansion-minister-says",
+        "claim": "部长称南、西扩建受阻，两套受损液化列车预计2029年中至年底恢复",
+        "support_excerpt": "with full production restored by mid-to-late 2029",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      },
+      {
+        "url": "https://news.10jqka.com.cn/20261205/c682578229.shtml",
+        "publisher": "同花顺iNews/iFind",
+        "title": "〖现货〗12月5日各化工企业LPG出厂价格汇总",
+        "publication_original": "2026-12-05 15:45:22; 中国站，表内更新时间15:45",
+        "publication_time": "2026-12-05T15:45:22+08:00",
+        "claim": "扬子石化民用气出厂报价7000元/吨，较前值下调200元/吨；广州石化7898元/吨、涨跌0；第三方报价非实际成交",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      },
+      {
+        "url": "https://in.marketscreener.com/news/india-s-ioc-approves-1-8-billion-green-ammonia-petrochemical-projects-ce7851d2d18bf52d",
+        "publisher": "Reuters",
+        "title": "India's IOC approves $1.8 billion green ammonia, petrochemical projects",
+        "publication_original": "12/05/2026 06:42 pm IST; modified 06:50 pm IST",
+        "publication_time": "2026-12-05T18:42:00+05:30",
+        "claim": "IOC董事会批准四项合计1664.9亿卢比的投资项目",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      },
+      {
+        "url": "https://www.ndtvprofit.com/business/indian-oils-rs-16-649-crore-bet-green-ammonia-in-tamil-nadu-detergent-raw-material-in-odisha-12422508",
+        "publisher": "NDTV Profit",
+        "title": "Indian Oil’s Rs 16,649-Crore Bet: Green Ammonia In Tamil Nadu, Detergent Raw Material In Odisha",
+        "publication_original": "Dec 05 2026 20:14 IST; updated 20:15 IST",
+        "publication_time": "2026-12-05T20:14:00+05:30",
+        "claim": "IOC四项投资合计16649 crore卢比，绿氨50万吨/年项目仅Stage-I批准",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      },
+      {
+        "url": "https://talkmarkets.com/article/the-cracks-in-opec-and-the-risks-for-us-oil-producers",
+        "publisher": "Investing Daily / Robert Rapier via TalkMarkets",
+        "title": "The Cracks In OPEC And The Risks For U.S. Oil Producers",
+        "publication_original": "Dec 5, 2026 1:58 PM EST",
+        "publication_time": "2026-12-05T13:58:00-05:00",
+        "claim": "评论提出OPEC+分歧可能削弱供应纪律；观点不是新的产量事实",
+        "verification_method": "CANONICAL_REDIRECT_CONFIRMED"
+      }
+    ],
+    "pending": [
+      "A中国LNG挂牌页无当窗明确发布时间，DATA_GAP",
+      "C周末无新增结算，历史参考另列",
+      "生成P1与原生门禁"
+    ]
+  }
 }
