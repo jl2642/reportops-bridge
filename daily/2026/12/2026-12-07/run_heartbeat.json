@@ -1,10 +1,10 @@
 {
-  "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
   "date": "2026-12-07",
   "window_start": "2026-12-06T10:00:00+08:00",
   "window_end": "2026-12-07T10:00:00+08:00",
   "started_at": "2026-12-07T02:35:13.664Z",
-  "execution_mode": "MANUAL_CHAT_RECOVERY_IN_PROGRESS",
+  "execution_mode": "MANUAL_CHAT",
   "original_scheduled_run": {
     "run_id": "baee7433-0664-832e-9d47-7c93148f45ab",
     "platform_status": "completed",
@@ -13,7 +13,19 @@
     "reported_result": "P1 0/4, no business tool calls, no startup or final heartbeat",
     "original_heartbeat": "HTTP_404_CONFIRMED"
   },
-  "queue_for_12_30_work": [],
+  "queue_for_12_30_work": [
+    {
+      "target_date": "2026-12-07",
+      "cycle": "daily",
+      "status": "PRODUCER_CANDIDATE_PENDING_WORK",
+      "candidate_files_sha256": {
+        "public_core.md": "e22408bd9d7ce8808fe72169c2035a7de0c3d78dfafedd037eeee8d14554eb2c",
+        "evidence.json": "05d66cffbd80f15506b8a69c98c463aa7fa682a07d7d3514a4ad1a58e8bb09eb",
+        "evidence_ledger_v2_2026-12-07.csv": "f3b1ba6daa107335858f0c40ebc5c9001e63878a37850ec1cea1f7327e6c8eeb",
+        "manifest.json": "84608d7e64ca3eabc25780c378f6c70764d5f5f4cebb3508921452c0d88907ff"
+      }
+    }
+  ],
   "research_checkpoint": {
     "status": "UNACCEPTED",
     "authority_version": 133,
@@ -48,5 +60,172 @@
       "核验卡塔尔采购增量与前日证据是否重复",
       "原生P1"
     ]
-  }
+  },
+  "target_date": "2026-12-07",
+  "production_provenance": "INTERACTIVE_CHAT_RECOVERY",
+  "original_scheduled_run_status": "FAILED",
+  "original_failure_stage": "TOOL_INTERFACE_DISCOVERY_BEFORE_FIRST_BUSINESS_CALL",
+  "original_heartbeat_status": "HTTP_404",
+  "scheduled_final_heartbeat_written": false,
+  "authority_version": 133,
+  "authority_file_id": "file_00000000770081fd994f97919d3cb3b8",
+  "authority_sha256": "5fa8a354c55a4bf39c81182562732bb86e3b3544e6c173c96b81afc8ee0b1ea5",
+  "authority_pointer_sha256": "85d29c3acd0f459e82f09b748bac9283b662e8d621d16208a51dbcbc1f7ffb73",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "post_run_self_audit_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_id_url_check": "8/8",
+  "source_matrix_status": "PASS",
+  "source_binding_status": "PASS",
+  "policy_drift_status": "PASS",
+  "source_url_count_distinct": 4,
+  "evidence_record_count": 8,
+  "ledger_column_count": 43,
+  "ledger_row_count": 8,
+  "cjk_characters_actual": 3424,
+  "signal_card_count": 4,
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "native_gate_execution": {
+    "policy": "PASS",
+    "identity": "PASS",
+    "evidence": "PASS",
+    "v4": "PASS",
+    "citation": "PASS",
+    "temporal": "PASS",
+    "content": "PASS",
+    "encoding": "PASS"
+  },
+  "completed_at": "2026-12-07T02:40:59.679982+00:00",
+  "failure_stage": null,
+  "failure_reason": null,
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "candidate_files": [
+    {
+      "name": "public_core.md",
+      "bytes": 18198,
+      "sha256": "e22408bd9d7ce8808fe72169c2035a7de0c3d78dfafedd037eeee8d14554eb2c",
+      "git_blob_sha": "93058dfbb927ae03a0c28253f8359894f4a0e0b5"
+    },
+    {
+      "name": "evidence.json",
+      "bytes": 18932,
+      "sha256": "05d66cffbd80f15506b8a69c98c463aa7fa682a07d7d3514a4ad1a58e8bb09eb",
+      "git_blob_sha": "19a2a54ed0de3f39353b1a7574ad2221ccc5fd79"
+    },
+    {
+      "name": "evidence_ledger_v2_2026-12-07.csv",
+      "bytes": 8409,
+      "sha256": "f3b1ba6daa107335858f0c40ebc5c9001e63878a37850ec1cea1f7327e6c8eeb",
+      "git_blob_sha": "47ada1b82a703b58ffcb7efec28ef57ee363ff3a"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 5970,
+      "sha256": "84608d7e64ca3eabc25780c378f6c70764d5f5f4cebb3508921452c0d88907ff",
+      "git_blob_sha": "99f8fd963032ccf5b8d3d24024cab00bb9c7f70c"
+    }
+  ],
+  "files": {
+    "public_core.md": {
+      "sha256": "e22408bd9d7ce8808fe72169c2035a7de0c3d78dfafedd037eeee8d14554eb2c",
+      "blob": "93058dfbb927ae03a0c28253f8359894f4a0e0b5"
+    },
+    "evidence.json": {
+      "sha256": "05d66cffbd80f15506b8a69c98c463aa7fa682a07d7d3514a4ad1a58e8bb09eb",
+      "blob": "19a2a54ed0de3f39353b1a7574ad2221ccc5fd79"
+    },
+    "evidence_ledger_v2_2026-12-07.csv": {
+      "sha256": "f3b1ba6daa107335858f0c40ebc5c9001e63878a37850ec1cea1f7327e6c8eeb",
+      "blob": "47ada1b82a703b58ffcb7efec28ef57ee363ff3a"
+    },
+    "manifest.json": {
+      "sha256": "84608d7e64ca3eabc25780c378f6c70764d5f5f4cebb3508921452c0d88907ff",
+      "blob": "99f8fd963032ccf5b8d3d24024cab00bb9c7f70c"
+    }
+  },
+  "candidate_files_sha256": {
+    "public_core.md": "e22408bd9d7ce8808fe72169c2035a7de0c3d78dfafedd037eeee8d14554eb2c",
+    "evidence.json": "05d66cffbd80f15506b8a69c98c463aa7fa682a07d7d3514a4ad1a58e8bb09eb",
+    "evidence_ledger_v2_2026-12-07.csv": "f3b1ba6daa107335858f0c40ebc5c9001e63878a37850ec1cea1f7327e6c8eeb",
+    "manifest.json": "84608d7e64ca3eabc25780c378f6c70764d5f5f4cebb3508921452c0d88907ff"
+  },
+  "candidate_readback_status": "PASS_4_OF_4_RAW_BYTES",
+  "manual_recovery_status": "CANDIDATE_PENDING_WORK",
+  "research_recovery_method": "MANUAL_RESEARCH_AFTER_ZERO_SCHEDULED_RESEARCH",
+  "research_rounds": {
+    "channels": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "initial_and_targeted_gap_followup": true
+  },
+  "verified_sources": [
+    {
+      "url": "https://uk.marketscreener.com/news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-ce7851d2d08af32c",
+      "title": "Oil slips for third session on concerns about rising supplies, US economy",
+      "publisher": "MarketScreener",
+      "publication_time": "2026-12-07T00:50:00+00:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://uk.marketscreener.com/news/india-supertanker-among-vessels-attacked-off-uae-over-the-weekend-ce7851d2d08bff20",
+      "title": "India supertanker among vessels attacked off UAE over the weekend",
+      "publisher": "MarketScreener",
+      "publication_time": "2026-12-07T00:16:00+00:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://thepeninsulaqatar.com/article/06/12/2026/first-nfe-lng-train-will-begin-production-in-h1-2027",
+      "title": "‘First NFE LNG train will begin production in H1 2027’",
+      "publisher": "The Peninsula",
+      "publication_time": "2026-12-06T09:13:00+03:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
+      "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+      "publisher": "OilPrice.com",
+      "publication_time": "2026-12-06T16:00:00-06:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    }
+  ],
+  "source_gaps": [
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "国内LNG、管道气实际成交与新增到港未取得当窗可核原文。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "国内LPG当窗报价、真实成交、纯丙丁烷到岸及库存缺合格资料。"
+    },
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "仅早盘油价，缺合约标识、交易所结算及新增官方供需数据。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "缺当窗JKM、TTF、Henry Hub现货及直接船流；月度估计仅评论转引。"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "美国LNG购买合同条款及交付进度、海事事件的实际货损、保险费与停航未核实。"
+    }
+  ],
+  "formal_promotion_performed": false,
+  "site_publication_performed": false,
+  "p2_status": "NOT_RUN"
 }
