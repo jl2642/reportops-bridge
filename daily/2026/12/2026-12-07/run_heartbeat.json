@@ -1,0 +1,52 @@
+{
+  "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+  "date": "2026-12-07",
+  "window_start": "2026-12-06T10:00:00+08:00",
+  "window_end": "2026-12-07T10:00:00+08:00",
+  "started_at": "2026-12-07T02:35:13.664Z",
+  "execution_mode": "MANUAL_CHAT_RECOVERY_IN_PROGRESS",
+  "original_scheduled_run": {
+    "run_id": "baee7433-0664-832e-9d47-7c93148f45ab",
+    "platform_status": "completed",
+    "started_at": "2026-12-07T02:11:07.844378Z",
+    "completed_at": "2026-12-07T02:11:23.143609Z",
+    "reported_result": "P1 0/4, no business tool calls, no startup or final heartbeat",
+    "original_heartbeat": "HTTP_404_CONFIRMED"
+  },
+  "queue_for_12_30_work": [],
+  "research_checkpoint": {
+    "status": "UNACCEPTED",
+    "authority_version": 133,
+    "authority_sha256": "5fa8a354c55a4bf39c81182562732bb86e3b3544e6c173c96b81afc8ee0b1ea5",
+    "searches": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "sources": [
+      {
+        "url": "https://new.streetinsider.com/Reuters/India%2Bsupertanker%2Bamong%2Bvessels%2Battacked%2Boff%2BUAE%2Bover%2Bthe%2Bweekend/27441140.html",
+        "publisher": "StreetInsider (Reuters wire)",
+        "publication_time": "2026-12-06T19:18:00-05:00",
+        "title": "India supertanker among vessels attacked off UAE over the weekend",
+        "claim": "Reuters报道印度航运部长确认油轮遭袭，船员安全；Marisks估计48小时内可能发生6起油轮事件，非确认损失",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      },
+      {
+        "url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
+        "publisher": "OilPrice.com",
+        "publication_time": "2026-12-06T16:00:00-06:00",
+        "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+        "claim": "评论引用Kpler估算亚洲11月LNG进口2265万吨，欧洲1074万吨；数据非当窗现货或船流原始数据",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      }
+    ],
+    "pending": [
+      "寻找当窗直接油价原文及确定时区的国内来源",
+      "核验卡塔尔采购增量与前日证据是否重复",
+      "原生P1"
+    ]
+  }
+}
