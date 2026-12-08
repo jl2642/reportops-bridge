@@ -1,0 +1,224 @@
+{
+  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
+  "date": "2026-12-08",
+  "target_date": "2026-12-08",
+  "window_start": "2026-12-07T10:00:00+08:00",
+  "window_end": "2026-12-08T10:00:00+08:00",
+  "started_at": "2026-12-08T02:20:06Z",
+  "completed_at": "2026-12-08T03:40:47.475Z",
+  "execution_mode": "DOT_INTERACTIVE_RECOVERY",
+  "production_provenance": "DOT_T2_EDITORIAL_R1_AND_USER_AUTHORIZED_QUEUE_HANDOFF",
+  "original_scheduled_run_status": "FAILED",
+  "original_scheduled_run": {
+    "run_id": "17a39071-b39c-8320-931c-e7e328a7e914",
+    "platform_status": "completed",
+    "started_at": "2026-12-08T02:11:03.085792Z",
+    "completed_at": "2026-12-08T02:11:21.329345Z",
+    "reported_result": "No P1; 0/4; initial GitHub GET 404; heartbeat creation NOT_RUN.",
+    "original_heartbeat": "HTTP_404_CONFIRMED"
+  },
+  "original_failure_stage": "HEARTBEAT_CREATE_NOT_EXECUTED_AFTER_INITIAL_404",
+  "original_heartbeat_status": "HTTP_404",
+  "scheduled_final_heartbeat_written": false,
+  "authority_version": 135,
+  "authority_file_id": "file_00000000168c81f5984b2afeb47d355b",
+  "authority_sha256": "1e46c901d5ba2a684dbbf70f70495f7e77f7e9f1f312cd12b146aad7daa246d6",
+  "authority_pointer_sha256": "058baa4c0e526453c01e54dec392e90077e341025d39df403e01d8737e282fd6",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "post_run_self_audit_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_id_url_check": "10/10",
+  "source_matrix_status": "PASS",
+  "source_binding_status": "PASS",
+  "policy_drift_status": "PASS",
+  "source_url_count_distinct": 7,
+  "evidence_record_count": 10,
+  "ledger_column_count": 43,
+  "ledger_row_count": 10,
+  "cjk_characters_actual": 3239,
+  "signal_card_count": 4,
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "native_gate_execution": {
+    "policy": "PASS",
+    "v4": "PASS",
+    "citation": "PASS",
+    "evidence": "PASS_WITH_WARNINGS",
+    "identity": "PASS",
+    "temporal": "PASS",
+    "content": "PASS",
+    "encoding": "PASS"
+  },
+  "warnings": [
+    "B_EXACT_QUOTE_AND_SPREAD_DATA_GAP",
+    "JOGMEC_PRIMARY_DATE_ONLY__TIMED_REPORT_CONFIRMATION",
+    "JOGMEC_FY_2025_OBSERVATION_AGE_NONBLOCKING",
+    "EARLIER_CRUDE_CONTRACT_IDENTITIES_UNSPECIFIED",
+    "HORMUZ_NOTICE_EXACT_PUBLICATION_TIME_UNKNOWN__TIMED_REUTERS_CORROBORATION"
+  ],
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "媒体结算缺明确期货合约月份；未证实个别实物升贴水与运费。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "美国天然气期货有结算，但实物Henry Hub、可信同窗口TTF/JKM、独立船流缺合格原文。Enercast网页会按日内周期更新，未固定截点快照。UKMTO单船通报已核；货损、延时、通航量及市场运费尚无当窗实证。"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "当日厂站指数已核；真实LNG订单或实际提货未核，国内公告不代表实际成交。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "已定向检索并尝试打开金联创/隆众现货动态、生意社快讯；稳定可见的公开正文不足以确认当窗同口径纯丙烷/丁烷价格、实际成交与可比价差。旧观察不冒充当窗。"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "签约价格披露已核；交割批准及实际利用率未发生或不可证实，不纳入当期供给。"
+    }
+  ],
+  "failure_stage": null,
+  "failure_reason": null,
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "candidate_files": [
+    {
+      "name": "public_core.md",
+      "bytes": 18058,
+      "sha256": "e1f9f3f997d3852ead6cd1c4994206d143149de0adfdd132bb4af50473b5e496",
+      "git_blob_sha": "fc5658a38d4d8afc2639a0ace05ce04303fd4a07"
+    },
+    {
+      "name": "evidence.json",
+      "bytes": 26530,
+      "sha256": "6a86d239479b6f07dab6a8661ebe361f23e573fbcf5fefee04a36839315adbf9",
+      "git_blob_sha": "af69c52496a75a95a13513e8d9fffd75b9a1bfc3"
+    },
+    {
+      "name": "evidence_ledger_v2_2026-12-08.csv",
+      "bytes": 11271,
+      "sha256": "c7cf24a7bf1abba8adc8fea826b8d56e352fdfbf75eb1a687cb60b1212e6a25f",
+      "git_blob_sha": "737a566c50b3a03679a658bf93caae152179f16f"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 9102,
+      "sha256": "a8156f8788e3ba78b361a2cdb59ff18d174b921f452e4b431acf6d0aa2ec8b0d",
+      "git_blob_sha": "cb3d06171deaf57eefa8c7526cb87d6e6cc9a7e1"
+    }
+  ],
+  "files": {
+    "public_core.md": {
+      "sha256": "e1f9f3f997d3852ead6cd1c4994206d143149de0adfdd132bb4af50473b5e496",
+      "blob": "fc5658a38d4d8afc2639a0ace05ce04303fd4a07"
+    },
+    "evidence.json": {
+      "sha256": "6a86d239479b6f07dab6a8661ebe361f23e573fbcf5fefee04a36839315adbf9",
+      "blob": "af69c52496a75a95a13513e8d9fffd75b9a1bfc3"
+    },
+    "evidence_ledger_v2_2026-12-08.csv": {
+      "sha256": "c7cf24a7bf1abba8adc8fea826b8d56e352fdfbf75eb1a687cb60b1212e6a25f",
+      "blob": "737a566c50b3a03679a658bf93caae152179f16f"
+    },
+    "manifest.json": {
+      "sha256": "a8156f8788e3ba78b361a2cdb59ff18d174b921f452e4b431acf6d0aa2ec8b0d",
+      "blob": "cb3d06171deaf57eefa8c7526cb87d6e6cc9a7e1"
+    }
+  },
+  "candidate_files_sha256": {
+    "public_core.md": "e1f9f3f997d3852ead6cd1c4994206d143149de0adfdd132bb4af50473b5e496",
+    "evidence.json": "6a86d239479b6f07dab6a8661ebe361f23e573fbcf5fefee04a36839315adbf9",
+    "evidence_ledger_v2_2026-12-08.csv": "c7cf24a7bf1abba8adc8fea826b8d56e352fdfbf75eb1a687cb60b1212e6a25f",
+    "manifest.json": "a8156f8788e3ba78b361a2cdb59ff18d174b921f452e4b431acf6d0aa2ec8b0d"
+  },
+  "candidate_readback_status": "PASS_4_OF_4_RAW_BYTES",
+  "readback_rounds": 2,
+  "queue_for_12_30_work": [
+    {
+      "target_date": "2026-12-08",
+      "cycle": "daily",
+      "status": "PRODUCER_CANDIDATE_PENDING_WORK",
+      "candidate_files_sha256": {
+        "public_core.md": "e1f9f3f997d3852ead6cd1c4994206d143149de0adfdd132bb4af50473b5e496",
+        "evidence.json": "6a86d239479b6f07dab6a8661ebe361f23e573fbcf5fefee04a36839315adbf9",
+        "evidence_ledger_v2_2026-12-08.csv": "c7cf24a7bf1abba8adc8fea826b8d56e352fdfbf75eb1a687cb60b1212e6a25f",
+        "manifest.json": "a8156f8788e3ba78b361a2cdb59ff18d174b921f452e4b431acf6d0aa2ec8b0d"
+      }
+    }
+  ],
+  "research_rounds": {
+    "channels": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "initial_and_targeted_gap_followup": true,
+    "editorial_delta": "UKMTO/Reuters materials support one LNG transport incident."
+  },
+  "verified_sources": [
+    {
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision/card/rising-crude-supplies-outweigh-concerns-over-middle-east-tanker-attacks-oil-prices-settle-at-two-week-lows--073rlrgw6aTg4vIGcUlN",
+      "title": "Rising crude supplies outweigh concerns over Middle East tanker attacks. Oil prices settle at two-week lows.",
+      "publisher": "MarketWatch",
+      "publication_time": "2026-12-07T20:28:23+00:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://finance.sina.com.cn/money/future/roll/2026-12-07/doc-inkcimun3274967.shtml",
+      "title": "〖SHPGX交易及数据指数发布〗",
+      "publisher": "新浪财经",
+      "publication_time": "2026-12-07T19:40:00+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://www.jogmec.go.jp/english/news/release/release_00467.html",
+      "title": "Results of the FY2026 Surveys: LNG Handling Volume and Destination Restrictions in SPAs by Japanese Companies",
+      "publisher": "Japan Organization for Metals and Energy Security (JOGMEC)",
+      "publication_time": "2026-12-07",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ovintiv-announces-agreement-to-acquire-csv-midstream-solutions-corp-302959047.html",
+      "title": "Ovintiv Announces Agreement to Acquire CSV Midstream Solutions Corp.",
+      "publisher": "PR Newswire",
+      "publication_time": "2026-12-07T06:30:00-05:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-higher-u-s-supplies-c3f2aeab",
+      "title": "Natural Gas Tumbles 3% on Warmer Trend",
+      "publisher": "The Wall Street Journal",
+      "publication_time": "2026-12-07T20:29:00+00:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_237_26.pdf?rev=64e84d0b62fe4b3e91f70813a1b9e9f1#page=1",
+      "title": "UKMTO WARNING 237-26 - ATTACK",
+      "publisher": "UK Maritime Trade Operations",
+      "publication_time": "2026-12-07",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    },
+    {
+      "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
+      "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+      "publisher": "Reuters",
+      "publication_time": "2026-12-08T01:57:14+00:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT"
+    }
+  ],
+  "formal_promotion_performed": false,
+  "site_publication_performed": false,
+  "p2_status": "NOT_RUN"
+}
