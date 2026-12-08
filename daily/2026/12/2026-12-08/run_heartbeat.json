@@ -26,7 +26,7 @@
   "authority_pointer_sha256": "058baa4c0e526453c01e54dec392e90077e341025d39df403e01d8737e282fd6",
   "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
   "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
-  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_status": "FORMAL_PROMOTED",
   "post_run_self_audit_status": "PASS",
   "producer_self_audit_status": "PASS",
   "evidence_claim_role_status": "PASS",
@@ -143,19 +143,7 @@
   },
   "candidate_readback_status": "PASS_4_OF_4_RAW_BYTES",
   "readback_rounds": 2,
-  "queue_for_12_30_work": [
-    {
-      "target_date": "2026-12-08",
-      "cycle": "daily",
-      "status": "PRODUCER_CANDIDATE_PENDING_WORK",
-      "candidate_files_sha256": {
-        "public_core.md": "e1f9f3f997d3852ead6cd1c4994206d143149de0adfdd132bb4af50473b5e496",
-        "evidence.json": "6a86d239479b6f07dab6a8661ebe361f23e573fbcf5fefee04a36839315adbf9",
-        "evidence_ledger_v2_2026-12-08.csv": "c7cf24a7bf1abba8adc8fea826b8d56e352fdfbf75eb1a687cb60b1212e6a25f",
-        "manifest.json": "a8156f8788e3ba78b361a2cdb59ff18d174b921f452e4b431acf6d0aa2ec8b0d"
-      }
-    }
-  ],
+  "queue_for_12_30_work": [],
   "research_rounds": {
     "channels": [
       "C",
@@ -218,7 +206,18 @@
       "verification_method": "OPENED_EXACT_DOCUMENT"
     }
   ],
-  "formal_promotion_performed": false,
-  "site_publication_performed": false,
-  "p2_status": "NOT_RUN"
+  "formal_promotion_performed": true,
+  "site_publication_performed": true,
+  "p2_status": "NOT_RUN",
+  "formal_release_reconciliation": {
+    "authority_version": 136,
+    "authority_file_id": "file_00000000d0fc81f49f5a4b31ee669df2",
+    "authority_sha256": "dde52fe7d04d353728f5c53201147cc567fd060c0163b5ce4c92b83d4e5b625c",
+    "public_site_version": 142,
+    "formal_release_run_id": "57d5060b-cc40-8327-b82a-85e2ec26aa6f",
+    "remote_zip_sha256": "cc4061757b0c3dec91ea73befa7412f699b4ac7084ed4d28ca8ce9dbde02c99e",
+    "formal_manifest_blob_preserved": "cb3d06171deaf57eefa8c7526cb87d6e6cc9a7e1",
+    "original_heartbeat_blob": "174ebba19979a630413940c5395c3c6da47e5ee2",
+    "verification": "V136_FORMAL_PAYLOAD_SHA_MATCH_3_OF_3_AND_12_30_REMOTE_RECEIPT_INHERITED"
+  }
 }
