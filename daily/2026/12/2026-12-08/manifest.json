@@ -1,0 +1,236 @@
+{
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "target_date": "2026-12-08",
+  "window_start": "2026-12-07T10:00:00+08:00",
+  "window_end": "2026-12-08T10:00:00+08:00",
+  "scheduled_for": "10:15 Asia/Shanghai",
+  "execution_mode": "DOT_INTERACTIVE_RECOVERY",
+  "original_scheduled_run_status": "FAILED_TO_DELIVER_P1__PLATFORM_COMPLETED",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_queue_eligible": false,
+  "authority_version": 135,
+  "producer_authority_version": 135,
+  "authority_file_id": "file_00000000168c81f5984b2afeb47d355b",
+  "authority_sha256": "1e46c901d5ba2a684dbbf70f70495f7e77f7e9f1f312cd12b146aad7daa246d6",
+  "producer_authority_sha256": "1e46c901d5ba2a684dbbf70f70495f7e77f7e9f1f312cd12b146aad7daa246d6",
+  "authority_pointer_sha256": "058baa4c0e526453c01e54dec392e90077e341025d39df403e01d8737e282fd6",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "candidate_files_sha256": {
+    "evidence.json": "6a86d239479b6f07dab6a8661ebe361f23e573fbcf5fefee04a36839315adbf9",
+    "evidence_ledger_v2_2026-12-08.csv": "c7cf24a7bf1abba8adc8fea826b8d56e352fdfbf75eb1a687cb60b1212e6a25f",
+    "public_core.md": "e1f9f3f997d3852ead6cd1c4994206d143149de0adfdd132bb4af50473b5e496"
+  },
+  "signal_card_count": 4,
+  "cjk_characters_actual": 3239,
+  "evidence_record_count": 10,
+  "source_url_count_distinct": 7,
+  "source_identity_gate_status": "PASS_V2",
+  "inline_citation_gate_status": "PASS",
+  "inline_clickable_evidence_count": 28,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "signal_priority_ranking": [
+    "D 霍尔木兹新增LNG运输事件及履约不确定性",
+    "C 原油结算",
+    "A 国内LNG厂站指数",
+    "D 日本LNG合同调查"
+  ],
+  "source_binding_id_url_check": "10/10",
+  "window_status": "PASS_IN_WINDOW_OBSERVATIONS__DATED_PRIMARY_TIME_LIMIT_DISCLOSED",
+  "window_eligible_unique_source_count": 7,
+  "window_eligible_evidence_record_count": 10,
+  "ledger_column_count": 43,
+  "ledger_row_count": 10,
+  "strict_v2_ledger_status": "PASS_WITH_WARNINGS",
+  "evidence_status": "PASS_WITH_WARNINGS",
+  "policy_drift_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "encoding_integrity_status": "PASS_PUBLIC_V4_FILES",
+  "unsupported_core_claims": 0,
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "source_matrix_status": "PASS_WITH_B_DATA_GAP",
+  "producer_self_audit_status": "PASS",
+  "unverified_source_count": 0,
+  "unverified_external_source_count": 0,
+  "guessed_url_count": 0,
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "媒体结算缺明确期货合约月份；未证实个别实物升贴水与运费。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "美国天然气期货有结算，但实物Henry Hub、可信同窗口TTF/JKM、独立船流缺合格原文。Enercast网页会按日内周期更新，未固定截点快照。UKMTO单船通报已核；货损、延时、通航量及市场运费尚无当窗实证。"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "当日厂站指数已核；真实LNG订单或实际提货未核，国内公告不代表实际成交。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "已定向检索并尝试打开金联创/隆众现货动态、生意社快讯；稳定可见的公开正文不足以确认当窗同口径纯丙烷/丁烷价格、实际成交与可比价差。旧观察不冒充当窗。"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "签约价格披露已核；交割批准及实际利用率未发生或不可证实，不纳入当期供给。"
+    }
+  ],
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "MarketWatch与Reuters收盘原文",
+      "admitted": [
+        "E01",
+        "E02"
+      ],
+      "excluded": "Reuters滚动页早盘首发时间不可用于其收盘更新。"
+    },
+    {
+      "channel": "D",
+      "checked": "JOGMEC、时刻明确的Reuters转引、WSJ、Enercast、UKMTO 237-26及Reuters当窗报道",
+      "admitted": [
+        "E05",
+        "E06",
+        "E08",
+        "E09",
+        "E10"
+      ],
+      "excluded": "Enercast动态页未固定截点；不使用亚洲JKM报价聚合。"
+    },
+    {
+      "channel": "A",
+      "checked": "SHPGX署名指数、重庆中心日度指数及项目竞拍公告",
+      "admitted": [
+        "E03",
+        "E04"
+      ],
+      "excluded": "重庆中心备选索引日期精度不足以给出首发时间；竞拍公告非执行数据。"
+    },
+    {
+      "channel": "B",
+      "checked": "隆众市场汇总、金联创丙烷栏目、生意社快讯、Baltic Exchange",
+      "admitted": [],
+      "excluded": "栏目或搜索摘要不代替当日可核引文；12月4日波罗的海仅旧样本，不冒充今日。"
+    },
+    {
+      "channel": "E",
+      "checked": "Ovintiv原始署名发布稿、DOE公告、MOL官方公告",
+      "admitted": [
+        "E07"
+      ],
+      "excluded": "Corpus Christi政策原始披露在窗口前；单船租约未优先。"
+    }
+  ],
+  "historical_references_not_current": [
+    {
+      "commodity": "TTF",
+      "observation_date": "2026-12-01",
+      "formal_daily": "2026-12-02",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/TTF-Falls-to-91-as-Spot-LNG-Arbitrage-Favors-Europe-Over-Asia.html"
+    },
+    {
+      "commodity": "DCE LPG",
+      "observation_date": "2026-12-03",
+      "formal_daily": "2026-12-04",
+      "url": "https://energy.cngold.org/c/2026-12-03/c10920035.html"
+    }
+  ],
+  "native_gate_execution": {
+    "policy": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "policy.json",
+      "provenance": "INHERITED_UNCHANGED_V135_POLICY_AND_GITHUB_MIRROR"
+    },
+    "v4": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "v4.json"
+    },
+    "citation": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "citation.json"
+    },
+    "evidence": {
+      "exit_code": 0,
+      "status": "PASS_WITH_WARNINGS",
+      "receipt": "evidence.json"
+    },
+    "identity": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "identity.json"
+    },
+    "temporal": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "temporal.json"
+    },
+    "content": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "content.json"
+    }
+  },
+  "consumer_status": "NOT_RUN_OUT_OF_SCOPE",
+  "reader_status": "NOT_RUN_OUT_OF_SCOPE",
+  "lineage_status": "NOT_RUN_OUT_OF_SCOPE",
+  "p8g_status": "NOT_RUN_OUT_OF_SCOPE",
+  "canonical_mutation_performed": false,
+  "site_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "work_may_rewrite": false,
+  "frozen_at": "2026-12-08T03:02:01.084941+00:00",
+  "next_action": "经批准将四件套接入现有 GitHub 日期目录、逐件回读，再写最后 SUCCESS Heartbeat；由原 Work 消费。",
+  "warnings": [
+    "B_EXACT_QUOTE_AND_SPREAD_DATA_GAP",
+    "JOGMEC_PRIMARY_DATE_ONLY__TIMED_REPORT_CONFIRMATION",
+    "JOGMEC_FY_2025_OBSERVATION_AGE_NONBLOCKING",
+    "EARLIER_CRUDE_CONTRACT_IDENTITIES_UNSPECIFIED",
+    "HORMUZ_NOTICE_EXACT_PUBLICATION_TIME_UNKNOWN__TIMED_REUTERS_CORROBORATION"
+  ],
+  "executive_cjk_actual": 253,
+  "key_signal_cjk_actual": 1568,
+  "china_chain_cjk_actual": 171,
+  "global_energy_cjk_actual": 138,
+  "industry_operator_cjk_actual": 182,
+  "signal_card_cjk_actual": [
+    361,
+    391,
+    389,
+    415
+  ],
+  "formal_queue_state_at_freeze": "HANDOFF_PREPARED__GITHUB_4_OF_4_AND_SUCCESS_HEARTBEAT_NOT_WRITTEN",
+  "production_provenance": "DOT_T2_EDITORIAL_DELTA_AFTER_INDEPENDENT_PROJECT_REVIEW",
+  "post_run_self_audit_status": "PASS",
+  "editorial_revision": {
+    "original_isolated_manifest_sha256": "34107140c195589beb5a62d21e25edfd2d47930c2481cc6a9248344da577332b",
+    "original_zip_sha256": "8c847c23db430e5dc0b3792df2309817473d48f6fea1d5f6f1e59c2ab92e5956",
+    "project_review_url": "https://chatgpt.com/c/6b175e90-1200-83e8-a646-77627fb5f9d2?messageId=d623e5bd-99e0-40c7-87cb-8c19ccf22921",
+    "unchanged_prior_evidence_records": 8,
+    "additional_sources": 2,
+    "additional_atomic_claims": 1,
+    "editorial_delta": "新增首卡海运事件；加拿大并购降为全球能源段落；未重跑全量检索。",
+    "expanded_project_acceptance": "NOT_RUN"
+  }
+}
