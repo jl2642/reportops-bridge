@@ -280,9 +280,7 @@
     "updated_at": "2026-12-08T04:47:57.585939+00:00"
   },
   "authority_sha_runtime_reconciliation_status": "PASS_V138_LIBRARY_AUTHORITY_AND_SIDECAR_SHA",
-  "remaining_product_debt": [
-    "Weekly 2026-W49: NOT_READY__FORMAL_PREACCEPTANCE_NOT_COMPLETE"
-  ],
+  "remaining_product_debt": [],
   "current_run_promoted_products": [
     "2026-12-08"
   ],
