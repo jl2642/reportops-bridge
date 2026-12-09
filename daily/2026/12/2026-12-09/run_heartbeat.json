@@ -151,15 +151,13 @@
   },
   "candidate_count": 1,
   "work_eligible_candidate_count": 1,
-  "formal_promotion_performed": false,
-  "site_publication_performed": false,
+  "formal_promotion_performed": true,
+  "site_publication_performed": true,
   "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
   "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
-  "queue_for_12_30_work": [
-    "2026-12-09"
-  ],
+  "queue_for_12_30_work": [],
   "completed_at": "2026-12-09T03:47:47.090Z",
-  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_status": "FORMAL_PROMOTED",
   "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
   "post_run_self_audit_status": "PASS",
   "producer_self_audit_status": "PASS",
@@ -418,7 +416,7 @@
     }
   ],
   "p2_status": "NOT_RUN",
-  "canonical_mutation_performed": false,
+  "canonical_mutation_performed": true,
   "bounded_correction": {
     "work_run_id": "58211dfb-378c-832e-a923-e7ec08776f67",
     "reason": "ORIGINAL_SOURCE_PUBLICATION_TIME_DATE_ONLY",
@@ -439,5 +437,18 @@
     "original_work_failed_before_consumer": true,
     "additional_work_launched": false
   },
-  "window_status": "PASS_ALL_ADMITTED_SOURCES_EXACT_CLOCK_AND_TIMEZONE"
+  "window_status": "PASS_ALL_ADMITTED_SOURCES_EXACT_CLOCK_AND_TIMEZONE",
+  "formal_release_reconciliation": {
+    "authority_version": 139,
+    "authority_file_id": "file_00000000275481fdbb3e2620cabf5a44",
+    "authority_sha256": "39cb104d1140395a77db945c4a1bb3b492833e265d4f06b36df9a7a991864531",
+    "public_site_version": 144,
+    "site_deployment_id": "appgdep_6b18e12276608191b60feddb185b3bb8",
+    "site_source_commit": "8a5d1fc7969fcea5aa517df2607a1dc1f713801d",
+    "remote_zip_sha256": "8d5ac9ce564cec10c3b6b86b3cff4db146d85119a3ce66e81706c7919aee8ab5",
+    "formal_manifest_blob_preserved": null,
+    "original_heartbeat_blob": "8b71bf739e44a76c9020da534187924d0cbfb9fa",
+    "execution_mode": "DOT_NATIVE_FORMAL_RELEASE",
+    "verification": "EXACT_COMMITTED_PACKAGE_AND_SITE_REMOTE_BYTES_VERIFIED"
+  }
 }
