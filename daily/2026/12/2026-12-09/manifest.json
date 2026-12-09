@@ -1,0 +1,247 @@
+{
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "target_date": "2026-12-09",
+  "window_start": "2026-12-08T10:00:00+08:00",
+  "window_end": "2026-12-09T10:00:00+08:00",
+  "scheduled_for": "10:30 Asia/Shanghai",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_queue_eligible": false,
+  "authority_version": 138,
+  "producer_authority_version": 138,
+  "authority_file_id": "file_00000000ad9881fd911a15225a4c1a36",
+  "authority_sha256": "7b0c13f5c7478e6a9744bfed2b14acd5f8c6bdcb97fa0b529d3b87eda887eeff",
+  "producer_authority_sha256": "7b0c13f5c7478e6a9744bfed2b14acd5f8c6bdcb97fa0b529d3b87eda887eeff",
+  "authority_pointer_sha256": "6cc9c071320e080a0932fad23f4ac5ab06b22fbd8f7b24291f91a05a1253589b",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "candidate_files_sha256": {
+    "public_core.md": "6c94951b7322ebac73c96fcba3aec1e5e3029c7e25d1ebb9b7e5ea1970a2129c",
+    "evidence.json": "1fe2cf65acffb19843c637bec9136382c8e158fd668e67919edbc2d4e58beb90",
+    "evidence_ledger_v2_2026-12-09.csv": "03fb78c0e13bf7ed5b90da42556693abc499f7e5f3bb06609a325780c5440ee0"
+  },
+  "signal_card_count": 4,
+  "cjk_characters_actual": 3376,
+  "evidence_record_count": 10,
+  "source_url_count_distinct": 7,
+  "source_identity_gate_status": "PASS_V2",
+  "inline_citation_gate_status": "PASS",
+  "inline_clickable_evidence_count": 29,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "signal_priority_ranking": [
+    "D 威尔士到港事件/当窗公开确认",
+    "A 中国天然气进口月度披露",
+    "C 油价结算及原油进口",
+    "E 美国出口及原油年度展望"
+  ],
+  "source_binding_id_url_check": "10/10",
+  "window_status": "PASS_CLOCK_BOUND_AND_DISCLOSED_DATE_ONLY_CORROBORATED",
+  "window_eligible_unique_source_count": 7,
+  "window_eligible_evidence_record_count": 10,
+  "ledger_column_count": 43,
+  "ledger_row_count": 10,
+  "strict_v2_ledger_status": "PASS",
+  "evidence_status": "PASS",
+  "policy_drift_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "encoding_integrity_status": "PASS_PUBLIC_V4_FILES",
+  "unsupported_core_claims": 0,
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "source_matrix_status": "PASS_WITH_B_DATA_GAP",
+  "producer_self_audit_status": "PASS",
+  "post_run_self_audit_status": "PASS",
+  "unverified_source_count": 0,
+  "unverified_external_source_count": 0,
+  "guessed_url_count": 0,
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "原油期货结算合约月未从交易所核准；实际升贴水、运费、到岸成本未从这些价格推定。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "已核港口到港和美国气期货盘中；未核实卸量、同窗口TTF/JKM/Henry Hub实物及等条件报价。"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "已核月度天然气进口披露；CLP日度原页无时分只作背景，分项LNG、接卸、提货与可执行报价未核。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "已定向核查隆众/金联创/生意社，价格正文访问和同点位组分口径不能闭环；不使用聚合主连代替纯丙烷或丁烷现货。"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "已核政策公告和年度展望；未以公告推定减量或预测新增产能已投产。"
+    }
+  ],
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "WSJ收盘条、Reuters当日滚动正文、海关月度转载原文、EIA展望",
+      "admitted": [
+        "E03",
+        "E04",
+        "E08",
+        "E10"
+      ],
+      "excluded": "Reuters首发在窗外且页面后来更新，不用它作收盘时点；结算非现货。"
+    },
+    {
+      "channel": "D",
+      "checked": "MHPA VTS精确窗口快照、港方泊位表、同日报道、财联社定时气价",
+      "admitted": [
+        "E01",
+        "E02",
+        "E06"
+      ],
+      "excluded": "动态港务来源用显式快照时间；港口吨位与货量不同；报价盘中非结算。"
+    },
+    {
+      "channel": "A",
+      "checked": "新浪转载海关10:46稿、新华财经同日稿、重庆CLP与区域价格原文",
+      "admitted": [
+        "E05"
+      ],
+      "excluded": "CLP DATE_ONLY仅背景；月度总气量非LNG单项。"
+    },
+    {
+      "channel": "B",
+      "checked": "隆众与金联创液化气市场原页、精确行情URL及生意社日榜",
+      "admitted": [],
+      "excluded": "价格正文未能稳定读回，主连与民用混气不是纯组分可比价；DATA_GAP。"
+    },
+    {
+      "channel": "E",
+      "checked": "EIA发布稿及日历与定时报道，美国财政部原文及定时通讯",
+      "admitted": [
+        "E07",
+        "E09"
+      ],
+      "excluded": "正式原件日期级记录由定时独立报道证实窗口可得；不写预测为实绩。"
+    }
+  ],
+  "historical_references_not_current": [
+    {
+      "commodity": "US natural gas futures",
+      "observation_date": "2026-12-07",
+      "formal_daily": "2026-12-08",
+      "url": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-higher-u-s-supplies-c3f2aeab"
+    },
+    {
+      "commodity": "DCE LPG futures",
+      "observation_date": "2026-12-03",
+      "formal_daily": "2026-12-04",
+      "url": "https://energy.cngold.org/c/2026-12-03/c10920035.html"
+    }
+  ],
+  "date_only_context_excluded": [
+    {
+      "commodity": "CLP",
+      "observation_date": "2026-12-08",
+      "url": "https://www.chinacqpgx.com/cyl?dt=2026-12-08&type=1",
+      "reason": "日度原页仅日期，首次可得时间未证实"
+    }
+  ],
+  "native_gate_execution": {
+    "policy": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "v4": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "c1a60d9a94ee0918cf5ae1c712e24638013f4c8d0a11cfc59faaa91094729937"
+    },
+    "citation": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "citation.json",
+      "receipt_sha256": "d188cca0f256e2a937161f6759c5656734e6e664b918155dc0b3a0db61ee109a"
+    },
+    "evidence": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "evidence.json",
+      "receipt_sha256": "899eeb4caca37061031ec5b9e1089ac3e191dbd808e05b903b9d1d0eaa4afb5a"
+    },
+    "identity": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "96963b81ef68325aaa9f86ca8aa5304a5cf637568237ab5cfbc53369dc8b3afa"
+    },
+    "temporal": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "temporal.stdout",
+      "receipt_sha256": "bb7db61625eaf33e1305648ecb6a21d5fb9f4c96a72751e236d12a650a0d402b"
+    },
+    "content": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "content.stdout",
+      "receipt_sha256": "725e3751d132a40a7b47cb0ee59cab833ce3fdb2544a12680f55bdd91cad7eb4"
+    },
+    "encoding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "encoding_public_v4.json",
+      "receipt_sha256": "029b1d6f14e7062da8214501f794a604ec40a4d60f04d5e41e00b433b98b0854"
+    }
+  },
+  "consumer_status": "NOT_RUN_OUT_OF_SCOPE",
+  "reader_status": "NOT_RUN_OUT_OF_SCOPE",
+  "lineage_status": "NOT_RUN_OUT_OF_SCOPE",
+  "p8g_status": "NOT_RUN_OUT_OF_SCOPE",
+  "canonical_mutation_performed": false,
+  "site_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "work_may_rewrite": false,
+  "frozen_at": "2026-12-09T02:34:18.985153+00:00",
+  "next_action": "四件套待GitHub原始字节回读；仅最终SUCCESS Heartbeat授予Work队列。",
+  "warnings": [
+    "B_COMPARABLE_PROPANE_BUTANE_AND_TRANSACTION_DATA_GAP",
+    "CQPGX_DATE_ONLY_CONTEXT_EXCLUDED_FROM_WINDOW_EVIDENCE",
+    "NO_CONTRACT_MONTH_FOR_OIL_SETTLEMENT",
+    "MHPA_TIMED_DYNAMIC_SNAPSHOT_NO_UNLOADING_VOLUME",
+    "EIA_OFAC_DATE_ONLY_ORIGINAL_TIMED_CORROBORATION"
+  ],
+  "executive_cjk_actual": 210,
+  "key_signal_cjk_actual": 1645,
+  "china_chain_cjk_actual": 180,
+  "global_energy_cjk_actual": 132,
+  "industry_operator_cjk_actual": 158,
+  "signal_card_cjk_actual": [
+    445,
+    385,
+    398,
+    405
+  ],
+  "formal_queue_state_at_freeze": "UNQUEUED_AWAITING_DOUBLE_BYTE_READBACK",
+  "production_provenance": "DOT_NATURAL_1030_20261209",
+  "scheduled_for_utc": "2026-12-09T02:30:00Z"
+}
