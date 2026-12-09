@@ -811,9 +811,7 @@
     "env_set_revision": 0,
     "updated_at": "2026-12-08T04:47:57.585939+00:00"
   },
-  "remaining_product_debt": [
-    "Weekly 2026-W49: NOT_READY__FORMAL_PREACCEPTANCE_NOT_COMPLETE"
-  ],
+  "remaining_product_debt": [],
   "current_run_promoted_products": [
     "2026-12-08"
   ],
