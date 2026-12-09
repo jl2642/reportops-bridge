@@ -548,9 +548,7 @@
     "site_version": 106
   },
   "producer_status": "PUBLIC_CORE_ACCEPTED",
-  "queue_for_12_30_work": [
-    "Weekly 2026-W49"
-  ],
+  "queue_for_12_30_work": [],
   "producer_candidate_readback_status": "PASS_4_OF_4__2026_11_26",
   "measurement_parity_status": "PASS_AUTHORITY_CONSUMER_ACTUALS",
   "last_work_reportops_status": "DAILY_PUBLISHED__MONTHLY_VERIFIED",
