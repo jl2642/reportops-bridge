@@ -1,5 +1,5 @@
 {
-  "status": "PRODUCER_RUNNING",
+  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
   "date": "2026-12-09",
   "target_date": "2026-12-09",
   "window_start": "2026-12-08T10:00:00+08:00",
@@ -167,11 +167,288 @@
       "没有实卸量及全航线确认。"
     ]
   },
-  "candidate_count": 0,
-  "work_eligible_candidate_count": 0,
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
   "formal_promotion_performed": false,
   "site_publication_performed": false,
   "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
   "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
-  "queue_for_12_30_work": []
+  "queue_for_12_30_work": [
+    "2026-12-09"
+  ],
+  "completed_at": "2026-12-09T02:35:37.088Z",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "post_run_self_audit_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_id_url_check": "10/10",
+  "source_matrix_status": "PASS_WITH_B_DATA_GAP",
+  "source_binding_status": "PASS",
+  "policy_drift_status": "PASS",
+  "source_url_count_distinct": 7,
+  "evidence_record_count": 10,
+  "ledger_column_count": 43,
+  "ledger_row_count": 10,
+  "cjk_characters_actual": 3376,
+  "signal_card_count": 4,
+  "authority_pointer_sha256": "6cc9c071320e080a0932fad23f4ac5ab06b22fbd8f7b24291f91a05a1253589b",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "native_gate_execution": {
+    "policy": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "v4": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "c1a60d9a94ee0918cf5ae1c712e24638013f4c8d0a11cfc59faaa91094729937"
+    },
+    "citation": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "citation.json",
+      "receipt_sha256": "d188cca0f256e2a937161f6759c5656734e6e664b918155dc0b3a0db61ee109a"
+    },
+    "evidence": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "evidence.json",
+      "receipt_sha256": "899eeb4caca37061031ec5b9e1089ac3e191dbd808e05b903b9d1d0eaa4afb5a"
+    },
+    "identity": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "96963b81ef68325aaa9f86ca8aa5304a5cf637568237ab5cfbc53369dc8b3afa"
+    },
+    "temporal": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "temporal.stdout",
+      "receipt_sha256": "bb7db61625eaf33e1305648ecb6a21d5fb9f4c96a72751e236d12a650a0d402b"
+    },
+    "content": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "content.stdout",
+      "receipt_sha256": "725e3751d132a40a7b47cb0ee59cab833ce3fdb2544a12680f55bdd91cad7eb4"
+    },
+    "encoding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "encoding_public_v4.json",
+      "receipt_sha256": "029b1d6f14e7062da8214501f794a604ec40a4d60f04d5e41e00b433b98b0854"
+    }
+  },
+  "warnings": [
+    "B_COMPARABLE_PROPANE_BUTANE_AND_TRANSACTION_DATA_GAP",
+    "CQPGX_DATE_ONLY_CONTEXT_EXCLUDED_FROM_WINDOW_EVIDENCE",
+    "NO_CONTRACT_MONTH_FOR_OIL_SETTLEMENT",
+    "MHPA_TIMED_DYNAMIC_SNAPSHOT_NO_UNLOADING_VOLUME",
+    "EIA_OFAC_DATE_ONLY_ORIGINAL_TIMED_CORROBORATION"
+  ],
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "原油期货结算合约月未从交易所核准；实际升贴水、运费、到岸成本未从这些价格推定。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "已核港口到港和美国气期货盘中；未核实卸量、同窗口TTF/JKM/Henry Hub实物及等条件报价。"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "已核月度天然气进口披露；CLP日度原页无时分只作背景，分项LNG、接卸、提货与可执行报价未核。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "已定向核查隆众/金联创/生意社，价格正文访问和同点位组分口径不能闭环；不使用聚合主连代替纯丙烷或丁烷现货。"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "已核政策公告和年度展望；未以公告推定减量或预测新增产能已投产。"
+    }
+  ],
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "WSJ收盘条、Reuters当日滚动正文、海关月度转载原文、EIA展望",
+      "admitted": [
+        "E03",
+        "E04",
+        "E08",
+        "E10"
+      ],
+      "excluded": "Reuters首发在窗外且页面后来更新，不用它作收盘时点；结算非现货。"
+    },
+    {
+      "channel": "D",
+      "checked": "MHPA VTS精确窗口快照、港方泊位表、同日报道、财联社定时气价",
+      "admitted": [
+        "E01",
+        "E02",
+        "E06"
+      ],
+      "excluded": "动态港务来源用显式快照时间；港口吨位与货量不同；报价盘中非结算。"
+    },
+    {
+      "channel": "A",
+      "checked": "新浪转载海关10:46稿、新华财经同日稿、重庆CLP与区域价格原文",
+      "admitted": [
+        "E05"
+      ],
+      "excluded": "CLP DATE_ONLY仅背景；月度总气量非LNG单项。"
+    },
+    {
+      "channel": "B",
+      "checked": "隆众与金联创液化气市场原页、精确行情URL及生意社日榜",
+      "admitted": [],
+      "excluded": "价格正文未能稳定读回，主连与民用混气不是纯组分可比价；DATA_GAP。"
+    },
+    {
+      "channel": "E",
+      "checked": "EIA发布稿及日历与定时报道，美国财政部原文及定时通讯",
+      "admitted": [
+        "E07",
+        "E09"
+      ],
+      "excluded": "正式原件日期级记录由定时独立报道证实窗口可得；不写预测为实绩。"
+    }
+  ],
+  "failure_stage": null,
+  "failure_reason": null,
+  "formal_queue_eligible": true,
+  "candidate_files": [
+    {
+      "name": "public_core.md",
+      "bytes": 15892,
+      "sha256": "6c94951b7322ebac73c96fcba3aec1e5e3029c7e25d1ebb9b7e5ea1970a2129c",
+      "git_blob_sha": "ebc2b1669ca59d88b14a93cc10409342092fc618"
+    },
+    {
+      "name": "evidence.json",
+      "bytes": 22205,
+      "sha256": "1fe2cf65acffb19843c637bec9136382c8e158fd668e67919edbc2d4e58beb90",
+      "git_blob_sha": "7476cabee24af8bd4441a1acd0bb1e0ab3607f93"
+    },
+    {
+      "name": "evidence_ledger_v2_2026-12-09.csv",
+      "bytes": 10746,
+      "sha256": "03fb78c0e13bf7ed5b90da42556693abc499f7e5f3bb06609a325780c5440ee0",
+      "git_blob_sha": "b5b2cfad76f73e55feb9d63f464875e8e8ee9478"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 9336,
+      "sha256": "fea875f5fd365a7c93e27b3be368b9b6aa9bd862290add9def74d570f55a5438",
+      "git_blob_sha": "74ad4f42eed561833a6a13467842f6a084f497f7"
+    }
+  ],
+  "files": {
+    "public_core.md": {
+      "sha256": "6c94951b7322ebac73c96fcba3aec1e5e3029c7e25d1ebb9b7e5ea1970a2129c",
+      "blob": "ebc2b1669ca59d88b14a93cc10409342092fc618"
+    },
+    "evidence.json": {
+      "sha256": "1fe2cf65acffb19843c637bec9136382c8e158fd668e67919edbc2d4e58beb90",
+      "blob": "7476cabee24af8bd4441a1acd0bb1e0ab3607f93"
+    },
+    "evidence_ledger_v2_2026-12-09.csv": {
+      "sha256": "03fb78c0e13bf7ed5b90da42556693abc499f7e5f3bb06609a325780c5440ee0",
+      "blob": "b5b2cfad76f73e55feb9d63f464875e8e8ee9478"
+    },
+    "manifest.json": {
+      "sha256": "fea875f5fd365a7c93e27b3be368b9b6aa9bd862290add9def74d570f55a5438",
+      "blob": "74ad4f42eed561833a6a13467842f6a084f497f7"
+    }
+  },
+  "candidate_files_sha256": {
+    "public_core.md": "6c94951b7322ebac73c96fcba3aec1e5e3029c7e25d1ebb9b7e5ea1970a2129c",
+    "evidence.json": "1fe2cf65acffb19843c637bec9136382c8e158fd668e67919edbc2d4e58beb90",
+    "evidence_ledger_v2_2026-12-09.csv": "03fb78c0e13bf7ed5b90da42556693abc499f7e5f3bb06609a325780c5440ee0",
+    "manifest.json": "fea875f5fd365a7c93e27b3be368b9b6aa9bd862290add9def74d570f55a5438"
+  },
+  "candidate_readback_status": "PASS_4_OF_4_RAW_BYTES",
+  "readback_rounds": 2,
+  "research_rounds": {
+    "channels": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "initial_and_targeted_gap_followup": true
+  },
+  "verified_sources": [
+    {
+      "url": "https://vts.mhpa.co.uk/Default.aspx?id=1",
+      "title": "MHPA",
+      "publisher": "Milford Haven Port Authority",
+      "publication_time": "2026-12-09T00:56:52Z",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "L54 显式记录快照时刻，英国12月为UTC；L58/L64 为船舶到港事件时钟。动态页面在本窗口截止前的明确快照；观察位置保留供复核。首船到港窗外，另以同日窗口内报道 https://news.sky.com/story/uk-receives-first-gas-tanker-loaded-since-iran-war-13621450 确认当窗公开可得。"
+    },
+    {
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc",
+      "title": "Crude Oil Snaps 3-Day Losing Streak",
+      "publisher": "The Wall Street Journal",
+      "publication_time": "2026-12-08T20:53:00Z",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "原页面收盘子条报道时刻为15:47 ET，页面收盘题条发布元数据20:53 UTC；同日Reuters滚动页确认两数字，但不误用其早盘首发时点。"
+    },
+    {
+      "url": "https://cj.sina.com.cn/articles/view/5115326071/130e5ae77020035faa",
+      "title": "海关总署：中国1-11月稀土进口为93002.3吨",
+      "publisher": "新浪财经（格隆汇稿）",
+      "publication_time": "2026-12-08T10:46:00+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "新浪财经署名格隆汇，正文有海关天然气分项；新华财经当日快讯核对同数：https://www.cnfin.com/kx/detail/20261208/4505973_1.html"
+    },
+    {
+      "url": "https://www.cls.cn/detail/2556228",
+      "title": "财联社12月8日电，美国天然气期货涨超3%，现报3.584美元/百万英热。",
+      "publisher": "财联社",
+      "publication_time": "2026-12-08T16:13:26+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "链接为精确电报，实际打开HTML并核对原页面时间及正文。"
+    },
+    {
+      "url": "https://www.eia.gov/pressroom/releases/press595.php",
+      "title": "EIA sees global oil stocks increasing amidst shifting dynamics for global oil trade",
+      "publisher": "U.S. Energy Information Administration",
+      "publication_time": "2026-12-08",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "原新闻稿仅标日期；发行日历按该日17:00列明，实际当窗最迟17:46 UTC已有带时刻的同一期转述 https://squawknews.com/news/1030064-eia-december-2026-steo-report；同时核 https://www.ogj.com/general-interest/economics-markets/news/55423792/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build 的L119。原稿具体首发秒未知；年度预测不是流量。"
+    },
+    {
+      "url": "https://www.ustreas.gov/news/press-releases/sb0706/",
+      "title": "Operation Economic Outcast Targets Major Oil Network",
+      "publisher": "U.S. Department of the Treasury",
+      "publication_time": "2026-12-08",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "正式公告只标日期；独立定时报道称当日14:13 UTC前已有相关新行动披露，https://www.reuters.com/world/middle-east/us-issues-fresh-iran-sanctions-2026-12-08/，作为当窗可得旁证。"
+    },
+    {
+      "url": "https://qhweb.eastmoney.com/news/202612083949868119.html",
+      "title": "海关总署：中国11月原油进口5030.6万吨",
+      "publisher": "东方财富期货（新华财经稿）",
+      "publication_time": "2026-12-08T10:55:00+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "转载页明示10:55北京时间及新华财经来源；直接发布者日度快讯 https://www.cnfin.com/kx/detail/20261208/4505974_1.html 同数。"
+    }
+  ],
+  "p2_status": "NOT_RUN",
+  "canonical_mutation_performed": false
 }
