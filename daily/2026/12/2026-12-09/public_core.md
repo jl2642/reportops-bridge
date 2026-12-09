@@ -43,24 +43,15 @@ language: zh-CN
 - 下一步验证：核同月份交易所结算、实际升贴水与航程，交叉检查库存和开工变化。
 - 反证条件：若基准上涨被现货贴水扩大或运费下降抵消，就不把反弹全额计入到岸报价。
 
-### 信号卡4｜美国LNG新增供给进入年度预测，不当成本周货量
-- 事实摘要：美国能源信息署12月期展望预计，2027年美国液化天然气出口年均192亿立方英尺/日，2026年估计177亿立方英尺/日；机构把新设施启动视为前提。同时预计2027年布伦特现货年均85美元/桶，取决于产量恢复和库存累积。[E07](https://www.eia.gov/pressroom/releases/press595.php)[E08](https://www.eia.gov/pressroom/releases/press595.php)
-- 为什么重要：接收端已观察到的美国来船与下一年供给展望是两个证据层次。期限不同，预测可以作为复核采购组合的输入，不能据此预订未落实舱位；同一时期油气也不必同幅度变化。
-- 价格/供需/产业链传导：美湾项目如顺利启动并稳定装船，现货可以多一个来源，但区域到岸弹性仍受可用量、液化及物流成本、航次与终端约束。油价一个年度均值不能作为对冲后的单票或单月结算价格。
-- 影响对象：中长期承购、接收站产能规划和资产现金流情景。
-- 证据边界：这是12月新发布的条件性展望，不把短期波动归因于未来项目，也不把历史海峡交通统计写成本窗口物流。
-- 下一步验证：按项目查投运公告、爬坡期、持续装运以及合同归属，再决定提高哪一段供应假设。
-- 反证条件：如果新设施推迟、启用后仍未稳定装船，或既有货源减少，应下调可交付增量。
-
 <!-- MODULE:MARKET_AND_EVENT_DELTA -->
 ## 3. 市场与事件增量
 
-美国财政部公布对涉及伊朗石油运输网络的新增制裁。[E09](https://www.ustreas.gov/news/press-releases/sb0706/) 对拟成交的货物，首先应核实交易主体、船舶、货源以及承运和付款条件是否改变；公告本身不证明市场实际损失多少供应。原油收盘回升与威尔士两路来船记录可以同时出现，不矛盾：前者是市场基准，后者是特定终端的交付节点；两者中间还有质量、时间、地域和风险成本的差异。[E01](https://vts.mhpa.co.uk/Default.aspx?id=1)[E02](https://vts.mhpa.co.uk/Default.aspx?id=1)[E03](https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc)[E04](https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc)
+原油收盘回升与威尔士两路来船记录可以同时出现，不矛盾：前者是市场基准，后者是特定终端的交付节点；两者中间还有质量、时间、地域和风险成本的差异。[E01](https://vts.mhpa.co.uk/Default.aspx?id=1)[E02](https://vts.mhpa.co.uk/Default.aspx?id=1)[E03](https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc)[E04](https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc)
 
 <!-- MODULE:PRICE_AND_SPREAD_DELTA -->
 ## 4. 价格与价差增量
 
-当窗可用锚点为12月8日结算的布伦特与WTI期货，以及财联社12月8日北京时间16:13的美国天然气期货盘中观察，报3.584美元/百万英热单位。[E03](https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc)[E04](https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc)[E06](https://www.cls.cn/detail/2556228) 该气价不作当日结算或实物现货。 结算的合约月份未经逐一核定，不进行跨区跨月套利测算。国内指标先用来选择询价顺序；真正的价差要求同税、同地、同期限和同提货规格。EIA的年度原油现货预测单列，不当作今天的实盘。[E08](https://www.eia.gov/pressroom/releases/press595.php)
+当窗可用锚点为12月8日结算的布伦特与WTI期货，以及财联社12月8日北京时间16:13的美国天然气期货盘中观察，报3.584美元/百万英热单位。[E03](https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc)[E04](https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc)[E06](https://www.cls.cn/detail/2556228) 该气价不作当日结算或实物现货。 结算的合约月份未经逐一核定，不进行跨区跨月套利测算。国内指标先用来选择询价顺序；真正的价差要求同税、同地、同期限和同提货规格。
 
 日期级辅助背景：重庆石油天然气交易中心[12月8日日度CLP原页](https://www.chinacqpgx.com/cyl?dt=2026-12-08&type=1)列示全国6424、川渝6373元/吨，方向相反。只标日期，未证实首次可得的时分，未入当窗Evidence；两值不可相减为报价利润。
 
@@ -74,7 +65,7 @@ language: zh-CN
 <!-- MODULE:GLOBAL_ENERGY_DELTA -->
 ## 6. 国际油气 / LNG增量
 
-港口记录能确认特定交付节点，年度预测能构成较慢的采购情景。把两者分列才知道何时应调整短期备货，何时才该修订中期可用量。[E01](https://vts.mhpa.co.uk/Default.aspx?id=1)[E02](https://vts.mhpa.co.uk/Default.aspx?id=1)[E07](https://www.eia.gov/pressroom/releases/press595.php) 要判断欧洲终端的好转是否有亚洲影响，还要看现货相对价格、可调用船期、接收站外输和合同上的目的地限制；拿一港两艘的记录代替整个海峡通航量，会把局部事件夸成全球供给提高。
+港口记录能确认特定交付节点，但是否应调整短期备货，要等卸货、库存转化和外输确认。美湾来船在单港出现，仅证明该航次到港，不能用来上调其他港口乃至整个区域的可调用资源。[E01](https://vts.mhpa.co.uk/Default.aspx?id=1)[E02](https://vts.mhpa.co.uk/Default.aspx?id=1) 要判断欧洲终端的好转是否有亚洲影响，还要看现货相对价格、可调用船期、接收站外输和合同上的目的地限制；拿一港两艘的记录代替整个海峡通航量，会把局部事件夸成全球供给提高。
 
 <!-- MODULE:RESEARCH_TRIGGER_BOARD -->
 ## 7. Research Trigger Board
@@ -83,7 +74,7 @@ language: zh-CN
 - 国内LNG：同地同交期至少两条可执行报价，与客户实际补货一起核对。
 - 原油：核实合约、现货升贴水、运费及海关月量向炼厂开工的传导。
 - 液化石油气：先把组分、交付口径及可提数量对上，再报丙烷与丁烷价差。
-- 美国LNG：实际启动、稳定装运与可调用合同三项证据齐后再上修展望情景。
+- 美国LNG：先跟进该航次的卸货与外输；后续若见持续装运及可调用的合同量，再复核供给假设。
 
 <!-- MODULE:INDUSTRY_CHAIN_AND_OPERATOR_EXPOSURE -->
 ## 8. 产业链与经营主体影响（Public-safe）
@@ -93,7 +84,7 @@ language: zh-CN
 <!-- MODULE:EVIDENCE_AND_GAPS -->
 ## 9. 证据、数据缺口、风险与反证
 
-DATA_GAP：未核实港口精确实卸量、整体海湾通航总量及新增运费；未得到同窗口精确合约的当日TTF、JKM与Henry Hub实物参考，国内CLP的精确首发时分和实际提货未证实，也未取得同口径纯丙烷、纯丁烷成对实价和真实交付。未核实新一轮制裁对应的新增物理减量。前向验证要能推翻判断：若可交付量并未增加，或区域实单与指数方向相反，短期采购按原证据强弱重排。
+DATA_GAP：未核实港口精确实卸量、整体海湾通航总量及新增运费；未得到同窗口精确合约的当日TTF、JKM与Henry Hub实物参考，国内CLP的精确首发时分和实际提货未证实，也未取得同口径纯丙烷、纯丁烷成对实价和真实交付。政策和年度展望原稿的首发时刻及其时区未证实，本窗口不将其作为新增事件或数值依据。前向验证要能推翻判断：若可交付量并未增加，或区域实单与指数方向相反，短期采购按原证据强弱重排。
 
 <!-- NEXT_VERIFICATION -->
 ## 10. 下一窗口验证
@@ -114,7 +105,4 @@ DATA_GAP无可用数值代理：不以船舶总吨位替代实卸吨数，不用
 - [E04](https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc)：The Wall Street Journal；Crude Oil Snaps 3-Day Losing Streak；2026-12-08T20:53:00Z。
 - [E05](https://cj.sina.com.cn/articles/view/5115326071/130e5ae77020035faa)：新浪财经（格隆汇稿）；海关总署：中国1-11月稀土进口为93002.3吨；2026-12-08T10:46:00+08:00。
 - [E06](https://www.cls.cn/detail/2556228)：财联社；财联社12月8日电，美国天然气期货涨超3%，现报3.584美元/百万英热。；2026-12-08T16:13:26+08:00。
-- [E07](https://www.eia.gov/pressroom/releases/press595.php)：U.S. Energy Information Administration；EIA sees global oil stocks increasing amidst shifting dynamics for global oil trade；2026-12-08。
-- [E08](https://www.eia.gov/pressroom/releases/press595.php)：U.S. Energy Information Administration；EIA sees global oil stocks increasing amidst shifting dynamics for global oil trade；2026-12-08。
-- [E09](https://www.ustreas.gov/news/press-releases/sb0706/)：U.S. Department of the Treasury；Operation Economic Outcast Targets Major Oil Network；2026-12-08。
 - [E10](https://qhweb.eastmoney.com/news/202612083949868119.html)：东方财富期货（新华财经稿）；海关总署：中国11月原油进口5030.6万吨；2026-12-08T10:55:00+08:00。
