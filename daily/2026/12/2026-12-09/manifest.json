@@ -21,32 +21,31 @@
   "policy_mirror_authority_policy_sha256_match": true,
   "policy_mirror_public_contract_sha256_match": true,
   "candidate_files_sha256": {
-    "public_core.md": "6c94951b7322ebac73c96fcba3aec1e5e3029c7e25d1ebb9b7e5ea1970a2129c",
-    "evidence.json": "1fe2cf65acffb19843c637bec9136382c8e158fd668e67919edbc2d4e58beb90",
-    "evidence_ledger_v2_2026-12-09.csv": "03fb78c0e13bf7ed5b90da42556693abc499f7e5f3bb06609a325780c5440ee0"
+    "evidence.json": "1f365657ffc4640146d14e562fba2f383e21bc1480bca764e0077e76c9f0d5cb",
+    "evidence_ledger_v2_2026-12-09.csv": "c9d26345e13c43e7758d60f849d6078b7676aee4319d2bd6ccb63414cd40501b",
+    "public_core.md": "d8e5cd6647bbb59e691d15de5cafc791a3baeaca7f5461a6e3f1e3e7e268464c"
   },
-  "signal_card_count": 4,
-  "cjk_characters_actual": 3376,
-  "evidence_record_count": 10,
-  "source_url_count_distinct": 7,
+  "signal_card_count": 3,
+  "cjk_characters_actual": 2925,
+  "evidence_record_count": 7,
+  "source_url_count_distinct": 5,
   "source_identity_gate_status": "PASS_V2",
   "inline_citation_gate_status": "PASS",
-  "inline_clickable_evidence_count": 29,
+  "inline_clickable_evidence_count": 24,
   "plain_unlinked_evidence_marker_count": 0,
   "source_appendix_only_citation_count": 0,
   "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
   "signal_priority_ranking": [
     "D 威尔士到港事件/当窗公开确认",
     "A 中国天然气进口月度披露",
-    "C 油价结算及原油进口",
-    "E 美国出口及原油年度展望"
+    "C 油价结算及原油进口"
   ],
-  "source_binding_id_url_check": "10/10",
-  "window_status": "PASS_CLOCK_BOUND_AND_DISCLOSED_DATE_ONLY_CORROBORATED",
-  "window_eligible_unique_source_count": 7,
-  "window_eligible_evidence_record_count": 10,
+  "source_binding_id_url_check": "7/7",
+  "window_status": "PASS_ALL_ADMITTED_SOURCES_EXACT_CLOCK_AND_TIMEZONE",
+  "window_eligible_unique_source_count": 5,
+  "window_eligible_evidence_record_count": 7,
   "ledger_column_count": 43,
-  "ledger_row_count": 10,
+  "ledger_row_count": 7,
   "strict_v2_ledger_status": "PASS",
   "evidence_status": "PASS",
   "policy_drift_status": "PASS",
@@ -61,7 +60,7 @@
   "evidence_claim_role_status": "PASS",
   "evidence_support_alignment_status": "PASS",
   "source_binding_status": "PASS",
-  "source_matrix_status": "PASS_WITH_B_DATA_GAP",
+  "source_matrix_status": "PASS_WITH_B_AND_E_DATA_GAP",
   "producer_self_audit_status": "PASS",
   "post_run_self_audit_status": "PASS",
   "unverified_source_count": 0,
@@ -91,7 +90,7 @@
     {
       "channel": "E",
       "status": "DATA_GAP",
-      "reason": "已核政策公告和年度展望；未以公告推定减量或预测新增产能已投产。"
+      "reason": "政策公告、年度展望原稿仅有日期；未验证精确首发时刻和时区。本轮E通道不入实质证据，未推定新增政策或流量。"
     }
   ],
   "source_matrix": [
@@ -101,10 +100,9 @@
       "admitted": [
         "E03",
         "E04",
-        "E08",
         "E10"
       ],
-      "excluded": "Reuters首发在窗外且页面后来更新，不用它作收盘时点；结算非现货。"
+      "excluded": "Reuters首发在窗外且页面后来更新，不用它作收盘时点；结算非现货。 两份只有日期的原稿不计入本窗口候选；带时刻转述不能代作原稿首发时分。"
     },
     {
       "channel": "D",
@@ -133,11 +131,8 @@
     {
       "channel": "E",
       "checked": "EIA发布稿及日历与定时报道，美国财政部原文及定时通讯",
-      "admitted": [
-        "E07",
-        "E09"
-      ],
-      "excluded": "正式原件日期级记录由定时独立报道证实窗口可得；不写预测为实绩。"
+      "admitted": [],
+      "excluded": "正式原件日期级记录由定时独立报道证实窗口可得；不写预测为实绩。 两份只有日期的原稿不计入本窗口候选；带时刻转述不能代作原稿首发时分。"
     }
   ],
   "historical_references_not_current": [
@@ -173,31 +168,31 @@
       "exit_code": 0,
       "status": "PASS",
       "receipt": "v4.json",
-      "receipt_sha256": "c1a60d9a94ee0918cf5ae1c712e24638013f4c8d0a11cfc59faaa91094729937"
+      "receipt_sha256": "427a26d10f2cdf1cdb0f864c9c90fde7d3c9d441a119bb40cd76356d2e300949"
     },
     "citation": {
       "exit_code": 0,
       "status": "PASS",
       "receipt": "citation.json",
-      "receipt_sha256": "d188cca0f256e2a937161f6759c5656734e6e664b918155dc0b3a0db61ee109a"
+      "receipt_sha256": "336d2ce59f41c6dc2fe39a0fea4fd926f04c14f8a4e0c7622f9cac8702ec0d89"
     },
     "evidence": {
       "exit_code": 0,
       "status": "PASS",
       "receipt": "evidence.json",
-      "receipt_sha256": "899eeb4caca37061031ec5b9e1089ac3e191dbd808e05b903b9d1d0eaa4afb5a"
+      "receipt_sha256": "8addcb67e812583fc96ef632836888e409e803942e94427f495cee16f44795b3"
     },
     "identity": {
       "exit_code": 0,
       "status": "PASS",
       "receipt": "identity.json",
-      "receipt_sha256": "96963b81ef68325aaa9f86ca8aa5304a5cf637568237ab5cfbc53369dc8b3afa"
+      "receipt_sha256": "376a6ca9cf50842eb961fda79c2de592965cc7bd6d6d0eb2a1a5363b8099a900"
     },
     "temporal": {
       "exit_code": 0,
       "status": "PASS",
       "receipt": "temporal.stdout",
-      "receipt_sha256": "bb7db61625eaf33e1305648ecb6a21d5fb9f4c96a72751e236d12a650a0d402b"
+      "receipt_sha256": "781f8940c87110426fb4343063d44b2b99caef85b5655683774a270405799826"
     },
     "content": {
       "exit_code": 0,
@@ -209,7 +204,13 @@
       "exit_code": 0,
       "status": "PASS",
       "receipt": "encoding_public_v4.json",
-      "receipt_sha256": "029b1d6f14e7062da8214501f794a604ec40a4d60f04d5e41e00b433b98b0854"
+      "receipt_sha256": "b50483de204a8035ee52b05eff0ee05a0886af8d09f572a6f2081d712cdc950d"
+    },
+    "window_structure_and_binding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "affected_window_structure_and_binding.json",
+      "receipt_sha256": "c717c7998cf94133ef51a500551c0556f710252698e3dc125d47bf2139ad5b31"
     }
   },
   "consumer_status": "NOT_RUN_OUT_OF_SCOPE",
@@ -221,27 +222,41 @@
   "site_publication_performed": false,
   "formal_promotion_performed": false,
   "work_may_rewrite": false,
-  "frozen_at": "2026-12-09T02:34:18.985153+00:00",
-  "next_action": "四件套待GitHub原始字节回读；仅最终SUCCESS Heartbeat授予Work队列。",
+  "frozen_at": "2026-12-09T03:46:26.604688+00:00",
+  "next_action": "同一目标日四件套双原始字节回读后更新最终Heartbeat，供原订12:30正式消费；不额外启动Work。",
   "warnings": [
     "B_COMPARABLE_PROPANE_BUTANE_AND_TRANSACTION_DATA_GAP",
     "CQPGX_DATE_ONLY_CONTEXT_EXCLUDED_FROM_WINDOW_EVIDENCE",
     "NO_CONTRACT_MONTH_FOR_OIL_SETTLEMENT",
     "MHPA_TIMED_DYNAMIC_SNAPSHOT_NO_UNLOADING_VOLUME",
-    "EIA_OFAC_DATE_ONLY_ORIGINAL_TIMED_CORROBORATION"
+    "EIA_AND_TREASURY_EXCLUDED_FROM_ADMITTED_SOURCES_MISSING_ORIGINAL_TIME"
   ],
   "executive_cjk_actual": 210,
-  "key_signal_cjk_actual": 1645,
+  "key_signal_cjk_actual": 1237,
   "china_chain_cjk_actual": 180,
-  "global_energy_cjk_actual": 132,
+  "global_energy_cjk_actual": 152,
   "industry_operator_cjk_actual": 158,
   "signal_card_cjk_actual": [
     445,
     385,
-    398,
-    405
+    398
   ],
-  "formal_queue_state_at_freeze": "UNQUEUED_AWAITING_DOUBLE_BYTE_READBACK",
+  "formal_queue_state_at_freeze": "CORRECTED_NOT_REQUEUED_UNTIL_DOUBLE_RAW_BYTES",
   "production_provenance": "DOT_NATURAL_1030_20261209",
-  "scheduled_for_utc": "2026-12-09T02:30:00Z"
+  "scheduled_for_utc": "2026-12-09T02:30:00Z",
+  "bounded_correction": {
+    "work_run_id": "58211dfb-378c-832e-a923-e7ec08776f67",
+    "reason": "ORIGINAL_SOURCE_PUBLICATION_TIME_DATE_ONLY",
+    "excluded_evidence_ids": [
+      "E07",
+      "E08",
+      "E09"
+    ],
+    "excluded_source_count": 2,
+    "original_bridge_commit": "7ab9dc4b0305ab499ef087e1895d0c8b6eb73fc3",
+    "original_heartbeat_git_blob": "d4ae5b95401c3e3e3deac151125d9905a37e354a",
+    "original_manifest_sha256": "fea875f5fd365a7c93e27b3be368b9b6aa9bd862290add9def74d570f55a5438",
+    "unaffected_verified_records_reused": 7,
+    "full_research_repeated": false
+  }
 }
