@@ -1,0 +1,35 @@
+{
+  "status": "PRODUCER_RUNNING",
+  "date": "2026-12-09",
+  "target_date": "2026-12-09",
+  "window_start": "2026-12-08T10:00:00+08:00",
+  "window_end": "2026-12-09T10:00:00+08:00",
+  "started_at": "2026-12-09T02:30:00Z",
+  "checkpoint_at": "2026-12-09T02:30:19.978Z",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "production_provenance": "DOT_NATURAL_1030",
+  "automation_id": "6b177c14b29081918a8069f73f2ba871",
+  "authority_version": 138,
+  "authority_file_id": "file_00000000ad9881fd911a15225a4c1a36",
+  "authority_sha256": "7b0c13f5c7478e6a9744bfed2b14acd5f8c6bdcb97fa0b529d3b87eda887eeff",
+  "research_checkpoint": {
+    "status": "VERIFIED_RESEARCH_IN_PROGRESS",
+    "channels_completed": [
+      "D"
+    ],
+    "verified_sources": [
+      {
+        "url": "https://vts.mhpa.co.uk/Default.aspx?id=1",
+        "title": "MHPA",
+        "publisher": "Milford Haven Port Authority",
+        "publication_time": "2026-12-09T00:56:52Z",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "support": "L54–64, 港方当窗快照列出卡塔尔及美国LNG船到港；卡塔尔船到港早于研究窗口，新增为公开确认；美国来船到港在窗内。港表不是实卸量。"
+      }
+    ]
+  },
+  "candidate_count": 0,
+  "work_eligible_candidate_count": 0,
+  "formal_promotion_performed": false,
+  "site_publication_performed": false
+}
