@@ -10,7 +10,7 @@
   "authority_pointer_sha256": "72d3917c1785039aa4687750438424f4a66340ecaf8241923cca63e56fb210bb",
   "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
   "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
-  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_status": "FORMAL_PROMOTED",
   "post_run_self_audit_status": "PASS",
   "producer_self_audit_status": "PASS",
   "evidence_claim_role_status": "PASS",
@@ -149,7 +149,7 @@
       "excluded": "未使用缺原稿时区的政策、其他未证合同，不解释为现货。"
     }
   ],
-  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
+  "status": "FORMAL_PROMOTED__SITE_PUBLISHED",
   "date": "2026-12-10",
   "started_at": "2026-12-10T02:34:05Z",
   "scheduled_for_utc": "2026-12-10T02:30:00Z",
@@ -157,18 +157,16 @@
   "completed_at": "2026-12-10T02:42:44.183271+00:00",
   "automation_id": "6b177c14b29081918a8069f73f2ba871",
   "candidate_count": 1,
-  "work_eligible_candidate_count": 1,
-  "formal_queue_eligible": true,
-  "formal_promotion_performed": false,
-  "canonical_mutation_performed": false,
-  "site_publication_performed": false,
-  "queue_for_12_30_work": [
-    "2026-12-10"
-  ],
+  "work_eligible_candidate_count": 0,
+  "formal_queue_eligible": false,
+  "formal_promotion_performed": true,
+  "canonical_mutation_performed": true,
+  "site_publication_performed": true,
+  "queue_for_12_30_work": [],
   "candidate_readback_status": "PASS_4_OF_4_RAW_BYTES",
   "readback_rounds": 2,
   "producer_artifact_commit": "5ebd352de381d65e75369b59c85db0d1987ee9aa",
-  "p2_status": "IN_PROGRESS_ISOLATION_NO_FORMAL_WRITE",
+  "p2_status": "PASS_FORMALLY_PROMOTED_AND_PUBLISHED",
   "failure_stage": null,
   "failure_reason": null,
   "files": {
@@ -330,5 +328,26 @@
         "reason": "原微信页403，不能以转载发布时间代替，丙烷丁烷同口径成交留缺口。"
       }
     ]
+  },
+  "formal_release_reconciliation": {
+    "target_date": "2026-12-10",
+    "authority_version": 140,
+    "authority_file_id": "file_000000003a9c821282b64979c016f501",
+    "authority_sha256": "f76aa88978ab7e3005184e1505055d207a81db9d19625f203a8a3ba69d36403d",
+    "pointer_sha256": "c53a91ad37dab026020b6d090532a4607560fa8510968f45ad4ff9ab65dd700c",
+    "site_version": 145,
+    "site_deployment_id": "appgdep_6b1a12d20400819192766b847506ea49",
+    "site_source_commit": "16006b32b47f9650831595e8dcea5db8d00e673c",
+    "remote_zip_sha256": "565833d635393790a7d74a2322c742443662cd99053e494f7bc61bede4891fe9",
+    "formal_status": "FORMAL_PROMOTED",
+    "site_status": "SITE_PUBLISHED",
+    "mirror_readback": "15/15",
+    "p8g_precommit": "10/10 PASS",
+    "p8g_commit_verification": "10/10 PASS",
+    "target_browser": "NOT_RUN",
+    "visual_disposition": "INHERITED_LOW_RISK_DAILY_LAYOUT",
+    "remote_html_transport": "VERIFIED_HOST_TRANSPORT_ONLY_CONTENT_MATCH",
+    "execution_mode": "DOT_NATIVE_FORMAL_RELEASE",
+    "work_launched": false
   }
 }
