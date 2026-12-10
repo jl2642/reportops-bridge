@@ -1,1 +1,334 @@
-ewogICJ0YXJnZXRfZGF0ZSI6ICIyMDI2LTEyLTEwIiwKICAid2luZG93X3N0YXJ0IjogIjIwMjYtMTItMDlUMTA6MDA6MDArMDg6MDAiLAogICJ3aW5kb3dfZW5kIjogIjIwMjYtMTItMTBUMTA6MDA6MDArMDg6MDAiLAogICJleGVjdXRpb25fbW9kZSI6ICJET1RfU0NIRURVTEVEX1BST0RVQ1RJT04iLAogICJwcm9kdWN0aW9uX3Byb3ZlbmFuY2UiOiAiRE9UX05BVFVSQUxfMTAzMF8yMDI2MTIxMCIsCiAgImF1dGhvcml0eV92ZXJzaW9uIjogMTM5LAogICJhdXRob3JpdHlfZmlsZV9pZCI6ICJmaWxlXzAwMDAwMDAwMjc1NDgxZmRiYjNlMjYyMGNhYmY1YTQ0IiwKICAiYXV0aG9yaXR5X3NoYTI1NiI6ICIzOWNiMTA0ZDExNDAzOTVhNzdkYjk0NWM0YTFiYjNiNDkyODMzZTI2NWQ0ZjA2YjM2ZGY5YTdhOTkxODY0NTMxIiwKICAiYXV0aG9yaXR5X3BvaW50ZXJfc2hhMjU2IjogIjcyZDM5MTdjMTc4NTAzOWFhNDY4Nzc1MDQzODQyNGY0YTY2MzQwZWNhZjgyNDE5MjNjY2E2M2U1NmZiMjEwYmIiLAogICJhdXRob3JpdHlfcG9saWN5X3NoYTI1NiI6ICJlZDY5NTczZTQ4ZDBkYWVkZDFiODk5YWIyZDZjZjE1ODgwZjM3NzA1Zjg4YjQ0YjFhOWQyY2EyNjcxNWY5OTA1IiwKICAicHVibGljX2NvbnRyYWN0X3NoYTI1NiI6ICI2NDc3MGJmMjRmMTI4MGQxMTA2MGQ2YTkwNWE2NTkyNDFkNWU0ODMxMDlmYzhjM2UzNDE5NWE4MjY0ZmM0OGY2IiwKICAiZm9ybWFsX3N0YXR1cyI6ICJOT1RfRk9STUFMTFlfUFJPTU9URUQiLAogICJwb3N0X3J1bl9zZWxmX2F1ZGl0X3N0YXR1cyI6ICJQQVNTIiwKICAicHJvZHVjZXJfc2VsZl9hdWRpdF9zdGF0dXMiOiAiUEFTUyIsCiAgImV2aWRlbmNlX2NsYWltX3JvbGVfc3RhdHVzIjogIlBBU1MiLAogICJldmlkZW5jZV9zdXBwb3J0X2FsaWdubWVudF9zdGF0dXMiOiAiUEFTUyIsCiAgInNvdXJjZV9iaW5kaW5nX2lkX3VybF9jaGVjayI6ICIzLzMiLAogICJzb3VyY2VfbWF0cml4X3N0YXR1cyI6ICJQQVNTX1dJVEhfQV9BTkRfQl9EQVRBX0dBUCIsCiAgInNvdXJjZV9iaW5kaW5nX3N0YXR1cyI6ICJQQVNTIiwKICAicG9saWN5X2RyaWZ0X3N0YXR1cyI6ICJQQVNTIiwKICAic291cmNlX3VybF9jb3VudF9kaXN0aW5jdCI6IDMsCiAgImV2aWRlbmNlX3JlY29yZF9jb3VudCI6IDMsCiAgImxlZGdlcl9jb2x1bW5fY291bnQiOiA0MywKICAibGVkZ2VyX3Jvd19jb3VudCI6IDMsCiAgImNqa19jaGFyYWN0ZXJzX2FjdHVhbCI6IDMyNzUsCiAgInNpZ25hbF9jYXJkX2NvdW50IjogMywKICAicG9saWN5X21pcnJvcl9hdXRob3JpdHlfcG9saWN5X3NoYTI1Nl9tYXRjaCI6IHRydWUsCiAgInBvbGljeV9taXJyb3JfcHVibGljX2NvbnRyYWN0X3NoYTI1Nl9tYXRjaCI6IHRydWUsCiAgIm5hdGl2ZV9nYXRlX2V4ZWN1dGlvbiI6IHsKICAgICJ2NCI6IHsKICAgICAgImV4aXRfY29kZSI6IDAsCiAgICAgICJzdGF0dXMiOiAiUEFTUyIsCiAgICAgICJyZWNlaXB0IjogInY0Lmpzb24iLAogICAgICAicmVjZWlwdF9zaGEyNTYiOiAiZGRmYWVmMjYxZjZkNGMzN2RkMWZmMzExM2YzMzMwYmMyNGMyOGMxYWNhOTE2YWEwZmQ1NGMzZDllZjA1MTIyYyIKICAgIH0sCiAgICAicG9saWN5IjogewogICAgICAiZXhpdF9jb2RlIjogMCwKICAgICAgInN0YXR1cyI6ICJQQVNTIiwKICAgICAgInJlY2VpcHQiOiAicG9saWN5Lmpzb24iLAogICAgICAicmVjZWlwdF9zaGEyNTYiOiAiOTM4Y2EzNjM4MWFlZDBlYjBjYzhjZmI2ZDRkOTA3ZDVhZWVlNDhmMzVkN2Y2ZTZkMTk3ZTU5MDQ3OGNjMmEyOSIKICAgIH0sCiAgICAiaWRlbnRpdHkiOiB7CiAgICAgICJleGl0X2NvZGUiOiAwLAogICAgICAic3RhdHVzIjogIlBBU1MiLAogICAgICAicmVjZWlwdCI6ICJpZGVudGl0eS5qc29uIiwKICAgICAgInJlY2VpcHRfc2hhMjU2IjogIjk4Yzk1ZTZjYmM4MWIwMDQ0OTcyMjI1MjFiODI5MzlhMDk2NTM2NmEyYTQzNTMxZDlkNzM3ODRhZjM4NzBiOTMiCiAgICB9LAogICAgImNpdGF0aW9uIjogewogICAgICAiZXhpdF9jb2RlIjogMCwKICAgICAgInN0YXR1cyI6ICJQQVNTIiwKICAgICAgInJlY2VpcHQiOiAiY2l0YXRpb24uanNvbiIsCiAgICAgICJyZWNlaXB0X3NoYTI1NiI6ICIxNzAwMjUxZTE2NGNlNWE2NzI0ZGFhODExOThhMzRiZjAxN2Q5YTY4ZDM0ZWQ2ZDk3ZTcxNzY1YzAyYjFkYTA2IgogICAgfSwKICAgICJldmlkZW5jZSI6IHsKICAgICAgImV4aXRfY29kZSI6IDAsCiAgICAgICJzdGF0dXMiOiAiUEFTUyIsCiAgICAgICJyZWNlaXB0IjogImV2aWRlbmNlLmpzb24iLAogICAgICAicmVjZWlwdF9zaGEyNTYiOiAiODZjYWE0MmY5MDE4YzUzZTliYWRjMzJlY2VjMmRlZTc3MGNlMWMyMjUwNzFhODM0ZDIxNTAyZTkyMjFiNzQ5OCIKICAgIH0sCiAgICAidGVtcG9yYWwiOiB7CiAgICAgICJleGl0X2NvZGUiOiAwLAogICAgICAic3RhdHVzIjogIlBBU1MiLAogICAgICAicmVjZWlwdCI6ICJ0ZW1wb3JhbC5zdGRvdXQiLAogICAgICAicmVjZWlwdF9zaGEyNTYiOiAiNzYzMDg4NTU0OGZhNjhhY2RlNWM0YWY0NDY1YTI4NmVkYTBiNWUzMGQ0NGI1MzZiNGFlNTI3MGVjMTY2NmEyMSIKICAgIH0sCiAgICAiY29udGVudCI6IHsKICAgICAgImV4aXRfY29kZSI6IDAsCiAgICAgICJzdGF0dXMiOiAiUEFTUyIsCiAgICAgICJyZWNlaXB0IjogImNvbnRlbnQuc3Rkb3V0IiwKICAgICAgInJlY2VpcHRfc2hhMjU2IjogIjk2MzdiODgzNzVlY2UyYTFhYzlmODg0Yzk5MTgyODA1OWZlZDBiMTlkNTM4OTY4NTQ2NjkwYjExN2E4MzlkMWQiCiAgICB9LAogICAgImVuY29kaW5nIjogewogICAgICAiZXhpdF9jb2RlIjogMCwKICAgICAgInN0YXR1cyI6ICJQQVNTIiwKICAgICAgInJlY2VpcHQiOiAiZW5jb2RpbmcuanNvbiIsCiAgICAgICJyZWNlaXB0X3NoYTI1NiI6ICJjYmRkNjljZmQyZjlkZmQ5NDI4MzM3MzRkMjExZjUzN2JhZjgxZmI3NzBhNDcyMjE1NGExOTJkNTA0MGE1Y2JjIgogICAgfSwKICAgICJ3aW5kb3dfc3RydWN0dXJlX2FuZF9iaW5kaW5nIjogewogICAgICAiZXhpdF9jb2RlIjogMCwKICAgICAgInN0YXR1cyI6ICJQQVNTIiwKICAgICAgInJlY2VpcHQiOiAiYmluZGluZy5qc29uIiwKICAgICAgInJlY2VpcHRfc2hhMjU2IjogIjI4NDg4NmM5MDhkMzM2YTkzZTNlOTk3NGZkNGZhM2E0ZjRiZTc3YWQ2ODBlYzI5ZGFiMGZjZTdiNmJjMjI1MDciCiAgICB9LAogICAgIm51bWVyaWMiOiB7CiAgICAgICJleGl0X2NvZGUiOiAwLAogICAgICAic3RhdHVzIjogIlBBU1MiLAogICAgICAicmVjZWlwdCI6ICJkYWlseV9udW1lcmljX2ludGVncml0eV92YWxpZGF0aW9uXzIwMjYxMjEwLm1kIiwKICAgICAgInJlY2VpcHRfc2hhMjU2IjogIjg2N2Y4N2Y1NjQyODFlZDA3NGJlYjFkMmUwODQ0ZTc0MGY5ZTEwNThmZjhlYjYxMDI1OTM5M2Y2NjFiZGJiNmMiCiAgICB9CiAgfSwKICAic291cmNlX2dhcHMiOiBbCiAgICB7CiAgICAgICJjaGFubmVsIjogIkMiLAogICAgICAic3RhdHVzIjogIkRBVEFfR0FQIiwKICAgICAgInJlYXNvbiI6ICLnjrDmnJ/mnJ/otKflkIjnuqbmnIjku73kuI3lhajvvIzkv53nlZnlt7Lor4Hljoblj7LjgIIiCiAgICB9LAogICAgewogICAgICAiY2hhbm5lbCI6ICJEIiwKICAgICAgInN0YXR1cyI6ICJEQVRBX0dBUCIsCiAgICAgICJyZWFzb24iOiAi6KOF5Y246YePL+Wklui+ky/lkIznqpfnsr7noa7lpKnnhLbmsJTku7fmoLzmnKrmoLjvvIzkuI3miorpmZDmtYHmiJborqHliJLlvZPlrp7pmYXmtYHph4/jgIIiCiAgICB9LAogICAgewogICAgICAiY2hhbm5lbCI6ICJBIiwKICAgICAgInN0YXR1cyI6ICJEQVRBX0dBUCIsCiAgICAgICJyZWFzb24iOiAiQ0xQ5ZKM56ue5ouN5Y6f56i/5pel5pyf57qn77yM56ue5ouN5LiN5piv5oiQ5Lqk77yb5LiN57qz5YWl56qX5Y+j6K+B5o2u44CCIgogICAgfSwKICAgIHsKICAgICAgImNoYW5uZWwiOiAiQiIsCiAgICAgICJzdGF0dXMiOiAiREFUQV9HQVAiLAogICAgICAicmVhc29uIjogIuWOn+W+ruS/oemhtTQwM++8jOS4jeiDveS7pei9rOi9veWPkeW4g+aXtumXtOS7o+abv++8jOS4meeDt+S4geeDt+WQjOWPo+W+hOaIkOS6pOeVmee8uuWPo+OAgiIKICAgIH0KICBdLAogICJzb3VyY2VfbWF0cml4IjogWwogICAgewogICAgICAiY2hhbm5lbCI6ICJDIiwKICAgICAgImNoZWNrZWQiOiAiRUlB5a6e6ZmFMTIvNOacn+mZkOWRqOaKpeWPiuWOn+Wni+aXtuWIu+OAgVJldXRlcnMvV1NK5Y+K5Lqk5piT5omA5Lu35qC86IyD5Zu0IiwKICAgICAgImFkbWl0dGVkIjogWwogICAgICAgICJFMDIiCiAgICAgIF0sCiAgICAgICJleGNsdWRlZCI6ICLnjrDmnJ/mnJ/otKflkIjnuqbmnIjku73kuI3lhajvvIzkv53nlZnlt7Lor4Hljoblj7LjgIIiCiAgICB9LAogICAgewogICAgICAiY2hhbm5lbCI6ICJEIiwKICAgICAgImNoZWNrZWQiOiAiTUhQQeW4puaXtuWIhuW/q+eFp+WSjOa4r+WKoeWOhuWPsuS9jeOAgeS4muS4u+euoemBk+WFrOWRii/nvo7lm73ov5vmsJTlkozmrKfmtLLoiKrov5DmoLjlr7kiLAogICAgICAiYWRtaXR0ZWQiOiBbCiAgICAgICAgIkUwMSIKICAgICAgXSwKICAgICAgImV4Y2x1ZGVkIjogIuijheWNuOmHjy/lpJbovpMv5ZCM56qX57K+56Gu5aSp54S25rCU5Lu35qC85pyq5qC477yM5LiN5oqK6ZmQ5rWB5oiW6K6h5YiS5b2T5a6e6ZmF5rWB6YeP44CCIgogICAgfSwKICAgIHsKICAgICAgImNoYW5uZWwiOiAiQSIsCiAgICAgICJjaGVja2VkIjogIkNRUEdYIENMUOWOn+S7tuOAgeernuaLjeWOn+S7tuOAgea1t+WFs+WSjOaMgueJjOajgOe0oiIsCiAgICAgICJhZG1pdHRlZCI6IFtdLAogICAgICAiZXhjbHVkZWQiOiAiQ0xQ5ZKM56ue5ouN5Y6f56i/5pel5pyf57qn77yM56ue5ouN5LiN5piv5oiQ5Lqk77yb5LiN57qz5YWl56qX5Y+j6K+B5o2u44CCIgogICAgfSwKICAgIHsKICAgICAgImNoYW5uZWwiOiAiQiIsCiAgICAgICJjaGVja2VkIjogIuS4iua1t+S6pOaYk+S4reW/g+i9rOi9veWPiuWOn+mhtei/vei4quOAgemHkeiBlOWImy/pmobkvJfnrYnooYzmg4Xmo4DntKLlkoznvo7lm73lupPlrZjljp/ooagiLAogICAgICAiYWRtaXR0ZWQiOiBbXSwKICAgICAgImV4Y2x1ZGVkIjogIuWOn+W+ruS/oemhtTQwM++8jOS4jeiDveS7pei9rOi9veWPkeW4g+aXtumXtOS7o+abv++8jOS4meeDt+S4geeDt+WQjOWPo+W+hOaIkOS6pOeVmee8uuWPo+OAgiIKICAgIH0sCiAgICB7CiAgICAgICJjaGFubmVsIjogIkUiLAogICAgICAiY2hlY2tlZCI6ICLnvo7lm73ogZTpgqblgqjlpIflp5TlkZjkvJrlo7DmmI7jgIHkvJrorq7pobXkuI7mlL/nrZblr7nnhaciLAogICAgICAiYWRtaXR0ZWQiOiBbCiAgICAgICAgIkUwMyIKICAgICAgXSwKICAgICAgImV4Y2x1ZGVkIjogIuacquS9v+eUqOe8uuWOn+eov+aXtuWMuueahOaUv+etluOAgeWFtuS7luacquivgeWQiOWQjO+8jOS4jeino+mHiuS4uueOsOi0p+OAgiIKICAgIH0KICBdLAogICJzdGF0dXMiOiAiUFJPRFVDRVJfU1VDQ0VTU19DQU5ESURBVEVTX1BFTkRJTkdfV09SSyIsCiAgImRhdGUiOiAiMjAyNi0xMi0xMCIsCiAgInN0YXJ0ZWRfYXQiOiAiMjAyNi0xMi0xMFQwMjozNDowNVoiLAogICJzY2hlZHVsZWRfZm9yX3V0YyI6ICIyMDI2LTEyLTEwVDAyOjMwOjAwWiIsCiAgImNoZWNrcG9pbnRfYXQiOiAiMjAyNi0xMi0xMFQwMjozODowMFoiLAogICJjb21wbGV0ZWRfYXQiOiAiMjAyNi0xMi0xMFQwMjo0Mjo0NC4xODMyNzErMDA6MDAiLAogICJhdXRvbWF0aW9uX2lkIjogIjZiMTc3YzE0YjI5MDgxOTE4YTgwNjlmNzNmMmJhODcxIiwKICAiY2FuZGlkYXRlX2NvdW50IjogMSwKICAid29ya19lbGlnaWJsZV9jYW5kaWRhdGVfY291bnQiOiAxLAogICJmb3JtYWxfcXVldWVfZWxpZ2libGUiOiB0cnVlLAogICJmb3JtYWxfcHJvbW90aW9uX3BlcmZvcm1lZCI6IGZhbHNlLAogICJjYW5vbmljYWxfbXV0YXRpb25fcGVyZm9ybWVkIjogZmFsc2UsCiAgInNpdGVfcHVibGljYXRpb25fcGVyZm9ybWVkIjogZmFsc2UsCiAgInF1ZXVlX2Zvcl8xMl8zMF93b3JrIjogWwogICAgIjIwMjYtMTItMTAiCiAgXSwKICAiY2FuZGlkYXRlX3JlYWRiYWNrX3N0YXR1cyI6ICJQQVNTXzRfT0ZfNF9SQVdfQllURVMiLAogICJyZWFkYmFja19yb3VuZHMiOiAyLAogICJwcm9kdWNlcl9hcnRpZmFjdF9jb21taXQiOiAiNWViZDM1MmRlMzgxZDY1ZTc1MzY5YjU5Yzg1ZGIwZDE5ODdlZTlhYSIsCiAgInAyX3N0YXR1cyI6ICJJTl9QUk9HUkVTU19JU09MQVRJT05fTk9fRk9STUFMX1dSSVRFIiwKICAiZmFpbHVyZV9zdGFnZSI6IG51bGwsCiAgImZhaWx1cmVfcmVhc29uIjogbnVsbCwKICAiZmlsZXMiOiB7CiAgICAiZXZpZGVuY2UuanNvbiI6IHsKICAgICAgInNoYTI1NiI6ICIwYmViYzkzMTA1NGMyYjVmM2MyODc3ODNjMjQ2MWUxZTY0OWIyY2Y0ZTRlOWExY2RlNDJmOGEzZGIzODUxMjljIiwKICAgICAgImJsb2IiOiAiY2I2NmVmNGQyNWQ2MWY0MTgwYzI0NjM5ODljYjA5YzIzNzU1NmI4NiIKICAgIH0sCiAgICAiZXZpZGVuY2VfbGVkZ2VyX3YyXzIwMjYtMTItMTAuY3N2IjogewogICAgICAic2hhMjU2IjogIjBmZjQwMTMwZDRiYjU2MmIxZDUzNDgzMmUyMGI5MjkzMzA0YWI0ZjM4NDIwMzBlZDI2ZGZiMzY0YWM4NTcxODIiLAogICAgICAiYmxvYiI6ICIzNzJjM2Q5NmNkZDI2NWVmYTAxNmQwMDkwNzRhOWI4NDQ3MDEzM2E1IgogICAgfSwKICAgICJtYW5pZmVzdC5qc29uIjogewogICAgICAic2hhMjU2IjogIjJkZWU1ZmZjMTY1NWRkMTUyOTQzMzVkZTM4NTZkYjIzM2YzNDBmODA1NTI3OGFiMWU4ZWQ4YTE3MzU5N2JjMGEiLAogICAgICAiYmxvYiI6ICI4ZWU1NDk4NzZhOGMyNWJmNzYyZTg1YWVlZDgwYmE2YmE1NTllMTE5IgogICAgfSwKICAgICJwdWJsaWNfY29yZS5tZCI6IHsKICAgICAgInNoYTI1NiI6ICJjOWE2MTMwMTRmNjQ0NWUyMDRkNjQ1Y2YyYmE5ZmQ5ZGE4ZWI3N2UzYjY2YzRiNGE2NzBhYWU3YzUxMzY3NDEwIiwKICAgICAgImJsb2IiOiAiYzliMTM2YTI2YTk1M2QxZDAyMjY3MDRlMzI5ZDhjYTc1MTQ5NWIwYiIKICAgIH0KICB9LAogICJ2ZXJpZmllZF9zb3VyY2VzIjogWwogICAgewogICAgICAidXJsIjogImh0dHBzOi8vdnRzLm1ocGEuY28udWsvRGVmYXVsdC5hc3B4P2lkPTkiLAogICAgICAidGl0bGUiOiAiTUhQQSIsCiAgICAgICJwdWJsaXNoZXIiOiAiTWlsZm9yZCBIYXZlbiBQb3J0IEF1dGhvcml0eSIsCiAgICAgICJwdWJsaWNhdGlvbl90aW1lIjogIjIwMjYtMTItMDlUMTg6MzU6MTQrMDA6MDAiLAogICAgICAidmVyaWZpY2F0aW9uX21ldGhvZCI6ICJPUEVORURfRVhBQ1RfRE9DVU1FTlQiLAogICAgICAiYXZhaWxhYmlsaXR5X2JvdW5kYXJ5IjogIuiLseWbveWGrOWto1VUQ+OAgumHh+eUqOe9kemhteWcqOeql+WGheWPr+WumuS9jeeahDE4OjM1OjE05ZCM5LiA5b+r54Wn77yM6ICM6Z2e5ZCO5oqT5Y+W5b+r54Wn77yb5riv5Yqh5Lik5p2h5Z2H5pyq54Wn5oqE5ZCO57ut5o6S56iL44CCIgogICAgfSwKICAgIHsKICAgICAgInVybCI6ICJodHRwczovL3d3dy5laWEuZ292L3BldHJvbGV1bS9zdXBwbHkvd2Vla2x5L2FyY2hpdmUvMjAyNi8yMDI2XzEyXzA5L2Rvd25sb2FkL292ZXJ2aWV3LnBkZiIsCiAgICAgICJ0aXRsZSI6ICJUYWJsZSAxLiBVLlMuIFBldHJvbGV1bSBCYWxhbmNlIFNoZWV0LCBXZWVrIEVuZGluZyAxMi80LzIwMjYiLAogICAgICAicHVibGlzaGVyIjogIlUuUy4gRW5lcmd5IEluZm9ybWF0aW9uIEFkbWluaXN0cmF0aW9uIiwKICAgICAgInB1YmxpY2F0aW9uX3RpbWUiOiAiMjAyNi0xMi0wOVQxMDozMDowMC0wNTowMCIsCiAgICAgICJ2ZXJpZmljYXRpb25fbWV0aG9kIjogIk9QRU5FRF9FWEFDVF9ET0NVTUVOVCIsCiAgICAgICJhdmFpbGFiaWxpdHlfYm91bmRhcnkiOiAi5ZCM5LiARUlB5qCH5YeG5ZGo5oql5pe26ZKf77yM5Y+R5biD5pe25Yi76KGo5piO56Gu5Li65ZGo5LiJ576O5LicMTA6MzDkuJTor6XlkajkuI3lnKjkvovlpJbvvJvmnKzmnJ/lvZLmoaNQREbpk77mjqXlsZ4xMDozMOagj+ebru+8jOaho+ahiOWvvOiIquaYrzEyLzA577yM6KGoMeaIquiHszEyLzA05LiURUlB5Y6G5Y+y6KGo5qCH5Y6f5aeL5Y+R5biD5pel5pyfMTIvMDnvvJvkuI3ph4fnlKjlvZLmoaPpobXlpI3liLbnmoTkuIrlkajooajlpLTjgIHljoblj7LmlbDmja7lupPnlJ/miJDml7bliLvmiJblqpLkvZPml7bliIbjgIIiCiAgICB9LAogICAgewogICAgICAidXJsIjogImh0dHBzOi8vd3d3LmZlZGVyYWxyZXNlcnZlLmdvdi9uZXdzZXZlbnRzL3ByZXNzcmVsZWFzZXMvbW9uZXRhcnkyMDI2MTIwOWEuaHRtIiwKICAgICAgInRpdGxlIjogIkZlZGVyYWwgUmVzZXJ2ZSBpc3N1ZXMgRk9NQyBzdGF0ZW1lbnQiLAogICAgICAicHVibGlzaGVyIjogIkZlZGVyYWwgUmVzZXJ2ZSIsCiAgICAgICJwdWJsaWNhdGlvbl90aW1lIjogIjIwMjYtMTItMDlUMTQ6MDA6MDAtMDU6MDAiLAogICAgICAidmVyaWZpY2F0aW9uX21ldGhvZCI6ICJPUEVORURfRVhBQ1RfRE9DVU1FTlQiLAogICAgICAiYXZhaWxhYmlsaXR5X2JvdW5kYXJ5IjogIuWOn+WPkeW4g+mhteWPiuS8muiuruWPkeW4g+iusOW9leWdh+e7keWumjEyLzA555qEMTQ6MDDvvIzmjaLnrpfljJfkuqwxMi8xMCAwMzowMOOAgiIKICAgIH0KICBdLAogICJjYW5kaWRhdGVfZmlsZXNfc2hhMjU2IjogewogICAgImV2aWRlbmNlLmpzb24iOiAiMGJlYmM5MzEwNTRjMmI1ZjNjMjg3NzgzYzI0NjFlMWU2NDliMmNmNGU0ZTlhMWNkZTQyZjhhM2RiMzg1MTI5YyIsCiAgICAiZXZpZGVuY2VfbGVkZ2VyX3YyXzIwMjYtMTItMTAuY3N2IjogIjBmZjQwMTMwZDRiYjU2MmIxZDUzNDgzMmUyMGI5MjkzMzA0YWI0ZjM4NDIwMzBlZDI2ZGZiMzY0YWM4NTcxODIiLAogICAgIm1hbmlmZXN0Lmpzb24iOiAiMmRlZTVmZmMxNjU1ZGQxNTI5NDMzNWRlMzg1NmRiMjMzZjM0MGY4MDU1Mjc4YWIxZThlZDhhMTczNTk3YmMwYSIsCiAgICAicHVibGljX2NvcmUubWQiOiAiYzlhNjEzMDE0ZjY0NDVlMjA0ZDY0NWNmMmJhOWZkOWRhOGViNzdlM2I2NmM0YjRhNjcwYWFlN2M1MTM2NzQxMCIKICB9LAogICJjYW5kaWRhdGVfZmlsZXMiOiBbCiAgICB7CiAgICAgICJuYW1lIjogImV2aWRlbmNlLmpzb24iLAogICAgICAiYnl0ZXMiOiA2Nzg5LAogICAgICAic2hhMjU2IjogIjBiZWJjOTMxMDU0YzJiNWYzYzI4Nzc4M2MyNDYxZTFlNjQ5YjJjZjRlNGU5YTFjZGU0MmY4YTNkYjM4NTEyOWMiLAogICAgICAiZ2l0X2Jsb2Jfc2hhIjogImNiNjZlZjRkMjVkNjFmNDE4MGMyNDYzOTg5Y2IwOWMyMzc1NTZiODYiCiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJldmlkZW5jZV9sZWRnZXJfdjJfMjAyNi0xMi0xMC5jc3YiLAogICAgICAiYnl0ZXMiOiAzNjU0LAogICAgICAic2hhMjU2IjogIjBmZjQwMTMwZDRiYjU2MmIxZDUzNDgzMmUyMGI5MjkzMzA0YWI0ZjM4NDIwMzBlZDI2ZGZiMzY0YWM4NTcxODIiLAogICAgICAiZ2l0X2Jsb2Jfc2hhIjogIjM3MmMzZDk2Y2RkMjY1ZWZhMDE2ZDAwOTA3NGE5Yjg0NDcwMTMzYTUiCiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJtYW5pZmVzdC5qc29uIiwKICAgICAgImJ5dGVzIjogODk1MSwKICAgICAgInNoYTI1NiI6ICIyZGVlNWZmYzE2NTVkZDE1Mjk0MzM1ZGUzODU2ZGIyMzNmMzQwZjgwNTUyNzhhYjFlOGVkOGExNzM1OTdiYzBhIiwKICAgICAgImdpdF9ibG9iX3NoYSI6ICI4ZWU1NDk4NzZhOGMyNWJmNzYyZTg1YWVlZDgwYmE2YmE1NTllMTE5IgogICAgfSwKICAgIHsKICAgICAgIm5hbWUiOiAicHVibGljX2NvcmUubWQiLAogICAgICAiYnl0ZXMiOiAxMzI5MSwKICAgICAgInNoYTI1NiI6ICJjOWE2MTMwMTRmNjQ0NWUyMDRkNjQ1Y2YyYmE5ZmQ5ZGE4ZWI3N2UzYjY2YzRiNGE2NzBhYWU3YzUxMzY3NDEwIiwKICAgICAgImdpdF9ibG9iX3NoYSI6ICJjOWIxMzZhMjZhOTUzZDFkMDIyNjcwNGUzMjlkOGNhNzUxNDk1YjBiIgogICAgfQogIF0sCiAgInJlc2VhcmNoX2NoZWNrcG9pbnQiOiB7CiAgICAic3RhdHVzIjogIlZFUklGSUVEX1JFU0VBUkNIX1JFVEFJTkVEIiwKICAgICJjaGFubmVsc19jb21wbGV0ZWQiOiBbCiAgICAgICJDIiwKICAgICAgIkQiLAogICAgICAiQSIsCiAgICAgICJCIiwKICAgICAgIkUiCiAgICBdLAogICAgInZlcmlmaWVkX3NvdXJjZXMiOiBbCiAgICAgIHsKICAgICAgICAidXJsIjogImh0dHBzOi8vdnRzLm1ocGEuY28udWsvRGVmYXVsdC5hc3B4P2lkPTkiLAogICAgICAgICJ0aXRsZSI6ICJNSFBBIiwKICAgICAgICAicHVibGlzaGVyIjogIk1pbGZvcmQgSGF2ZW4gUG9ydCBBdXRob3JpdHkiLAogICAgICAgICJwdWJsaWNhdGlvbl90aW1lIjogIjIwMjYtMTItMDlUMTg6MzU6MTQrMDA6MDAiLAogICAgICAgICJ2ZXJpZmljYXRpb25fbWV0aG9kIjogIk9QRU5FRF9FWEFDVF9ET0NVTUVOVCIsCiAgICAgICAgImF2YWlsYWJpbGl0eV9ib3VuZGFyeSI6ICLoi7Hlm73lhqzlraNVVEPjgILph4fnlKjnvZHpobXlnKjnqpflhoXlj6/lrprkvY3nmoQxODozNToxNOWQjOS4gOW/q+eFp++8jOiAjOmdnuWQjuaKk+WPluW/q+eFp++8m+a4r+WKoeS4pOadoeWdh+acqueFp+aKhOWQjue7reaOkueoi+OAgiIKICAgICAgfSwKICAgICAgewogICAgICAgICJ1cmwiOiAiaHR0cHM6Ly93d3cuZWlhLmdvdi9wZXRyb2xldW0vc3VwcGx5L3dlZWtseS9hcmNoaXZlLzIwMjYvMjAyNl8xMl8wOS9kb3dubG9hZC9vdmVydmlldy5wZGYiLAogICAgICAgICJ0aXRsZSI6ICJUYWJsZSAxLiBVLlMuIFBldHJvbGV1bSBCYWxhbmNlIFNoZWV0LCBXZWVrIEVuZGluZyAxMi80LzIwMjYiLAogICAgICAgICJwdWJsaXNoZXIiOiAiVS5TLiBFbmVyZ3kgSW5mb3JtYXRpb24gQWRtaW5pc3RyYXRpb24iLAogICAgICAgICJwdWJsaWNhdGlvbl90aW1lIjogIjIwMjYtMTItMDlUMTA6MzA6MDAtMDU6MDAiLAogICAgICAgICJ2ZXJpZmljYXRpb25fbWV0aG9kIjogIk9QRU5FRF9FWEFDVF9ET0NVTUVOVCIsCiAgICAgICAgImF2YWlsYWJpbGl0eV9ib3VuZGFyeSI6ICLlkIzkuIBFSUHmoIflh4blkajmiqXml7bpkp/vvIzlj5HluIPml7bliLvooajmmI7noa7kuLrlkajkuInnvo7kuJwxMDozMOS4lOivpeWRqOS4jeWcqOS+i+Wklu+8m+acrOacn+W9kuaho1BERumTvuaOpeWxnjEwOjMw5qCP55uu77yM5qGj5qGI5a+86Iiq5pivMTIvMDnvvIzooagx5oiq6IezMTIvMDTkuJRFSUHljoblj7LooajmoIfljp/lp4vlj5HluIPml6XmnJ8xMi8wOe+8m+S4jemHh+eUqOW9kuaho+mhteWkjeWItueahOS4iuWRqOihqOWktOOAgeWOhuWPsuaVsOaNruW6k+eUn+aIkOaXtuWIu+aIluWqkuS9k+aXtuWIhuOAgiIKICAgICAgfSwKICAgICAgewogICAgICAgICJ1cmwiOiAiaHR0cHM6Ly93d3cuZmVkZXJhbHJlc2VydmUuZ292L25ld3NldmVudHMvcHJlc3NyZWxlYXNlcy9tb25ldGFyeTIwMjYxMjA5YS5odG0iLAogICAgICAgICJ0aXRsZSI6ICJGZWRlcmFsIFJlc2VydmUgaXNzdWVzIEZPTUMgc3RhdGVtZW50IiwKICAgICAgICAicHVibGlzaGVyIjogIkZlZGVyYWwgUmVzZXJ2ZSIsCiAgICAgICAgInB1YmxpY2F0aW9uX3RpbWUiOiAiMjAyNi0xMi0wOVQxNDowMDowMC0wNTowMCIsCiAgICAgICAgInZlcmlmaWNhdGlvbl9tZXRob2QiOiAiT1BFTkVEX0VYQUNUX0RPQ1VNRU5UIiwKICAgICAgICAiYXZhaWxhYmlsaXR5X2JvdW5kYXJ5IjogIuWOn+WPkeW4g+mhteWPiuS8muiuruWPkeW4g+iusOW9leWdh+e7keWumjEyLzA555qEMTQ6MDDvvIzmjaLnrpfljJfkuqwxMi8xMCAwMzowMOOAgiIKICAgICAgfQogICAgXSwKICAgICJ2ZXJpZmllZF9jbGFpbXMiOiBbCiAgICAgIHsKICAgICAgICAiaWQiOiAiRTAxIiwKICAgICAgICAiY2hhbm5lbCI6ICJEIiwKICAgICAgICAiY2xhaW0iOiAi5riv5Yqh56qX5Y+j5YaF5b+r54Wn5YiXTUFSVkVMIFBIT0VOSVjlrozmiJDov5vmuK/oh7NTb3V0aCBIb29rIDLvvJtNQVJBTiBHQVMgTUFSU0VJTExF5a6M5oiQ6L+b5riv6IezRHJhZ29uIDHjgIIiLAogICAgICAgICJ1cmwiOiAiaHR0cHM6Ly92dHMubWhwYS5jby51ay9EZWZhdWx0LmFzcHg/aWQ9OSIsCiAgICAgICAgInN1cHBvcnRfZXhjZXJwdCI6ICLlhazlvIDnvZHpobVNb3ZlbWVudHMgbGFzdCAyNCBob3Vyc++8jFRpbWUgMDkvMTIvMjAyNiAxODozNToxNO+8m+esrDU544CBNjLooYzmmL7npLrlrozmiJDliIbliKvkuLowMDo1MuOAgTA2OjQw44CCIiwKICAgICAgICAiYm91bmRhcnkiOiAi5riv5pa56K6w5b2V5piv6L+b5riv5a6M5oiQ6ICM6Z2e5Y246L2944CB5aSW6L6T5oiW5Y+v5ZSu6YeP77yb5Lik5Liq56e75Yqo5ZCM5LiA6K+B5o2u5p2l5rqQ77yb5LiN6YeP5YyW6LSn6YeP44CCIgogICAgICB9LAogICAgICB7CiAgICAgICAgImlkIjogIkUwMiIsCiAgICAgICAgImNoYW5uZWwiOiAiQyIsCiAgICAgICAgImNsYWltIjogIuaIquiHszEy5pyINOaXpeS4gOWRqO+8jOe+juWbveWVhuS4muWOn+ayueWinjIuNOeZvuS4h+ahtuiHszQyNC4255m+5LiH5qG277yb5rG95rK55aKeNC4044CB6aaP5YiG5rK55aKeNS4577yM5LiZ54O3L+S4meeDr+WHjzEuMuiHszEwMC4055m+5LiH5qG244CCIiwKICAgICAgICAidXJsIjogImh0dHBzOi8vd3d3LmVpYS5nb3YvcGV0cm9sZXVtL3N1cHBseS93ZWVrbHkvYXJjaGl2ZS8yMDI2LzIwMjZfMTJfMDkvZG93bmxvYWQvb3ZlcnZpZXcucGRmIiwKICAgICAgICAic3VwcG9ydF9leGNlcnB0IjogIuWumOaWueWRqOihqDHlt67liIbliJflj4rkuqflk4Hlj6PlvoTohJrms6jvvJvnvo7lm73llYbkuJrljp/msrnljoblj7LooajlvZPmnJ/nsr7noa7lgLw0MjQsNTU15Y2D5qG277yM5LiZ54O3L+S4meeDr+WOhuWPsuihqDEwMCw0MznljYPmobbjgIIiLAogICAgICAgICJib3VuZGFyeSI6ICLljZXkvY3kuLrnmb7kuIfmobbjgIHlkajluqbmnJ/mnKvvvIzllYbkuJrlupPlrZjkuI3lkKvmiJjnlaXlgqjlpIfvvIzkuJnng7cv5LiZ54Ov5LiN5ZCr57uI56uv5LiZ54Ov77yb5bqT5a2Y5bm25LiN6K+B5piO5Ye65Y+jL+WIsOWyuOmHj+S4juWPr+S6pOaYk+S7t+agvOOAgiIKICAgICAgfSwKICAgICAgewogICAgICAgICJpZCI6ICJFMDMiLAogICAgICAgICJjaGFubmVsIjogIkUiLAogICAgICAgICJjbGFpbSI6ICLogZTlgqjkuIrosIPogZTpgqbln7rph5Hnm67moIfljLrpl7QyNeS4quWfuueCueiHszQuMDAl4oCTNC4yNSXjgIIiLAogICAgICAgICJ1cmwiOiAiaHR0cHM6Ly93d3cuZmVkZXJhbHJlc2VydmUuZ292L25ld3NldmVudHMvcHJlc3NyZWxlYXNlcy9tb25ldGFyeTIwMjYxMjA5YS5odG0iLAogICAgICAgICJzdXBwb3J0X2V4Y2VycHQiOiAi5a6Y5pa55qCH6aKY5LiL5Y6f5bimMjowMCBwLm0uIEVTVOWPkeW4g+aXtuWIu+S4juWQjOmhteaUv+etluWMuumXtOOAgiIsCiAgICAgICAgImJvdW5kYXJ5IjogIuaUv+etluWPmOmHj+S4jeaYr+e+juWFg+axh+eOh+OAgeS8geS4muiejei1hOWunumZheWPmOWKqOaIluaMgei0p+aIkOacrOaKpeS7t+OAgiIKICAgICAgfQogICAgXSwKICAgICJzb3VyY2VfZ2FwcyI6IFsKICAgICAgewogICAgICAgICJjaGFubmVsIjogIkMiLAogICAgICAgICJzdGF0dXMiOiAiREFUQV9HQVAiLAogICAgICAgICJyZWFzb24iOiAi546w5pyf5pyf6LSn5ZCI57qm5pyI5Lu95LiN5YWo77yM5L+d55WZ5bey6K+B5Y6G5Y+y44CCIgogICAgICB9LAogICAgICB7CiAgICAgICAgImNoYW5uZWwiOiAiRCIsCiAgICAgICAgInN0YXR1cyI6ICJEQVRBX0dBUCIsCiAgICAgICAgInJlYXNvbiI6ICLoo4Xljbjph48v5aSW6L6TL+WQjOeql+eyvuehruWkqeeEtuawlOS7t+agvOacquaguO+8jOS4jeaKiumZkOa1geaIluiuoeWIkuW9k+WunumZhea1gemHj+OAgiIKICAgICAgfSwKICAgICAgewogICAgICAgICJjaGFubmVsIjogIkEiLAogICAgICAgICJzdGF0dXMiOiAiREFUQV9HQVAiLAogICAgICAgICJyZWFzb24iOiAiQ0xQ5ZKM56ue5ouN5Y6f56i/5pel5pyf57qn77yM56ue5ouN5LiN5piv5oiQ5Lqk77yb5LiN57qz5YWl56qX5Y+j6K+B5o2u44CCIgogICAgICB9LAogICAgICB7CiAgICAgICAgImNoYW5uZWwiOiAiQiIsCiAgICAgICAgInN0YXR1cyI6ICJEQVRBX0dBUCIsCiAgICAgICAgInJlYXNvbiI6ICLljp/lvq7kv6HpobU0MDPvvIzkuI3og73ku6Xovazovb3lj5HluIPml7bpl7Tku6Pmm7/vvIzkuJnng7fkuIHng7flkIzlj6PlvoTmiJDkuqTnlZnnvLrlj6PjgIIiCiAgICAgIH0KICAgIF0KICB9Cn0K
+{
+  "target_date": "2026-12-10",
+  "window_start": "2026-12-09T10:00:00+08:00",
+  "window_end": "2026-12-10T10:00:00+08:00",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "production_provenance": "DOT_NATURAL_1030_20261210",
+  "authority_version": 139,
+  "authority_file_id": "file_00000000275481fdbb3e2620cabf5a44",
+  "authority_sha256": "39cb104d1140395a77db945c4a1bb3b492833e265d4f06b36df9a7a991864531",
+  "authority_pointer_sha256": "72d3917c1785039aa4687750438424f4a66340ecaf8241923cca63e56fb210bb",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "post_run_self_audit_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_id_url_check": "3/3",
+  "source_matrix_status": "PASS_WITH_A_AND_B_DATA_GAP",
+  "source_binding_status": "PASS",
+  "policy_drift_status": "PASS",
+  "source_url_count_distinct": 3,
+  "evidence_record_count": 3,
+  "ledger_column_count": 43,
+  "ledger_row_count": 3,
+  "cjk_characters_actual": 3275,
+  "signal_card_count": 3,
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "native_gate_execution": {
+    "v4": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "ddfaef261f6d4c37dd1ff3113f3330bc24c28c1aca916aa0fd54c3d9ef05122c"
+    },
+    "policy": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "98c95e6cbc81b004497222521b82939a0965366a2a43531d9d73784af3870b93"
+    },
+    "citation": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "citation.json",
+      "receipt_sha256": "1700251e164ce5a6724daa81198a34bf017d9a68d34ed6d97e71765c02b1da06"
+    },
+    "evidence": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "evidence.json",
+      "receipt_sha256": "86caa42f9018c53e9badc32ecec2dee770ce1c225071a834d21502e9221b7498"
+    },
+    "temporal": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "temporal.stdout",
+      "receipt_sha256": "7630885548fa68acde5c4af4465a286eda0b5e30d44b536b4ae5270ec1666a21"
+    },
+    "content": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "content.stdout",
+      "receipt_sha256": "9637b88375ece2a1ac9f884c991828059fed0b19d538968546690b117a839d1d"
+    },
+    "encoding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "encoding.json",
+      "receipt_sha256": "cbdd69cfd2f9dfd942833734d211f537baf81fb770a4722154a192d5040a5cbc"
+    },
+    "window_structure_and_binding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "binding.json",
+      "receipt_sha256": "284886c908d336a93e3e9974fd4fa3a4f4be77ad680ec29dab0fce7b6bc22507"
+    },
+    "numeric": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "daily_numeric_integrity_validation_20261210.md",
+      "receipt_sha256": "867f87f564281ed074beb1d2e0844e740f9e1058ff8eb610259393f661bdbb6c"
+    }
+  },
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "现期期货合约月份不全，保留已证历史。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "装卸量/外输/同窗精确天然气价格未核，不把限流或计划当实际流量。"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "CLP和竞拍原稿日期级，竞拍不是成交；不纳入窗口证据。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "原微信页403，不能以转载发布时间代替，丙烷丁烷同口径成交留缺口。"
+    }
+  ],
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "EIA实际12/4期限周报及原始时刻、Reuters/WSJ及交易所价格范围",
+      "admitted": [
+        "E02"
+      ],
+      "excluded": "现期期货合约月份不全，保留已证历史。"
+    },
+    {
+      "channel": "D",
+      "checked": "MHPA带时分快照和港务历史位、业主管道公告/美国进气和欧洲航运核对",
+      "admitted": [
+        "E01"
+      ],
+      "excluded": "装卸量/外输/同窗精确天然气价格未核，不把限流或计划当实际流量。"
+    },
+    {
+      "channel": "A",
+      "checked": "CQPGX CLP原件、竞拍原件、海关和挂牌检索",
+      "admitted": [],
+      "excluded": "CLP和竞拍原稿日期级，竞拍不是成交；不纳入窗口证据。"
+    },
+    {
+      "channel": "B",
+      "checked": "上海交易中心转载及原页追踪、金联创/隆众等行情检索和美国库存原表",
+      "admitted": [],
+      "excluded": "原微信页403，不能以转载发布时间代替，丙烷丁烷同口径成交留缺口。"
+    },
+    {
+      "channel": "E",
+      "checked": "美国联邦储备委员会声明、会议页与政策对照",
+      "admitted": [
+        "E03"
+      ],
+      "excluded": "未使用缺原稿时区的政策、其他未证合同，不解释为现货。"
+    }
+  ],
+  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
+  "date": "2026-12-10",
+  "started_at": "2026-12-10T02:34:05Z",
+  "scheduled_for_utc": "2026-12-10T02:30:00Z",
+  "checkpoint_at": "2026-12-10T02:38:22.256604Z",
+  "completed_at": "2026-12-10T02:42:44.183271+00:00",
+  "automation_id": "6b177c14b29081918a8069f73f2ba871",
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "formal_queue_eligible": true,
+  "formal_promotion_performed": false,
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "queue_for_12_30_work": [
+    "2026-12-10"
+  ],
+  "candidate_readback_status": "PASS_4_OF_4_RAW_BYTES",
+  "readback_rounds": 2,
+  "producer_artifact_commit": "5ebd352de381d65e75369b59c85db0d1987ee9aa",
+  "p2_status": "IN_PROGRESS_ISOLATION_NO_FORMAL_WRITE",
+  "failure_stage": null,
+  "failure_reason": null,
+  "files": {
+    "evidence.json": {
+      "sha256": "0bebc931054c2b5f3c287783c2461e1e649b2cf4e4e9a1cde42f8a3db385129c",
+      "blob": "cb66ef4d25d61f4180c2463989cb09c237556b86"
+    },
+    "evidence_ledger_v2_2026-12-10.csv": {
+      "sha256": "0ff40130d4bb562b1d534832e20b9293304ab4f3842030ed26dfb364ac857182",
+      "blob": "372c3d96cdd265efa016d009074a9b84470133a5"
+    },
+    "manifest.json": {
+      "sha256": "2dee5ffc1655dd15294335de3856db233f340f8055278ab1e8ed8a173597bc0a",
+      "blob": "8ee549876a8c25bf762e85aeed80ba6ba559e119"
+    },
+    "public_core.md": {
+      "sha256": "c9a613014f6445e204d645cf2ba9fd9da8eb77e3b66c4b4a670aae7c51367410",
+      "blob": "c9b136a26a953d1d0226704e329d8ca751495b0b"
+    }
+  },
+  "verified_sources": [
+    {
+      "url": "https://vts.mhpa.co.uk/Default.aspx?id=9",
+      "title": "MHPA",
+      "publisher": "Milford Haven Port Authority",
+      "publication_time": "2026-12-09T18:35:14+00:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "英国冬季UTC。采用网页在窗内可定位的18:35:14同一快照，而非后抓取快照；港务两条均未照抄后续排程。"
+    },
+    {
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_09/download/overview.pdf",
+      "title": "Table 1. U.S. Petroleum Balance Sheet, Week Ending 12/4/2026",
+      "publisher": "U.S. Energy Information Administration",
+      "publication_time": "2026-12-09T10:30:00-05:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "同一EIA标准周报时钟，发布时刻表明确为周三美东10:30且该周不在例外；本期归档PDF链接属10:30栏目，档案导航是12/09，表1截至12/04且EIA历史表标原始发布日期12/09；不采用归档页复制的上周表头、历史数据库生成时刻或媒体时分。"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "title": "Federal Reserve issues FOMC statement",
+      "publisher": "Federal Reserve",
+      "publication_time": "2026-12-09T14:00:00-05:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "原发布页及会议发布记录均绑定12/09的14:00，换算北京12/10 03:00。"
+    }
+  ],
+  "candidate_files_sha256": {
+    "evidence.json": "0bebc931054c2b5f3c287783c2461e1e649b2cf4e4e9a1cde42f8a3db385129c",
+    "evidence_ledger_v2_2026-12-10.csv": "0ff40130d4bb562b1d534832e20b9293304ab4f3842030ed26dfb364ac857182",
+    "manifest.json": "2dee5ffc1655dd15294335de3856db233f340f8055278ab1e8ed8a173597bc0a",
+    "public_core.md": "c9a613014f6445e204d645cf2ba9fd9da8eb77e3b66c4b4a670aae7c51367410"
+  },
+  "candidate_files": [
+    {
+      "name": "evidence.json",
+      "bytes": 6789,
+      "sha256": "0bebc931054c2b5f3c287783c2461e1e649b2cf4e4e9a1cde42f8a3db385129c",
+      "git_blob_sha": "cb66ef4d25d61f4180c2463989cb09c237556b86"
+    },
+    {
+      "name": "evidence_ledger_v2_2026-12-10.csv",
+      "bytes": 3654,
+      "sha256": "0ff40130d4bb562b1d534832e20b9293304ab4f3842030ed26dfb364ac857182",
+      "git_blob_sha": "372c3d96cdd265efa016d009074a9b84470133a5"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 8951,
+      "sha256": "2dee5ffc1655dd15294335de3856db233f340f8055278ab1e8ed8a173597bc0a",
+      "git_blob_sha": "8ee549876a8c25bf762e85aeed80ba6ba559e119"
+    },
+    {
+      "name": "public_core.md",
+      "bytes": 13291,
+      "sha256": "c9a613014f6445e204d645cf2ba9fd9da8eb77e3b66c4b4a670aae7c51367410",
+      "git_blob_sha": "c9b136a26a953d1d0226704e329d8ca751495b0b"
+    }
+  ],
+  "research_checkpoint": {
+    "status": "VERIFIED_RESEARCH_RETAINED",
+    "channels_completed": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "verified_sources": [
+      {
+        "url": "https://vts.mhpa.co.uk/Default.aspx?id=9",
+        "title": "MHPA",
+        "publisher": "Milford Haven Port Authority",
+        "publication_time": "2026-12-09T18:35:14+00:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "英国冬季UTC。采用网页在窗内可定位的18:35:14同一快照，而非后抓取快照；港务两条均未照抄后续排程。"
+      },
+      {
+        "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_09/download/overview.pdf",
+        "title": "Table 1. U.S. Petroleum Balance Sheet, Week Ending 12/4/2026",
+        "publisher": "U.S. Energy Information Administration",
+        "publication_time": "2026-12-09T10:30:00-05:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "同一EIA标准周报时钟，发布时刻表明确为周三美东10:30且该周不在例外；本期归档PDF链接属10:30栏目，档案导航是12/09，表1截至12/04且EIA历史表标原始发布日期12/09；不采用归档页复制的上周表头、历史数据库生成时刻或媒体时分。"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "title": "Federal Reserve issues FOMC statement",
+        "publisher": "Federal Reserve",
+        "publication_time": "2026-12-09T14:00:00-05:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "原发布页及会议发布记录均绑定12/09的14:00，换算北京12/10 03:00。"
+      }
+    ],
+    "verified_claims": [
+      {
+        "id": "E01",
+        "channel": "D",
+        "claim": "港务窗口内快照列MARVEL PHOENIX完成进港至South Hook 2；MARAN GAS MARSEILLE完成进港至Dragon 1。",
+        "url": "https://vts.mhpa.co.uk/Default.aspx?id=9",
+        "support_excerpt": "公开网页Movements last 24 hours，Time 09/12/2026 18:35:14；第59、62行显示完成分别为00:52、06:40。",
+        "boundary": "港方记录是进港完成而非卸载、外输或可售量；两个移动同一证据来源；不量化货量。"
+      },
+      {
+        "id": "E02",
+        "channel": "C",
+        "claim": "截至12月4日一周，美国商业原油增2.4百万桶至424.6百万桶；汽油增4.4、馏分油增5.9，丙烷/丙烯减1.2至100.4百万桶。",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_09/download/overview.pdf",
+        "support_excerpt": "官方周表1差分列及产品口径脚注；美国商业原油历史表当期精确值424,555千桶，丙烷/丙烯历史表100,439千桶。",
+        "boundary": "单位为百万桶、周度期末，商业库存不含战略储备，丙烷/丙烯不含终端丙烯；库存并不证明出口/到岸量与可交易价格。"
+      },
+      {
+        "id": "E03",
+        "channel": "E",
+        "claim": "联储上调联邦基金目标区间25个基点至4.00%–4.25%。",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "support_excerpt": "官方标题下原带2:00 p.m. EST发布时刻与同页政策区间。",
+        "boundary": "政策变量不是美元汇率、企业融资实际变动或持货成本报价。"
+      }
+    ],
+    "source_gaps": [
+      {
+        "channel": "C",
+        "status": "DATA_GAP",
+        "reason": "现期期货合约月份不全，保留已证历史。"
+      },
+      {
+        "channel": "D",
+        "status": "DATA_GAP",
+        "reason": "装卸量/外输/同窗精确天然气价格未核，不把限流或计划当实际流量。"
+      },
+      {
+        "channel": "A",
+        "status": "DATA_GAP",
+        "reason": "CLP和竞拍原稿日期级，竞拍不是成交；不纳入窗口证据。"
+      },
+      {
+        "channel": "B",
+        "status": "DATA_GAP",
+        "reason": "原微信页403，不能以转载发布时间代替，丙烷丁烷同口径成交留缺口。"
+      }
+    ]
+  }
+}
