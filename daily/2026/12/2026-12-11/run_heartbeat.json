@@ -10,7 +10,7 @@
   "authority_pointer_sha256": "c53a91ad37dab026020b6d090532a4607560fa8510968f45ad4ff9ab65dd700c",
   "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
   "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
-  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_status": "FORMAL_PROMOTED",
   "post_run_self_audit_status": "PASS",
   "producer_self_audit_status": "PASS",
   "evidence_claim_role_status": "PASS",
@@ -155,27 +155,25 @@
     }
   ],
   "scheduled_for_utc": "2026-12-11T02:30:00Z",
-  "formal_queue_eligible": true,
-  "formal_promotion_performed": false,
-  "canonical_mutation_performed": false,
-  "site_publication_performed": false,
+  "formal_queue_eligible": false,
+  "formal_promotion_performed": true,
+  "canonical_mutation_performed": true,
+  "site_publication_performed": true,
   "candidate_files_sha256": {
     "evidence.json": "92866255e0cd11009351b1adfe06a8b7b24cd238d71738baf8837e0672b3aa66",
     "evidence_ledger_v2_2026-12-11.csv": "4c2350a430049eed7e30c99f28f4fb5abb22986af10164462615b21d2c938c0b",
     "manifest.json": "d1f971f86d87fd69bbeccd53e545ae77154374a894e93b0711ac5f53a43bfbaf",
     "public_core.md": "3e29eefef57c184e99c3a963fcec7472c5b58af4f7354de2f8bc103eba149133"
   },
-  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
+  "status": "FORMAL_PROMOTED__SITE_PUBLISHED",
   "date": "2026-12-11",
   "started_at": "2026-12-11T02:34:23Z",
   "checkpoint_at": "2026-12-11T02:37:22.516128+00:00",
   "completed_at": "2026-12-11T02:48:32.987334+00:00",
   "automation_id": "6b177c14b29081918a8069f73f2ba871",
   "candidate_count": 1,
-  "work_eligible_candidate_count": 1,
-  "queue_for_12_30_work": [
-    "2026-12-11"
-  ],
+  "work_eligible_candidate_count": 0,
+  "queue_for_12_30_work": [],
   "candidate_readback_status": "PASS_4_OF_4_RAW_BYTES",
   "readback_rounds": 2,
   "producer_artifact_commit": "0688d6a83140cf0e2745888af8ff48a6460c5863",
@@ -417,5 +415,26 @@
         "reason": "分析稿新增上一周实物流视角，不把12月9已发布指数重新计入；隆众原页不可达，不用其搜索结果做当日卸货/库存。"
       }
     ]
+  },
+  "formal_release_reconciliation": {
+    "target_date": "2026-12-11",
+    "authority_version": 143,
+    "authority_file_id": "file_00000000615081f79c9e1439bdd2686c",
+    "authority_sha256": "47e4d8b896cc4c47a600ac123edd85042c6775f448248129b2fab91d9a24f58f",
+    "pointer_sha256": "9ce336d7018dfb55f56b7b4e013e73a7d7639d49bb61de7afd061d4eb351c72c",
+    "site_version": 147,
+    "site_deployment_id": "appgdep_6b1b936aa80c81918c0682410e65ad85",
+    "site_source_commit": "b5f86628912873e8101f3c9f2482431ef569305b",
+    "remote_zip_sha256": "c6a44a958e859db3c9747f78d125990aa7542579398d8a7825bd769c0958ee8b",
+    "formal_status": "FORMAL_PROMOTED",
+    "site_status": "SITE_PUBLISHED",
+    "mirror_readback": "15/15",
+    "p8g_precommit": "10/10 PASS",
+    "p8g_commit_verification": "10/10 PASS",
+    "target_browser": "PASS_DESKTOP_1400x1000_MOBILE_390x844_INTERNAL_AND_PUBLIC",
+    "visual_disposition": "ACTUAL_TRIGGERED_DAILY_WITH_HUMAN_SIGNOFF",
+    "remote_html_transport": "VERIFIED_KNOWN_HOST_TRANSPORT_ONLY",
+    "execution_mode": "DOT_NATIVE_FORMAL_RELEASE",
+    "work_launched": false
   }
 }
