@@ -1,0 +1,421 @@
+{
+  "target_date": "2026-12-11",
+  "window_start": "2026-12-10T10:00:00+08:00",
+  "window_end": "2026-12-11T10:00:00+08:00",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "production_provenance": "DOT_NATURAL_1030_20261211",
+  "authority_version": 142,
+  "authority_file_id": "file_000000002c7081f9aadaf5d47268789b",
+  "authority_sha256": "3c0d79726bb347e092435e18ff3808f183fcfca4d2fe2c860b52bff6aa8ef2c0",
+  "authority_pointer_sha256": "c53a91ad37dab026020b6d090532a4607560fa8510968f45ad4ff9ab65dd700c",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "post_run_self_audit_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_id_url_check": "7/7",
+  "source_matrix_status": "PASS_WITH_A_DATA_GAP_AND_B_D_LIMITATIONS",
+  "source_binding_status": "PASS",
+  "policy_drift_status": "PASS",
+  "source_url_count_distinct": 6,
+  "evidence_record_count": 7,
+  "ledger_column_count": 43,
+  "ledger_row_count": 7,
+  "cjk_characters_actual": 3431,
+  "signal_card_count": 4,
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "native_gate_execution": {
+    "v4": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "c30b613bfafe812d3f6a282e18e02535c6042309175d69e0902f8c2cda4141f2"
+    },
+    "policy": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "389aefa8ca8492f1eddd54261aba92351901a43fc97f67d15c863bd4fc381b8c"
+    },
+    "citation": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "citation.json",
+      "receipt_sha256": "c0cf3a05d979a1fef29ce085ba8d38354eea4dd30a53252b2bdebcbd81684c60"
+    },
+    "evidence": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "evidence.json",
+      "receipt_sha256": "27b6853a97091107891feb14778ba3c0456c3a60c9b7574517d83b846a313fdf"
+    },
+    "temporal": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "temporal.stdout",
+      "receipt_sha256": "80898fdecd4fcca648e6119b06e71b3be14f24f13a1947c32270c0287ac60a84"
+    },
+    "content": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "content.stdout",
+      "receipt_sha256": "9a2644cc595ead7d7210d658c62c5ee89afdb754785bff2c11c9e4432d84d1e0"
+    },
+    "encoding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "encoding.json",
+      "receipt_sha256": "4d03c97c6735edee70109149f9a1ffaa7a1f004983f651b3a99a794915baa6bd"
+    },
+    "window_structure_and_binding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "binding.json",
+      "receipt_sha256": "f0358f3c3eee440288b09136a20e7eecc8f348f5fb3869c404f402c4cdf0df44"
+    },
+    "numeric": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "daily_numeric_integrity_validation_20261211.md",
+      "receipt_sha256": "440e204bfaf67b3c005edf754d12e466e0505c174c43beb94ae0ee0d77e25b8d"
+    }
+  },
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "JKM和TTF缺可核同口径合约报价；不估跨区域价差。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "Golden Pass里程碑港务原稿元数据12月9日11:33:27 UTC，已属左窗外；不用12月10转载时刻移入。未得可靠目标码头新实际卸货数量。"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "CLP缺原首发时分，数份站价原文403；缺可确认的同站、同区域、同期实际结算。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "分析稿新增上一周实物流视角，不把12月9已发布指数重新计入；隆众原页不可达，不用其搜索结果做当日卸货/库存。"
+    }
+  ],
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "EIA官方周报和时间表、CLS原站及Reuters交叉、WSJ原始收盘栏和独立月合约表",
+      "admitted": [
+        "E02",
+        "E03",
+        "E04",
+        "E07"
+      ],
+      "excluded_or_limited": "JKM和TTF缺可核同口径合约报价；不估跨区域价差。"
+    },
+    {
+      "channel": "D",
+      "checked": "FE对BPCL原创访谈，MHPA原稿与两个真实端口船期检索",
+      "admitted": [
+        "E01"
+      ],
+      "excluded_or_limited": "Golden Pass里程碑港务原稿元数据12月9日11:33:27 UTC，已属左窗外；不用12月10转载时刻移入。未得可靠目标码头新实际卸货数量。"
+    },
+    {
+      "channel": "A",
+      "checked": "重庆交易中心CLP及厂站原页、隆众华东华南站价页面与两类船期、气库价格对照",
+      "admitted": [],
+      "excluded_or_limited": "CLP缺原首发时分，数份站价原文403；缺可确认的同站、同区域、同期实际结算。"
+    },
+    {
+      "channel": "B",
+      "checked": "上海交易中心当窗具名市场分析，以及隆众到船更新和库存周报原链接原件查取",
+      "admitted": [
+        "E05"
+      ],
+      "excluded_or_limited": "分析稿新增上一周实物流视角，不把12月9已发布指数重新计入；隆众原页不可达，不用其搜索结果做当日卸货/库存。"
+    },
+    {
+      "channel": "E",
+      "checked": "国家发展改革委价格司原稿机器字段及正文、新华社旁证、IEA官网发布排程",
+      "admitted": [
+        "E06"
+      ],
+      "excluded_or_limited": "机构预告下一份IEA月报在本窗之外，并不纳入该份结果。"
+    }
+  ],
+  "scheduled_for_utc": "2026-12-11T02:30:00Z",
+  "formal_queue_eligible": true,
+  "formal_promotion_performed": false,
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "candidate_files_sha256": {
+    "evidence.json": "92866255e0cd11009351b1adfe06a8b7b24cd238d71738baf8837e0672b3aa66",
+    "evidence_ledger_v2_2026-12-11.csv": "4c2350a430049eed7e30c99f28f4fb5abb22986af10164462615b21d2c938c0b",
+    "manifest.json": "d1f971f86d87fd69bbeccd53e545ae77154374a894e93b0711ac5f53a43bfbaf",
+    "public_core.md": "3e29eefef57c184e99c3a963fcec7472c5b58af4f7354de2f8bc103eba149133"
+  },
+  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
+  "date": "2026-12-11",
+  "started_at": "2026-12-11T02:34:23Z",
+  "checkpoint_at": "2026-12-11T02:37:22.516128+00:00",
+  "completed_at": "2026-12-11T02:48:32.987334+00:00",
+  "automation_id": "6b177c14b29081918a8069f73f2ba871",
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "queue_for_12_30_work": [
+    "2026-12-11"
+  ],
+  "candidate_readback_status": "PASS_4_OF_4_RAW_BYTES",
+  "readback_rounds": 2,
+  "producer_artifact_commit": "0688d6a83140cf0e2745888af8ff48a6460c5863",
+  "p2_status": "NATIVE_STAGING_PASS_NOT_CAS",
+  "failure_stage": null,
+  "failure_reason": null,
+  "files": {
+    "evidence.json": {
+      "sha256": "92866255e0cd11009351b1adfe06a8b7b24cd238d71738baf8837e0672b3aa66",
+      "blob": "42352014fbf44a35f4cffe8eec22d2f0506c5b0c"
+    },
+    "evidence_ledger_v2_2026-12-11.csv": {
+      "sha256": "4c2350a430049eed7e30c99f28f4fb5abb22986af10164462615b21d2c938c0b",
+      "blob": "39f8a24f82f1fd2968242ea13562ee61b473d58d"
+    },
+    "manifest.json": {
+      "sha256": "d1f971f86d87fd69bbeccd53e545ae77154374a894e93b0711ac5f53a43bfbaf",
+      "blob": "56cfc2450c4cf444cc58d73f7e2b399c0324fcc2"
+    },
+    "public_core.md": {
+      "sha256": "3e29eefef57c184e99c3a963fcec7472c5b58af4f7354de2f8bc103eba149133",
+      "blob": "e52400600f7337a64927a961e6f8c1f122fc0ec5"
+    }
+  },
+  "verified_sources": [
+    {
+      "url": "https://www.financialexpress.com/policy/economy/lng-supplies-from-qatar-resume-bpcl-official/4406932/",
+      "title": "LNG supplies from Qatar resume: BPCL official",
+      "publisher": "The Financial Express",
+      "publication_time": "2026-12-11T00:30:00+05:30",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "12月11日00:30 IST=北京时间03:00；正文首次发布行与头部一致，时刻精度按原文为分钟。"
+    },
+    {
+      "url": "https://ir.eia.gov/ngs/ngs.html",
+      "title": "Weekly Natural Gas Storage Report",
+      "publisher": "U.S. Energy Information Administration",
+      "publication_time": "2026-12-10T10:30:00-05:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "原报告标题区本期释放12月10日10:30；同官方 https://ir.eia.gov/ngs/schedule.html 明定每周四时钟为美东东部时间且本期无例外，12月为EST；动态官方入口按该期快照识别。"
+    },
+    {
+      "url": "https://api3.cls.cn/share/article/2559163?app=&os=web&sv=859",
+      "title": "国际原油期货结算价涨跌不一",
+      "publisher": "财联社",
+      "publication_time": "2026-12-11T03:32:48+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "价为美国12月10日交易时段结算，财联社12月11日北京时间03:32:48；Reuters原文数量用于旁证；不引用未查独立更新时刻。"
+    },
+    {
+      "url": "https://www.shpgx.com/html/xyzx/20261210/10466.html",
+      "title": "11月30日-12月6日中国液化丙烷、丁烷综合进口到岸价格指数为142.94、122.26点",
+      "publisher": "上海石油天然气交易中心",
+      "publication_time": "2026-12-10T10:05:05+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "交易中心上海站点原文显式10:05:05，按中国标准时间；本文吸收入窗的独立具名市场分析物流段，不将12月9日的指数报道换时间。"
+    },
+    {
+      "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261210_1410525.html",
+      "title": "2026年12月10日国内成品油价格不作调整",
+      "publisher": "国家发展和改革委员会",
+      "publication_time": "2026-12-10T10:51:10+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "中国国家部委官网适用中国标准时间；实际抓取该原件隐藏PubDate，页面可见仅日期。新华社转述不用来替代原时钟。"
+    },
+    {
+      "url": "https://www.wsj.com/finance/commodities-futures/european-ttf-gas-rises-but-lng-supply-concerns-ease-ded71900",
+      "title": "Focus on January Weather Lifts Natural Gas",
+      "publisher": "The Wall Street Journal",
+      "publication_time": "2026-12-10T15:25:00-05:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "WSJ可见的实质收盘条目15:25 ET，全文索引发布日期为20:37 UTC，两者同窗；当地为EST。合约月份核对 https://pricing.ems.schneider-electric.com/cme/ngco/default.aspx 的 Jan 27 实际期货结算，不取邻近滚动报价。"
+    }
+  ],
+  "candidate_files": [
+    {
+      "name": "evidence.json",
+      "bytes": 16733,
+      "sha256": "92866255e0cd11009351b1adfe06a8b7b24cd238d71738baf8837e0672b3aa66",
+      "git_blob_sha": "42352014fbf44a35f4cffe8eec22d2f0506c5b0c"
+    },
+    {
+      "name": "evidence_ledger_v2_2026-12-11.csv",
+      "bytes": 8516,
+      "sha256": "4c2350a430049eed7e30c99f28f4fb5abb22986af10164462615b21d2c938c0b",
+      "git_blob_sha": "39f8a24f82f1fd2968242ea13562ee61b473d58d"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 9693,
+      "sha256": "d1f971f86d87fd69bbeccd53e545ae77154374a894e93b0711ac5f53a43bfbaf",
+      "git_blob_sha": "56cfc2450c4cf444cc58d73f7e2b399c0324fcc2"
+    },
+    {
+      "name": "public_core.md",
+      "bytes": 15967,
+      "sha256": "3e29eefef57c184e99c3a963fcec7472c5b58af4f7354de2f8bc103eba149133",
+      "git_blob_sha": "e52400600f7337a64927a961e6f8c1f122fc0ec5"
+    }
+  ],
+  "research_checkpoint": {
+    "status": "VERIFIED_RESEARCH_RETAINED",
+    "library_file_id": "libfile_59029272edfc819181cf026875230797",
+    "immutable_file_id": "file_00000000bb2881fd9ead2698a5b5e977",
+    "channels_completed": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "verified_sources": [
+      {
+        "url": "https://www.financialexpress.com/policy/economy/lng-supplies-from-qatar-resume-bpcl-official/4406932/",
+        "title": "LNG supplies from Qatar resume: BPCL official",
+        "publisher": "The Financial Express",
+        "publication_time": "2026-12-11T00:30:00+05:30",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "12月11日00:30 IST=北京时间03:00；正文首次发布行与头部一致，时刻精度按原文为分钟。"
+      },
+      {
+        "url": "https://ir.eia.gov/ngs/ngs.html",
+        "title": "Weekly Natural Gas Storage Report",
+        "publisher": "U.S. Energy Information Administration",
+        "publication_time": "2026-12-10T10:30:00-05:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "原报告标题区本期释放12月10日10:30；同官方 https://ir.eia.gov/ngs/schedule.html 明定每周四时钟为美东东部时间且本期无例外，12月为EST；动态官方入口按该期快照识别。"
+      },
+      {
+        "url": "https://api3.cls.cn/share/article/2559163?app=&os=web&sv=859",
+        "title": "国际原油期货结算价涨跌不一",
+        "publisher": "财联社",
+        "publication_time": "2026-12-11T03:32:48+08:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "价为美国12月10日交易时段结算，财联社12月11日北京时间03:32:48；Reuters原文数量用于旁证；不引用未查独立更新时刻。"
+      },
+      {
+        "url": "https://www.shpgx.com/html/xyzx/20261210/10466.html",
+        "title": "11月30日-12月6日中国液化丙烷、丁烷综合进口到岸价格指数为142.94、122.26点",
+        "publisher": "上海石油天然气交易中心",
+        "publication_time": "2026-12-10T10:05:05+08:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "交易中心上海站点原文显式10:05:05，按中国标准时间；本文吸收入窗的独立具名市场分析物流段，不将12月9日的指数报道换时间。"
+      },
+      {
+        "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261210_1410525.html",
+        "title": "2026年12月10日国内成品油价格不作调整",
+        "publisher": "国家发展和改革委员会",
+        "publication_time": "2026-12-10T10:51:10+08:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "中国国家部委官网适用中国标准时间；实际抓取该原件隐藏PubDate，页面可见仅日期。新华社转述不用来替代原时钟。"
+      },
+      {
+        "url": "https://www.wsj.com/finance/commodities-futures/european-ttf-gas-rises-but-lng-supply-concerns-ease-ded71900",
+        "title": "Focus on January Weather Lifts Natural Gas",
+        "publisher": "The Wall Street Journal",
+        "publication_time": "2026-12-10T15:25:00-05:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "WSJ可见的实质收盘条目15:25 ET，全文索引发布日期为20:37 UTC，两者同窗；当地为EST。合约月份核对 https://pricing.ems.schneider-electric.com/cme/ngco/default.aspx 的 Jan 27 实际期货结算，不取邻近滚动报价。"
+      }
+    ],
+    "verified_claims": [
+      {
+        "id": "E01",
+        "channel": "D",
+        "claim": "BPCL天然气业务负责人称卡塔尔面向印度的LNG交付近月间歇恢复，12月已有两船可见、第三船仍有条件。",
+        "url": "https://www.financialexpress.com/policy/economy/lng-supplies-from-qatar-resume-bpcl-official/4406932/",
+        "support_excerpt": "作者栏原始00:30 IST、正文首次上传行，原文直接采访BPCL天然气业务负责人。",
+        "boundary": "非三船已抵港、卸载或可提货；不量化持续供货及地区能用库存。"
+      },
+      {
+        "id": "E02",
+        "channel": "C",
+        "claim": "美国本土48州地下工作气库存截至12月4日为3811十亿立方英尺、周减23，较五年同周均值高169；南中部1269、周增12。",
+        "url": "https://ir.eia.gov/ngs/ngs.html",
+        "support_excerpt": "原网页本期表首、总量行和South Central区域行，实际本期页面快照 SHA256 e9981e438ebcbe7fdbefdc83dff0768c9ed6668812b722ac85aad613b0c2b925。",
+        "boundary": "周度地下工作气统计，不是输气、LNG进气、日度能源成交或出口。"
+      },
+      {
+        "id": "E03",
+        "channel": "C",
+        "claim": "美国12月10日交易日WTI原油期货1月合约结算81.91美元/桶，环比前一交易日跌0.12%。",
+        "url": "https://api3.cls.cn/share/article/2559163?app=&os=web&sv=859",
+        "support_excerpt": "原站条目实际正文列WTI 1月及结算数字、顶部/底部明示03:32:48，北京时间；网页快照SHA256 f8cf7b89eaba2add825e38dd707d6f7b1a9586137a69704cd0f1243a98c169cf。",
+        "boundary": "国际/美国WTI美元每桶期货结算，1月合约；不是实时、到岸、现货或同月布伦特价差。"
+      },
+      {
+        "id": "E04",
+        "channel": "C",
+        "claim": "美国12月10日交易日布伦特原油期货2月合约结算90.18美元/桶，较前一交易日涨0.54%。",
+        "url": "https://api3.cls.cn/share/article/2559163?app=&os=web&sv=859",
+        "support_excerpt": "原站条目实际正文列布伦特2月及结算数字；顶部/底部同一时分。",
+        "boundary": "国际/欧洲布伦特美元每桶2月期货结算，非现货或可交易同月价差，同页WTI非独立来源。"
+      },
+      {
+        "id": "E05",
+        "channel": "B",
+        "claim": "上海交易中心当窗具名分析稿披露上一周中国进口LPG实际到港30.60万吨、较前一周少46.88%，来货以华东地区为主。",
+        "url": "https://www.shpgx.com/html/xyzx/20261210/10466.html",
+        "support_excerpt": "交易中心原文第111行发布时间、119行当周市场物流段，源文快照SHA256 1f95a095cdc126efef0f14771b58469ed747363867b3da2a70ca79a7f4e59b51。",
+        "boundary": "这是分析稿所报上一周实际到港，不是本窗实船、即期报价或全国可售库存。12月9日已发布指数不作为本窗新证。"
+      },
+      {
+        "id": "E06",
+        "channel": "E",
+        "claim": "本次汽柴油价格不作调整，测算调价不足50元/吨，未调金额纳入下次累加或冲抵。",
+        "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261210_1410525.html",
+        "support_excerpt": "部门官网原网页机器字段 PubDate 2026-12-10 10:51:10，正文价格司发布；快照SHA256 fa6ac10b9f1370376007f4b6719ddc95c8e833f99af5c2e8e093d1d3c2b6ed48。",
+        "boundary": "成品油行政调价观察与期货结算、LPG/LNG市场调价及实际批零成交不同。"
+      },
+      {
+        "id": "E07",
+        "channel": "C",
+        "claim": "美国12月10日交易日NYMEX亨利港天然气1月合约期货收于3.974美元/百万英热单位，涨约8.9%。",
+        "url": "https://www.wsj.com/finance/commodities-futures/european-ttf-gas-rises-but-lng-supply-concerns-ease-ded71900",
+        "support_excerpt": "WSJ原文15:25 ET专栏收盘段，结算价3.974及上涨8.9%；实际同价位合约月份由施耐德NYMEX月度期货原表Jan 27行/Settlement栏绑定，原表当次快照SHA 0a715ae5b45bb5b8ba265641bd8739d153809778693ea30be4d5bbe7603b6a4e。",
+        "boundary": "美国NYMEX亨利港天然气1月期货收盘/结算口径；不是亨利港现货、TTF或亚洲现货，也不以该价格解释出口实物流。"
+      }
+    ],
+    "source_gaps": [
+      {
+        "channel": "C",
+        "status": "DATA_GAP",
+        "reason": "JKM和TTF缺可核同口径合约报价；不估跨区域价差。"
+      },
+      {
+        "channel": "D",
+        "status": "DATA_GAP",
+        "reason": "Golden Pass里程碑港务原稿元数据12月9日11:33:27 UTC，已属左窗外；不用12月10转载时刻移入。未得可靠目标码头新实际卸货数量。"
+      },
+      {
+        "channel": "A",
+        "status": "DATA_GAP",
+        "reason": "CLP缺原首发时分，数份站价原文403；缺可确认的同站、同区域、同期实际结算。"
+      },
+      {
+        "channel": "B",
+        "status": "DATA_GAP",
+        "reason": "分析稿新增上一周实物流视角，不把12月9已发布指数重新计入；隆众原页不可达，不用其搜索结果做当日卸货/库存。"
+      }
+    ]
+  }
+}
