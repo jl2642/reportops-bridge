@@ -1,0 +1,450 @@
+{
+  "authority_file_id": "file_00000000615081f79c9e1439bdd2686c",
+  "authority_pointer_sha256": "9ce336d7018dfb55f56b7b4e013e73a7d7639d49bb61de7afd061d4eb351c72c",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "authority_sha256": "47e4d8b896cc4c47a600ac123edd85042c6775f448248129b2fab91d9a24f58f",
+  "authority_version": 143,
+  "cjk_characters_actual": 3172,
+  "evidence_record_count": 8,
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "ledger_column_count": 43,
+  "ledger_row_count": 8,
+  "native_gate_execution": {
+    "v4": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "22ccd25b4814f5b28e5dafe52ed05140c680894e8009cbae9e70829725d7842b"
+    },
+    "policy": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "457733ac780ee5c65f41a69de9e71929ad26957b48fd279420667e9dadd2af04"
+    },
+    "citation": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "citation.json",
+      "receipt_sha256": "0ff754a037105e284c0c18cbd61d2acc14acf32f599018c95bbba4c232b33637"
+    },
+    "evidence": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "evidence.json",
+      "receipt_sha256": "bdb26bc77241c8700db1c7cce76b81ebe388e51735bdda218eac4756f610ebef"
+    },
+    "temporal": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "temporal.stdout",
+      "receipt_sha256": "009919b46ed33e83199192df3758f3e4cfc29660006cb824c0ef5ef483ba52d1"
+    },
+    "content": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "content.stdout",
+      "receipt_sha256": "2ef876b2718c167b7d8b3a3684cc4d9ac4fad0e3c8c122b8fd0a1ad8b8187156"
+    },
+    "encoding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "encoding.json",
+      "receipt_sha256": "01ebe0e44bc772ea68b8f0186e4610a5fde8fd7dd69d32fcd75d317fa1308353"
+    },
+    "window_structure_and_binding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "binding.json",
+      "receipt_sha256": "5e8382bcc4ba58f1fdc4c371010180727e784d92424e90af64c1e4b94e166558"
+    },
+    "numeric": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "daily_numeric_integrity_validation_20261212.md",
+      "receipt_sha256": "8dab0a633ddd3b10d7953290ebcb839571ed40424f44d0341907e2cba7a16109"
+    }
+  },
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "production_provenance": "DOT_NATURAL_1030_20261212",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "signal_card_count": 4,
+  "source_binding_id_url_check": "8/8",
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "JKM及TTF可比成交口径未闭，不能算三地套利。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "天津设施和计划不是实卸；金联创安全拦截，未得本窗目标码头实船量。"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "采样接货及站价不是同市场全部实际成交，CLP无时分不入证。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "只用具名样表，不估实际卸量或进口丙丁烷成交。"
+    }
+  ],
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "财联社原电及西方原报道，新华社独立油价对照；核近月气合约原文",
+      "admitted": [
+        "E01",
+        "E02",
+        "E03"
+      ],
+      "excluded_or_limited": "JKM及TTF可比成交口径未闭，不能算三地套利。"
+    },
+    {
+      "channel": "D",
+      "checked": "天津现场采访与运营商转载，金联创定点原始船期打开及LadenFlow口径",
+      "admitted": [
+        "E08"
+      ],
+      "excluded_or_limited": "天津设施和计划不是实卸；金联创安全拦截，未得本窗目标码头实船量。"
+    },
+    {
+      "channel": "A",
+      "checked": "隆众川渝及华南原创行情直读、重庆交易中心CLP、国家管网站口线索",
+      "admitted": [
+        "E04",
+        "E05"
+      ],
+      "excluded_or_limited": "采样接货及站价不是同市场全部实际成交，CLP无时分不入证。"
+    },
+    {
+      "channel": "B",
+      "checked": "隆众华南分企业品级价、山东DES及其承载平台、金联创全国参考",
+      "admitted": [
+        "E06"
+      ],
+      "excluded_or_limited": "只用具名样表，不估实际卸量或进口丙丁烷成交。"
+    },
+    {
+      "channel": "E",
+      "checked": "IEA原文和正式日程发布时钟、能源政策与合约扫描",
+      "admitted": [
+        "E07"
+      ],
+      "excluded_or_limited": "月报供给估计与预测不代替结算及后续真实产量。"
+    }
+  ],
+  "source_matrix_status": "PASS_WITH_PHYSICAL_AND_COMPARABILITY_GAPS",
+  "source_url_count_distinct": 7,
+  "target_date": "2026-12-12",
+  "window_end": "2026-12-12T10:00:00+08:00",
+  "window_start": "2026-12-11T10:00:00+08:00",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "post_run_self_audit_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "policy_drift_status": "PASS",
+  "scheduled_for_utc": "2026-12-12T02:30:00Z",
+  "formal_queue_eligible": true,
+  "formal_promotion_performed": false,
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
+  "date": "2026-12-12",
+  "started_at": "2026-12-12T02:27:51.241456+00:00",
+  "checkpoint_at": "2026-12-12T02:28:46+00:00",
+  "completed_at": "2026-12-12T02:33:07.092Z",
+  "automation_id": "6b177c14b29081918a8069f73f2ba871",
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "queue_for_12_30_work": [
+    "2026-12-12"
+  ],
+  "candidate_readback_status": "PASS_4_OF_4_RAW_BYTES",
+  "readback_rounds": 2,
+  "producer_artifact_commit": "7541c40d1b8eb2c7465a4df4532a7a8eb520dcc8",
+  "p2_status": "ISOLATED_ACCEPTANCE_IN_PROGRESS",
+  "failure_stage": null,
+  "failure_reason": null,
+  "verified_sources": [
+    {
+      "url": "https://www.cls.cn/detail/2560329",
+      "title": "国际原油期货结算价大幅收跌约6%",
+      "publisher": "财联社",
+      "publication_time": "2026-12-12T03:31:32+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "原件显示12月12日03:31:32北京时间，articleDetail.ctime=1797017492匹配；同日新华网独立报道复核结算，不承担原电首发时间。"
+    },
+    {
+      "url": "https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc",
+      "title": "Natural Gas Finish Week Nearly 11% Higher",
+      "publisher": "The Wall Street Journal",
+      "publication_time": "2026-12-11T15:16:00-05:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "正文实质收盘更新1516 ET=北京时间04:16，全文检索记录20:28 UTC亦在窗内，不将较早1007盘中段用作结算。"
+    },
+    {
+      "url": "https://nenghua.mysteel.com/a/26121110/F055D5004B36FE91.html",
+      "title": "[LNG]：12月11日川渝市场LNG价格行情",
+      "publisher": "隆众资讯",
+      "publication_time": "2026-12-11T10:25:00+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "源分析师署名发布页原文10:25，中国标准时间；保留分钟精度，正文明示为12月11日观察。"
+    },
+    {
+      "url": "https://nenghua.mysteel.com/a/26121110/3C447292520A4D18.html",
+      "title": "[LNG]：12月11日华南市场LNG价格行情",
+      "publisher": "隆众资讯",
+      "publication_time": "2026-12-11T10:56:00+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "源分析师文章显示10:56北京时间；观察截止发稿，保持原文分钟精度。"
+    },
+    {
+      "url": "https://nenghua.mysteel.com/a/26121113/ABA19E0C4EA77FB2.html",
+      "title": "[液化气]：2026年12月11日华南市场液化气价格汇总",
+      "publisher": "隆众资讯",
+      "publication_time": "2026-12-11T13:45:00+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "原分析师发布页带12月11日13:45北京时间，价格表观察日为12月11日。"
+    },
+    {
+      "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+      "title": "Oil Market Report - December 2026",
+      "publisher": "International Energy Agency",
+      "publication_time": "2026-12-11T10:00:00+01:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "同源官方 https://www.iea.org/data-and-statistics/data-product/oil-market-report-omr 明示本期发布时钟；巴黎12月CET，10:00是北京时间17:00。"
+    },
+    {
+      "url": "https://www.xinhuanet.com/photo/20261211/282cea6e1fd84ed1bff28fe61e876fba/c.html",
+      "title": "探访千万吨级LNG接收站",
+      "publisher": "新华网",
+      "publication_time": "2026-12-11T14:52:40+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "新华网原发页面标明14:52:40北京时间，新华社同题照片在其他平台标14:40:49亦在本窗，对比只作时钟佐证。"
+    }
+  ],
+  "research_checkpoint": {
+    "status": "LOCAL_RESEARCH_CHECKPOINT_VERIFIED",
+    "sha256": "d0b30601781ae96ba5a267e94aaa718a8ada505e82d530fb0b0c56ee09d3df91",
+    "library_file_id": "libfile_4ce17101f354819195bf66a4267d16c0",
+    "immutable_file_id": null,
+    "channels_completed": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "verified_sources": [
+      {
+        "url": "https://www.cls.cn/detail/2560329",
+        "title": "国际原油期货结算价大幅收跌约6%",
+        "publisher": "财联社",
+        "publication_time": "2026-12-12T03:31:32+08:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "原件显示12月12日03:31:32北京时间，articleDetail.ctime=1797017492匹配；同日新华网独立报道复核结算，不承担原电首发时间。"
+      },
+      {
+        "url": "https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc",
+        "title": "Natural Gas Finish Week Nearly 11% Higher",
+        "publisher": "The Wall Street Journal",
+        "publication_time": "2026-12-11T15:16:00-05:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "正文实质收盘更新1516 ET=北京时间04:16，全文检索记录20:28 UTC亦在窗内，不将较早1007盘中段用作结算。"
+      },
+      {
+        "url": "https://nenghua.mysteel.com/a/26121110/F055D5004B36FE91.html",
+        "title": "[LNG]：12月11日川渝市场LNG价格行情",
+        "publisher": "隆众资讯",
+        "publication_time": "2026-12-11T10:25:00+08:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "源分析师署名发布页原文10:25，中国标准时间；保留分钟精度，正文明示为12月11日观察。"
+      },
+      {
+        "url": "https://nenghua.mysteel.com/a/26121110/3C447292520A4D18.html",
+        "title": "[LNG]：12月11日华南市场LNG价格行情",
+        "publisher": "隆众资讯",
+        "publication_time": "2026-12-11T10:56:00+08:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "源分析师文章显示10:56北京时间；观察截止发稿，保持原文分钟精度。"
+      },
+      {
+        "url": "https://nenghua.mysteel.com/a/26121113/ABA19E0C4EA77FB2.html",
+        "title": "[液化气]：2026年12月11日华南市场液化气价格汇总",
+        "publisher": "隆众资讯",
+        "publication_time": "2026-12-11T13:45:00+08:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "原分析师发布页带12月11日13:45北京时间，价格表观察日为12月11日。"
+      },
+      {
+        "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+        "title": "Oil Market Report - December 2026",
+        "publisher": "International Energy Agency",
+        "publication_time": "2026-12-11T10:00:00+01:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "同源官方 https://www.iea.org/data-and-statistics/data-product/oil-market-report-omr 明示本期发布时钟；巴黎12月CET，10:00是北京时间17:00。"
+      },
+      {
+        "url": "https://www.xinhuanet.com/photo/20261211/282cea6e1fd84ed1bff28fe61e876fba/c.html",
+        "title": "探访千万吨级LNG接收站",
+        "publisher": "新华网",
+        "publication_time": "2026-12-11T14:52:40+08:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "新华网原发页面标明14:52:40北京时间，新华社同题照片在其他平台标14:40:49亦在本窗，对比只作时钟佐证。"
+      }
+    ],
+    "verified_claims": [
+      {
+        "id": "E01",
+        "channel": "C",
+        "claim": "12月11日交易日WTI原油期货2027年1月合约结算77.20美元/桶，较前一交易日跌5.75%，周跌7.15%。",
+        "url": "https://www.cls.cn/detail/2560329",
+        "support_excerpt": "原创电报正文列明合约月份、结算、日跌幅与周跌幅；实际快照SHA 08875fa560c6505993038a97bfac925fa039b4c82f94cf450fb421d720259ddf",
+        "boundary": "期货结算，不是现货、到岸价或同月基准价差。"
+      },
+      {
+        "id": "E02",
+        "channel": "C",
+        "claim": "12月11日交易日布伦特原油期货2027年2月合约结算84.77美元/桶，较前一交易日跌6.00%，周跌7.49%。",
+        "url": "https://www.cls.cn/detail/2560329",
+        "support_excerpt": "同一原电明确布伦特2月期货结算及涨跌幅；新华纽约原稿证实同一结算。",
+        "boundary": "期货结算；与WTI共同一条原文，不算另一个独立发布源。"
+      },
+      {
+        "id": "E03",
+        "channel": "C",
+        "claim": "12月11日NYMEX亨利港天然气2027年1月合约收于3.971美元/百万英热单位，日微跌约0.1%，周涨10.8%。",
+        "url": "https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc",
+        "support_excerpt": "WSJ原文1516 ET收盘段给出收盘3.971、日与周变化；专业市场原文Energy Intelligence同值标明1月，Farmbucks NGF27合约链同价。",
+        "boundary": "近月期货不是现货，也不是实际出口或天气实况。"
+      },
+      {
+        "id": "E04",
+        "channel": "A",
+        "claim": "隆众取价样本的四川主流接货价格6625元/吨、较上一工作日低55；重庆6500元/吨、低50。",
+        "url": "https://nenghua.mysteel.com/a/26121110/F055D5004B36FE91.html",
+        "support_excerpt": "原分析师页明确采样及市场动态；26个当日取价样本、主流价采集100%成交，实际可见部分SHA 49f13e75bb9ed64222be54be7107fa4a76bbc4989da725a2f1dff1862130e9b0",
+        "boundary": "区域主流接货而非所有交易或站挂牌，勿与沿海不同交付的现货价直接作套利。"
+      },
+      {
+        "id": "E05",
+        "channel": "A",
+        "claim": "隆众样本广东主流接货价7250元/吨、广西7100元/吨，较上一工作日均稳定，接收站出站价格普遍持稳。",
+        "url": "https://nenghua.mysteel.com/a/26121110/3C447292520A4D18.html",
+        "support_excerpt": "原分析师页市场动态可见广东广西及接收站表述；实际快照SHA 2242273b581593a48d0f67f0c4480528a8d6fb8b604fc5701e09cff6f04d3d5a",
+        "boundary": "区域接货与接收站出站两层口径；不推全国价格、本站罐容或加权成交量。"
+      },
+      {
+        "id": "E06",
+        "channel": "B",
+        "claim": "隆众华南液化气样表中，中海油雷州乌石民用气7300元/吨、下降200；另列海南炼化下海资源6700元/吨、下降200。",
+        "url": "https://nenghua.mysteel.com/a/26121113/ABA19E0C4EA77FB2.html",
+        "support_excerpt": "原文价格汇总表可见企业、价格、变化及品类/交接备注，实际快照SHA 911d6ce02165d8f65d5a97c37e7f67f5e057ece657aef0a8a56bef157e69ed0a",
+        "boundary": "样表报价，不是全国、实际提货或进口丙丁烷现货；民用气与下海不是同质价差。"
+      },
+      {
+        "id": "E07",
+        "channel": "E",
+        "claim": "IEA估计11月全球石油供应环比下降约230万桶/日，且较上期下调2027年供给预测130万桶/日至10690万桶/日；仍预判2027年整体过剩。",
+        "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+        "support_excerpt": "IEA原文Highlights与Pressure points；官方数据产品排程单列12月11日且明定巴黎当地10:00；原报告公开摘要和机构固定时间表均已实际打开",
+        "boundary": "11月供给估计和年度预测不能当同日实绩或亚洲现货，未从不同供需数字反推出库存增量。"
+      },
+      {
+        "id": "E08",
+        "channel": "D",
+        "claim": "新华社采访显示天津LNG接收站储罐容积154万立方米，冬季保供期间预计气液外输合计67.5万吨、折合约9.5亿立方米。",
+        "url": "https://www.xinhuanet.com/photo/20261211/282cea6e1fd84ed1bff28fe61e876fba/c.html",
+        "support_excerpt": "新华社现场照片拍于12月10日，原报道段落明确静态储罐容积与预计冬季气液外输；原件快照SHA 10647f44b362ad8effdc26f966b2e01db59b92e071a009ec8f85614becf0d2cf",
+        "boundary": "容积不是满罐库存或可售气量，预计外输不是实卸、到港或已实现管输。"
+      }
+    ],
+    "source_gaps": [
+      {
+        "channel": "C",
+        "status": "DATA_GAP",
+        "reason": "JKM及TTF可比成交口径未闭，不能算三地套利。"
+      },
+      {
+        "channel": "D",
+        "status": "DATA_GAP",
+        "reason": "天津设施和计划不是实卸；金联创安全拦截，未得本窗目标码头实船量。"
+      },
+      {
+        "channel": "A",
+        "status": "DATA_GAP",
+        "reason": "采样接货及站价不是同市场全部实际成交，CLP无时分不入证。"
+      },
+      {
+        "channel": "B",
+        "status": "DATA_GAP",
+        "reason": "只用具名样表，不估实际卸量或进口丙丁烷成交。"
+      }
+    ],
+    "file_id": "file_000000008b7c81fd8c546dbb146a5245",
+    "exact_readback": true
+  },
+  "files": {
+    "evidence.json": {
+      "sha256": "8577a1e2cdd4a40294771c637fd20cd79586b8ecdfa762485b86494e34c98fd6",
+      "blob": "f1534bb39f9176a5a491b544f1538936a11884ee"
+    },
+    "evidence_ledger_v2_2026-12-12.csv": {
+      "sha256": "2fdba46c98f594ba53fd659e03be1da457f7517921b1ee99459b283f68936762",
+      "blob": "8437bfe670fa0cfd363b957f3c18a99e5f741867"
+    },
+    "manifest.json": {
+      "sha256": "d36f70336007d4b913da322301c39d0c695b173c5829c2535170166fdb5fc850",
+      "blob": "fb342633b2e8515fd551929742e335a55fa4ca44"
+    },
+    "public_core.md": {
+      "sha256": "a027153f4cb33a5db10d6be1ab7d3e9bf47cc703a9485a37c510f9b45924ef23",
+      "blob": "1359df74b1f772cad4ee617105237ebd6c0af8b7"
+    }
+  },
+  "candidate_files": [
+    {
+      "name": "evidence.json",
+      "bytes": 18492,
+      "sha256": "8577a1e2cdd4a40294771c637fd20cd79586b8ecdfa762485b86494e34c98fd6",
+      "git_blob_sha": "f1534bb39f9176a5a491b544f1538936a11884ee"
+    },
+    {
+      "name": "evidence_ledger_v2_2026-12-12.csv",
+      "bytes": 8934,
+      "sha256": "2fdba46c98f594ba53fd659e03be1da457f7517921b1ee99459b283f68936762",
+      "git_blob_sha": "8437bfe670fa0cfd363b957f3c18a99e5f741867"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 9268,
+      "sha256": "d36f70336007d4b913da322301c39d0c695b173c5829c2535170166fdb5fc850",
+      "git_blob_sha": "fb342633b2e8515fd551929742e335a55fa4ca44"
+    },
+    {
+      "name": "public_core.md",
+      "bytes": 16253,
+      "sha256": "a027153f4cb33a5db10d6be1ab7d3e9bf47cc703a9485a37c510f9b45924ef23",
+      "git_blob_sha": "1359df74b1f772cad4ee617105237ebd6c0af8b7"
+    }
+  ],
+  "candidate_files_sha256": {
+    "evidence.json": "8577a1e2cdd4a40294771c637fd20cd79586b8ecdfa762485b86494e34c98fd6",
+    "evidence_ledger_v2_2026-12-12.csv": "2fdba46c98f594ba53fd659e03be1da457f7517921b1ee99459b283f68936762",
+    "manifest.json": "d36f70336007d4b913da322301c39d0c695b173c5829c2535170166fdb5fc850",
+    "public_core.md": "a027153f4cb33a5db10d6be1ab7d3e9bf47cc703a9485a37c510f9b45924ef23"
+  }
+}
