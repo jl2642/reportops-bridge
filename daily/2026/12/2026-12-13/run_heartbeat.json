@@ -1,0 +1,418 @@
+{
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "target_date": "2026-12-13",
+  "window_start": "2026-12-12T10:00:00+08:00",
+  "window_end": "2026-12-13T10:00:00+08:00",
+  "scheduled_for": "2026-12-13T10:30:00+08:00",
+  "scheduled_for_utc": "2026-12-13T02:30:00Z",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
+  "production_provenance": "DOT_NATURAL_1030_20261213",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_queue_eligible": true,
+  "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
+  "authority_version": 144,
+  "producer_authority_version": 144,
+  "authority_file_id": "file_00000000d31882a7a3bdb8609c8825c8",
+  "authority_sha256": "f0e45fd357364325fb3967d92c4eda6683c8b9a075697e9c92137e703b857f59",
+  "producer_authority_sha256": "f0e45fd357364325fb3967d92c4eda6683c8b9a075697e9c92137e703b857f59",
+  "authority_pointer_sha256": "53651e6fae7ae2e2c1ca77a16740d9a7158884e503b2783a87fe2a84defcc564",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "source_identity_gate_status": "PASS_V2",
+  "inline_citation_gate_status": "PASS",
+  "inline_clickable_evidence_count": 26,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "signal_card_count": 3,
+  "cjk_characters_actual": 2671,
+  "executive_cjk_actual": 218,
+  "key_signal_cjk_actual": 959,
+  "china_chain_cjk_actual": 189,
+  "global_energy_cjk_actual": 158,
+  "industry_operator_cjk_actual": 183,
+  "signal_card_cjk_actual": [
+    337,
+    311,
+    302
+  ],
+  "ledger_column_count": 43,
+  "ledger_row_count": 3,
+  "evidence_record_count": 3,
+  "source_url_count_distinct": 3,
+  "window_eligible_unique_source_count": 3,
+  "window_eligible_evidence_record_count": 3,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "signal_priority_ranking": [
+    {
+      "rank": 1,
+      "evidence": [
+        "E01"
+      ],
+      "reason": "已交付实物，港口加注与船用资源直接相关"
+    },
+    {
+      "rank": 2,
+      "evidence": [
+        "E02"
+      ],
+      "reason": "亚洲油气进口相关贸易框架新阶段，实际货权待证"
+    },
+    {
+      "rank": 3,
+      "evidence": [
+        "E03"
+      ],
+      "reason": "国内油供应规模里程碑，非本日供给"
+    }
+  ],
+  "source_binding_id_url_check": "3/3",
+  "window_status": "PASS_ALL_ADMITTED_SOURCES_EXACT_CLOCK_AND_TIMEZONE",
+  "source_matrix_status": "PASS_WITH_EXPLICIT_PRICE_AND_LPG_GAPS",
+  "unsupported_core_claims": 0,
+  "unverified_source_count": 0,
+  "unverified_external_source_count": 0,
+  "guessed_url_count": 0,
+  "encoding_integrity_status": "PASS_PUBLIC_V4_FILES",
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "财联社及WSJ前一交易日结算、Baker Hughes原表和发布时钟、ACER官方每日报告、上海国际能源交易中心交易日查询",
+      "admitted": [],
+      "excluded_or_limited": "前一日已报油气结算不重复入窗；当期无周末新交易所结算，同期JKM与TTF不闭。"
+    },
+    {
+      "channel": "D",
+      "checked": "中国新闻网中新社原稿、港口航次、LNG Canada公示船期、LNG Prime及Fluxys原公告",
+      "admitted": [
+        "E01"
+      ],
+      "excluded_or_limited": "宁波燃料实际交付不等于进口卸载；船期或旧招标不得当作新到货。"
+    },
+    {
+      "channel": "A",
+      "checked": "隆众、金联创及重庆交易中心同区价源、国内保供报道及财联社页岩油具名快讯",
+      "admitted": [
+        "E03"
+      ],
+      "excluded_or_limited": "页岩油是项目累计统计；国内商品LNG新价未能按原文口径交叉核实。"
+    },
+    {
+      "channel": "B",
+      "checked": "隆众企业原页、行情列表、金联创企业原页和公开到船表、国际LPG原公告",
+      "admitted": [],
+      "excluded_or_limited": "原报价页被拒或只返搜索摘录，船期是计划；不据不同品级和地点算当期成本。"
+    },
+    {
+      "channel": "E",
+      "checked": "印度工商部联合声明，路透直访和加拿大政府发布交叉；逐项核贸易条款时态",
+      "admitted": [
+        "E02"
+      ],
+      "excluded_or_limited": "能源框架不涉及已签买船、具体税目仍待正文。"
+    }
+  ],
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "前一日已报油气结算不重复入窗；当期无周末新交易所结算，同期JKM与TTF不闭。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "宁波燃料实际交付不等于进口卸载；船期或旧招标不得当作新到货。"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "页岩油是项目累计统计；国内商品LNG新价未能按原文口径交叉核实。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "原报价页被拒或只返搜索摘录，船期是计划；不据不同品级和地点算当期成本。"
+    }
+  ],
+  "date_only_context_excluded": [
+    "没有把显示日期、发生日期或转载时间当作原文首发；以此剔除部分接收站、公示船期和商业报道",
+    "前日报告已使用12/11市场结算，不纳入本次新增"
+  ],
+  "historical_references_not_current": [
+    {
+      "basis": "美国12/11交易日结算，12/12日报原价",
+      "source_url": "https://www.cls.cn/detail/2560329"
+    },
+    {
+      "basis": "美国12/11交易日亨利港，12/12日报同口径参照",
+      "source_url": "https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc"
+    }
+  ],
+  "candidate_files_sha256": {
+    "manifest.json": "8dc53851290dc48f18302918422f6969c000808f9d4c47b33b0c64dd400fc647",
+    "evidence.json": "75e3d7f6d6312e94546e445e3a9d00d6ae6351253c5d1afd70a4f7c68770009c",
+    "public_core.md": "4a4461f6037bc8fb4335ff26d309fc366382a31aa8a649f6dd9100ff7c128fa0",
+    "evidence_ledger_v2_2026-12-13.csv": "7b0d003c799291c4fcdd46bf4301e50593a1431e72ebbec5a713022cf644854a"
+  },
+  "frozen_at": "2026-12-13T02:38:37.628720+00:00",
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "consumer_status": "NOT_RUN_AT_FREEZE",
+  "reader_status": "NOT_RUN_AT_FREEZE",
+  "work_may_rewrite": false,
+  "strict_v2_ledger_status": "PASS",
+  "evidence_status": "PASS",
+  "policy_drift_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "numeric_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "post_run_self_audit_status": "PASS",
+  "native_gate_execution": {
+    "v4": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "bb9578b1aeb9819ef032b43a9e9e43613ba24b1a37d39f6e00a5da995398231e"
+    },
+    "policy": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "be99136b5a189fb53c8eb2360157160a08a75dedfb0f3c8ccba2ded6a8901ab8"
+    },
+    "citation": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "citation.json",
+      "receipt_sha256": "f05bdcca78afcbdac85a08f0a8a326552ff61ed6d09fbd16e4251336b0cf0e8c"
+    },
+    "evidence": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "evidence.json",
+      "receipt_sha256": "5274b41e7ad8d8301b3fd5f05fa3862440bee6e946088bb47ea88c94079c834a"
+    },
+    "temporal": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "temporal.stdout",
+      "receipt_sha256": "9458dfe1c1c6fbe2d20ed126cb2d69d3fa2ef032de8c657c8917de19bac8ddd3"
+    },
+    "content": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "content.stdout",
+      "receipt_sha256": "b98fb4acd56f297d04f882ab567afff2585ed83775e52ec3ce0b093445c1de1c"
+    },
+    "encoding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "encoding.json",
+      "receipt_sha256": "acb5c04c8971942dffe7f8eb9b728c07ddd13a733bdf8faaa9b66df5b937b1b2"
+    },
+    "window_structure_and_binding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "binding.json",
+      "receipt_sha256": "fe508fd2aa8c1d771fce77d14292cf43fe9ee15b8aa12ceac0b9991b4218275d"
+    },
+    "numeric": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "daily_numeric_integrity_validation_20261213.md",
+      "receipt_sha256": "3fdb5e658273a67ba0e9a5a9e23d5e78d225cfcd8c864abb9f77f67d761cdfeb"
+    }
+  },
+  "non_governing_diagnostics": {
+    "legacy_source_acquisition_audit": "LEGACY_REQUIRES_PRE_V4_S_SOURCE_TABLE; V4 uses Evidence and inline identity gates; not a substituted PASS"
+  },
+  "date": "2026-12-13",
+  "automation_id": "6b177c14b29081918a8069f73f2ba871",
+  "started_at": "2026-12-13T02:31:56.118678Z",
+  "completed_at": "2026-12-13T02:41:32.417Z",
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "queue_for_12_30_work": [],
+  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
+  "p2_status": "EXACT_CANDIDATE_ISOLATED_PASS_NOT_CAS",
+  "candidate_readback_status": "PASS_EXACT_BASE64_SHA256_TWICE",
+  "producer_artifact_commit": "bbe7b2b8f8a0067f65e349b4055eb1a340e14fc2",
+  "candidate_files": [
+    {
+      "name": "manifest.json",
+      "bytes": 9460,
+      "sha256": "8dc53851290dc48f18302918422f6969c000808f9d4c47b33b0c64dd400fc647",
+      "git_blob_sha": "4526de12b6808e02e661f770477121496debea64"
+    },
+    {
+      "name": "evidence.json",
+      "bytes": 6845,
+      "sha256": "75e3d7f6d6312e94546e445e3a9d00d6ae6351253c5d1afd70a4f7c68770009c",
+      "git_blob_sha": "d622f790a4381e6054d2dac9147ab103042cb03e"
+    },
+    {
+      "name": "public_core.md",
+      "bytes": 11918,
+      "sha256": "4a4461f6037bc8fb4335ff26d309fc366382a31aa8a649f6dd9100ff7c128fa0",
+      "git_blob_sha": "f3d4c880cbc2b3da1d32e13ec57d4d10e7c321d7"
+    },
+    {
+      "name": "evidence_ledger_v2_2026-12-13.csv",
+      "bytes": 3622,
+      "sha256": "7b0d003c799291c4fcdd46bf4301e50593a1431e72ebbec5a713022cf644854a",
+      "git_blob_sha": "d49c1746a5628b4e998a04a3934fe0c94389e2cf"
+    }
+  ],
+  "files": {
+    "manifest.json": {
+      "sha256": "8dc53851290dc48f18302918422f6969c000808f9d4c47b33b0c64dd400fc647",
+      "blob": "4526de12b6808e02e661f770477121496debea64"
+    },
+    "evidence.json": {
+      "sha256": "75e3d7f6d6312e94546e445e3a9d00d6ae6351253c5d1afd70a4f7c68770009c",
+      "blob": "d622f790a4381e6054d2dac9147ab103042cb03e"
+    },
+    "public_core.md": {
+      "sha256": "4a4461f6037bc8fb4335ff26d309fc366382a31aa8a649f6dd9100ff7c128fa0",
+      "blob": "f3d4c880cbc2b3da1d32e13ec57d4d10e7c321d7"
+    },
+    "evidence_ledger_v2_2026-12-13.csv": {
+      "sha256": "7b0d003c799291c4fcdd46bf4301e50593a1431e72ebbec5a713022cf644854a",
+      "blob": "d49c1746a5628b4e998a04a3934fe0c94389e2cf"
+    }
+  },
+  "readback_rounds": 2,
+  "verified_sources": [
+    {
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-12/10747358.shtml",
+      "title": "宁波舟山港国际航行船舶今年加注LNG量超30万立方米",
+      "publisher": "中国新闻网",
+      "publication_time": "2026-12-12T12:54:24+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "原稿北京时间12月12日12:54:24；作业时刻04:00，早于左窗，首次公开报道在窗内。"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348952&lang=2&reg=48",
+      "title": "Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement",
+      "publisher": "印度新闻信息局",
+      "publication_time": "2026-12-13T03:29:00+05:30",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "印度标准时间（PIB Delhi）12月13日03:29即北京时间05:59；不借其他媒体时钟给政府原文。"
+    },
+    {
+      "url": "https://api3.cls.cn/share/article/2560580?app=&os=CailianpressWeb&sv=862",
+      "title": "我国首个国家级陆相页岩油示范区累计产油突破700万吨",
+      "publisher": "财联社",
+      "publication_time": "2026-12-13T07:14:57+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "采用财联社具名原电时刻（北京时间），仅报道归因，不倒推被采访方原始公告时间。"
+    }
+  ],
+  "research_checkpoint": {
+    "status": "VERIFIED_RESEARCH_RETAINED",
+    "channels_completed": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "library_file_id": "libfile_17a35559c9e08191944f4294a640bf06",
+    "verified_sources": [
+      {
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-12/10747358.shtml",
+        "title": "宁波舟山港国际航行船舶今年加注LNG量超30万立方米",
+        "publisher": "中国新闻网",
+        "publication_time": "2026-12-12T12:54:24+08:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "原稿北京时间12月12日12:54:24；作业时刻04:00，早于左窗，首次公开报道在窗内。"
+      },
+      {
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348952&lang=2&reg=48",
+        "title": "Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement",
+        "publisher": "印度新闻信息局",
+        "publication_time": "2026-12-13T03:29:00+05:30",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "印度标准时间（PIB Delhi）12月13日03:29即北京时间05:59；不借其他媒体时钟给政府原文。"
+      },
+      {
+        "url": "https://api3.cls.cn/share/article/2560580?app=&os=CailianpressWeb&sv=862",
+        "title": "我国首个国家级陆相页岩油示范区累计产油突破700万吨",
+        "publisher": "财联社",
+        "publication_time": "2026-12-13T07:14:57+08:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "采用财联社具名原电时刻（北京时间），仅报道归因，不倒推被采访方原始公告时间。"
+      }
+    ],
+    "verified_claims": [
+      {
+        "id": "E01",
+        "channel": "D",
+        "claim": "中新社现场稿称12日04:00梅山港区完成单船保税LNG加注10456立方米，宁波舟山港年内累计61艘次、逾30万立方米。",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-12/10747358.shtml",
+        "support_excerpt": "标题时间及正文加注记录，12:54:24原页面；源文件SHA256 690f18c4cd3d6b74439f6c1d6ee28dc2976256f9575bd1832052a76fb41d32a5。",
+        "boundary": "船燃加注为液态立方米，不是进口卸货、日内民用供应、吨数或成交价；年内合计不是单日。"
+      },
+      {
+        "id": "E02",
+        "channel": "E",
+        "claim": "加印在七轮后完成CEPA谈判，能源列为协定覆盖领域之一，双方拟推动2027年签署。",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348952&lang=2&reg=48",
+        "support_excerpt": "印度工商部联合声明第17、21、24、26行；PIB Delhi页面标03:29。",
+        "boundary": "不是已经签署或生效的协定、具体油气税率、采购数量、成交或排船。"
+      },
+      {
+        "id": "E03",
+        "channel": "A",
+        "claim": "财联社据中国石油报道吉木萨尔示范区累计产油突破700万吨。",
+        "url": "https://api3.cls.cn/share/article/2560580?app=&os=CailianpressWeb&sv=862",
+        "support_excerpt": "原财联社快讯时间07:14:57，原页SHA256 c919aaa1724e2f4a49961d917874847538c0138152aaeee71d94c20f07be074f；支持当期公开信息而不是独立实测。",
+        "boundary": "仅累计产量，不外推年度、日度、商品油增量或当前井组成本；中国石油上游原始公告时刻未证。"
+      }
+    ],
+    "source_gaps": [
+      {
+        "channel": "C",
+        "status": "DATA_GAP",
+        "reason": "前一日已报油气结算不重复入窗；当期无周末新交易所结算，同期JKM与TTF不闭。"
+      },
+      {
+        "channel": "D",
+        "status": "DATA_GAP",
+        "reason": "宁波燃料实际交付不等于进口卸载；船期或旧招标不得当作新到货。"
+      },
+      {
+        "channel": "A",
+        "status": "DATA_GAP",
+        "reason": "页岩油是项目累计统计；国内商品LNG新价未能按原文口径交叉核实。"
+      },
+      {
+        "channel": "B",
+        "status": "DATA_GAP",
+        "reason": "原报价页被拒或只返搜索摘录，船期是计划；不据不同品级和地点算当期成本。"
+      }
+    ]
+  },
+  "work_invocations": 0,
+  "failure_reason": null,
+  "failure_stage": null
+}
