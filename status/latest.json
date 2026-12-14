@@ -46,23 +46,23 @@
   "window_status": "PASS_ALL_ADMITTED_SOURCES_EXACT_CLOCK_AND_TIMEZONE",
   "data_gap_boundary_status": "PASS",
   "current_daily_public": "2026-12-14",
-  "current_weekly_public": "2026-W49",
+  "current_weekly_public": "2026-W50",
   "formal_status": "FORMAL_PROMOTED",
   "canonical_promotion_performed": true,
   "site_publication_performed": true,
-  "public_site_version": 150,
+  "public_site_version": 151,
   "public_site_status": "SITE_PUBLISHED",
   "manifest_reconciliation_status": "FROZEN_PRODUCER_MANIFEST_RETAINED__FORMAL_STATE_FROM_V117",
-  "metadata_freshness": "PASS_V146_MIRROR_BYTE_PARITY",
-  "state_consistency_pointer_sha256": "f00fb94a08b1561ba4cde88052b36b39e44e582ddb512337b9599d7fed741c30",
+  "metadata_freshness": "PASS_V147_MIRROR_BYTE_PARITY",
+  "state_consistency_pointer_sha256": "7c380606f69486204105ca99dbfe004a17f17c5ee864b9a370f7f4e5ca0640d7",
   "failure_stage": null,
   "failure_reason": null,
   "next_action": null,
-  "updated_at": "2026-12-14T02:39:07.105520+00:00",
+  "updated_at": "2026-12-14T05:50:51.101Z",
   "queue_remaining": [],
   "pending_product": null,
   "manual_intervention_required": false,
-  "authority_package_sha256": "b660aef2301b6b613e5eae61d0c8ceeaca5054ed171041429b31e2c381b4447a",
+  "authority_package_sha256": "21cddaa62287c65739ff17bb475a6c09c595b5f482f2459e05707be2cefe2d62",
   "queue_initial": [
     "2026-12-12"
   ],
@@ -86,11 +86,11 @@
     "producer_automation_restored": true,
     "prior_2026_09_26_correction_preserved": true
   },
-  "real_remote_readback_status": "PASS_14_OF_14",
+  "real_remote_readback_status": "PASS_14_OF_14_W50",
   "download_sha_status": "PASS_EXACT",
   "public_daily_2026_09_25_download_sha256": "3751ca19db9b690c9b9ac15f1314431df8b0cc1fc32f5d120107a20a731fc281",
   "public_weekly_2026_w38_download_sha256": "b328db513afe5011ea3ab9e6b583f0d1a668e394a1fce149d9b6f99ea440dc52",
-  "higher_cycle_dependency_state": "W50_DAILY_7_OF_7__CLOSED__RESEARCH_NOT_FORMALLY_PROMOTED",
+  "higher_cycle_dependency_state": "W50_DAILY_7_OF_7__FORMAL_PROMOTED__SITE_PUBLISHED",
   "correction_provenance": {
     "corrected_at": "2026-09-26T14:08:00+08:00",
     "changed_records": [
@@ -155,7 +155,7 @@
     "2026-12-12"
   ],
   "github_write_status": "UPDATED_AND_READBACK_PASS",
-  "github_readback_status": "V146_V150_TARGET_BOUND_RUNTIME",
+  "github_readback_status": "V147_V151_TARGET_BOUND_RUNTIME",
   "concurrency_reconciliation": {
     "detected": true,
     "issue": "LATE_HEARTBEAT_STALE_STATUS_OVERWRITE_FROM_IN_FLIGHT_10_15_RUN",
@@ -173,11 +173,11 @@
   "public_daily_2026_09_30_download_sha256": "c9cb876285ccf713b651bfc8b551c2fad8525e7149979fc6388ceb507724014d",
   "public_daily_2026_10_01_download_sha256": "98851fc1d8897fd2402c53b9e457a31e1cbc4136c48f4c2f58b5574289e18725",
   "authority_sha_runtime_reconciliation": {
-    "authority": "b660aef2301b6b613e5eae61d0c8ceeaca5054ed171041429b31e2c381b4447a",
-    "sidecar": "b660aef2301b6b613e5eae61d0c8ceeaca5054ed171041429b31e2c381b4447a",
+    "authority": "21cddaa62287c65739ff17bb475a6c09c595b5f482f2459e05707be2cefe2d62",
+    "sidecar": "21cddaa62287c65739ff17bb475a6c09c595b5f482f2459e05707be2cefe2d62",
     "status": "PASS"
   },
-  "runtime_sync_status": "V146_DAILY_20261214__SITE_V150_REMOTE_VERIFIED",
+  "runtime_sync_status": "V147_WEEKLY_2026_W50__SITE_V151_REMOTE_VERIFIED",
   "recovery_provenance_2026_10_02": {
     "mode": "BOUNDED_INTERACTIVE_CONTINUITY_RECOVERY",
     "original_scheduled_run_observed": true,
@@ -278,7 +278,7 @@
   "monthly_2026_09_exact_source_status": "PASS__LIBRARY_CHAT_FINAL_R3_PRESERVED",
   "current_daily_canonical": "2026-12-14",
   "current_quarterly_public": "2026-Q3",
-  "library_sidecar_sha256": "b660aef2301b6b613e5eae61d0c8ceeaca5054ed171041429b31e2c381b4447a",
+  "library_sidecar_sha256": "21cddaa62287c65739ff17bb475a6c09c595b5f482f2459e05707be2cefe2d62",
   "stale_views": [],
   "candidate_2026_10_05": {
     "product_status": "PUBLIC_CORE_ACCEPTED_PENDING_WORK",
@@ -471,10 +471,10 @@
     "root_cause": "UNKNOWN__SCHEDULED_RUN_HISTORY_UNAVAILABLE"
   },
   "current_annual_public": "NO_FORMAL_2026_PRODUCT",
-  "last_updated": "2026-12-14T02:39:07.105520+00:00",
+  "last_updated": "2026-12-14T05:50:51.101Z",
   "final_closure_status": "R6_FORMAL_T11_PASS",
   "status": "FORMAL_PROMOTED__SITE_PUBLISHED",
-  "public_site_publication_receipt_status": "V150_LIVE_VERIFIED",
+  "public_site_publication_receipt_status": "V151_LIVE_VERIFIED",
   "public_daily_2026_10_13_download_sha256": "9f208040c99e46ce8752577be3b77387592d25776f3fb89940e91f727add246d",
   "public_weekly_2026_w41_download_sha256": "cc05e865be0ca86e17d9ca1c83a5f5a77d67b9f176a8058edf5482921f911fc0",
   "upstream_producer_status": "DOT_NATURAL_1030_20261214__FORMALLY_CONSUMED",
@@ -482,7 +482,7 @@
   "stable_operation_accepted": false,
   "public_remote_readback": {
     "current_daily": "2026-12-14",
-    "current_weekly": "2026-W49",
+    "current_weekly": "2026-W50",
     "homepage": "PASS",
     "daily_archive": "PASS",
     "target_body": "PASS",
@@ -490,15 +490,19 @@
     "html_comparison": "VERIFIED_KNOWN_HOST_TRANSPORT_ONLY",
     "target_zip_sha256": "0e66ca995d9b6a1812110dc4e9646f184064f7f08b229d5babf988b2bd05ac48",
     "target_zip_exact_bytes": true,
-    "historical_source_bytes": "PASS_960_UNCHANGED",
+    "historical_source_bytes": "PASS_964_UNCHANGED",
     "legacy_historical_zip_remote_sha": "PASS_4_OF_4_EXACT",
-    "legacy_html_transport": "PASS_4_OF_4_KNOWN_TRANSPORT_OR_EXACT"
+    "legacy_html_transport": "PASS_4_OF_4_KNOWN_TRANSPORT_OR_EXACT",
+    "weekly_archive": "PASS",
+    "target_weekly_body": "PASS",
+    "weekly_zip_sha256": "6b82eb643058f77eb9c85f6de77e727e11d8096b912a943cf80bbd73eb7c283b",
+    "weekly_zip_exact_bytes": true
   },
   "download_integrity": "PASS_REMOTE_BYTES_SHA256",
   "public_daily_2026_10_14_download_sha256": "7198e935f91376c06aad940c241be3066617a338a4e6977e3edacd42295927fd",
   "public_daily_2026_10_15_download_sha256": "85bf61157397670325c5c7cfb7853e1436f69c99efacad464ceb55678954b00b",
   "authority_sha_runtime_reconciliation_status": "PASS",
-  "current_derived_views_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V146",
+  "current_derived_views_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V147",
   "producer_automation_status": "UNATTENDED_RELIABILITY_NOT_ACCEPTED",
   "public_daily_2026_10_16_download_sha256": "5ee3f31227ba541f8e3b79a6045c5f25dd13d9c066322327bbf7354b366896ba",
   "public_daily_2026_10_17_download_sha256": "c5da3880a3439a600d27939eaa94df9cfdaf21687fc640813ca552e8073db5e0",
@@ -527,7 +531,7 @@
   },
   "preflight_blocker_matrix_as_of": "2026-10-19T12:33:36+08:00__HISTORICAL_PRIOR_WORK_PREFLIGHT_DO_NOT_USE_FOR_2026_10_20",
   "current_daily": "2026-12-14",
-  "current_weekly": "2026-W49",
+  "current_weekly": "2026-W50",
   "public_daily_2026_10_20_download_sha256": "e6451e584fea7e43109aae2553c06c5b7fcfdc7353d6e73f8e03e3e2ecb0b93c",
   "public_weekly_2026_w42_download_sha256": "c240fd90c92fc3f61e54a0fc888c821c369cc0bac67e69ae6169d93f22855132",
   "site_only_corrective_republish_required": false,
@@ -604,7 +608,7 @@
   "ap_time_adjudication_2026_10_26": "PASS__LATEST_STRICT_V2_E01_E03_PUBLICATION_TIME_2026_10_25T22_16_00Z__11_RECORDS_0_BLOCKING",
   "site_only_corrective_republish_attempted": true,
   "site_only_corrective_republish_deployed": true,
-  "site_prepublication_audit": "PASS_NATIVE_STRICT_26180_CHECKS__238_REPORTS__35510_LINKS",
+  "site_prepublication_audit": "PASS_NATIVE_STRICT_26439_CHECKS__241_REPORTS__35815_LINKS",
   "site_failure_stage": null,
   "site_failure_reason": null,
   "remote_zip_verification": {
@@ -659,7 +663,7 @@
   "stability_status": "LONG_TERM_STABILITY_NOT_ACCEPTED",
   "external_mirror_readback_status": "PASS_15_OF_15_EXACT",
   "stable_operation_status": "NATURAL_RUN_ACCEPTANCE_PENDING",
-  "derived_state_completeness_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V146",
+  "derived_state_completeness_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V147",
   "correction_backlog_status": "HISTORICAL_DAILY_AND_SITE_BACKLOG_ZERO_AS_OF_2026_11_13",
   "site_source_preparation": {
     "status": "PUSHED_AND_PACKAGED_SAME_ORIGINAL_SITE",
@@ -4442,11 +4446,11 @@
       "result": "PUBLISH_INCOMPLETE"
     }
   },
-  "current_weekly_canonical": "2026-W49",
+  "current_weekly_canonical": "2026-W50",
   "current_monthly": "2026-11",
   "current_quarterly": "2026-Q3",
-  "authority_version": 146,
-  "authority_file_id": "file_000000003ec48230b154726bb95f647b",
+  "authority_version": 147,
+  "authority_file_id": "file_00000000434082a79a7b2446872a0439",
   "authority_commit_rule": "R3_SINGLE_AUTHORITY_CAS_ACTIVE",
   "current_read_rule": "PIN_AUTHORITY_VERSION_AND_INTERNAL_POINTER",
   "external_pointer_role": "REPAIRABLE_DERIVED_MIRROR",
@@ -4467,7 +4471,7 @@
   "reader_gate_v2": "PASS_STATIC_76__VISUAL_BROWSER_NOT_RUN__BASELINE_INHERITED",
   "public_daily_2026_11_14_download_sha256": "eecdd5d1aef592f75fa567a7bd1a5dd8995299a63706396e8ee8e43174cc6e78",
   "public_daily_2026_11_15_download_sha256": "42d3fc42b4341ca95825f33d696ab5cb9dc6703edc2a7d45da5d27e9e594a037",
-  "site_version": 150,
+  "site_version": 151,
   "public_daily_2026_11_20_download_sha256": "bc9724fc7b90837ffd28c910e5f3acb4cf393f5b93fda339a0ff3c07619258d8",
   "manual_recovery_2026_11_20": {
     "scheduled_attempt_status": "FAILED",
@@ -4645,7 +4649,7 @@
     "recorded_at": "2026-11-25T08:41:49.022Z"
   },
   "public_daily_2026_11_26_download_sha256": "5666c537b5dbbd9cc3a5653a03545b957a9b235dce6f249be4482fa796fb7f1c",
-  "site_verified_on": "2026-12-13T02:44:11.516Z",
+  "site_verified_on": "2026-12-14T05:50:51.101Z",
   "latest_producer_handoff": {
     "date": "2026-12-13",
     "status": "FORMALLY_PROMOTED_AND_SITE_PUBLISHED",
@@ -5048,5 +5052,19 @@
     "checked_at": "2026-12-14T02:39:07.105520+00:00"
   },
   "public_daily_2026_12_14_download_sha256": "0e66ca995d9b6a1812110dc4e9646f184064f7f08b229d5babf988b2bd05ac48",
-  "release_debt": 0
+  "release_debt": 0,
+  "public_weekly_2026_w50_download_sha256": "6b82eb643058f77eb9c85f6de77e727e11d8096b912a943cf80bbd73eb7c283b",
+  "weekly_public_readback": {
+    "period": "2026-W50",
+    "status": "PASS_14_OF_14",
+    "homepage": "PASS",
+    "weekly_archive": "PASS",
+    "body_url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/weekly/2026-W50/",
+    "download_zip_sha256": "6b82eb643058f77eb9c85f6de77e727e11d8096b912a943cf80bbd73eb7c283b",
+    "download_zip_exact_bytes": true,
+    "site_version": 151,
+    "site_deployment_id": "appgdep_6b1f838a2e608191afc28ca2d776ca4e",
+    "site_source_commit": "ee292454ab523e1e74e0f219c654f8daa7c6a88e",
+    "checked_at": "2026-12-14T05:50:51.101Z"
+  }
 }
