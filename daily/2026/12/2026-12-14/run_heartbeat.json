@@ -1,0 +1,478 @@
+{
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "target_date": "2026-12-14",
+  "window_start": "2026-12-13T10:00:00+08:00",
+  "window_end": "2026-12-14T10:00:00+08:00",
+  "scheduled_for": "2026-12-14T10:30:00+08:00",
+  "scheduled_for_utc": "2026-12-14T02:30:00Z",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
+  "production_provenance": "DOT_NATURAL_1030_20261214",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_queue_eligible": true,
+  "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
+  "authority_version": 145,
+  "producer_authority_version": 145,
+  "authority_file_id": "file_00000000d6bc82a79bb3bd13f0e71cab",
+  "authority_sha256": "6358fe29e957146dedd3725e397b33ffa9ab445e0436d2949c3d27d693764580",
+  "producer_authority_sha256": "6358fe29e957146dedd3725e397b33ffa9ab445e0436d2949c3d27d693764580",
+  "authority_pointer_sha256": "2bc9e981ba5335e5e3daaeda1e5ecca464c1e6afcf330b505652300880f2af19",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "source_identity_gate_status": "PASS_V2",
+  "inline_citation_gate_status": "PASS",
+  "inline_clickable_evidence_count": 37,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "signal_card_count": 4,
+  "cjk_characters_actual": 2714,
+  "executive_cjk_actual": 189,
+  "key_signal_cjk_actual": 1184,
+  "china_chain_cjk_actual": 190,
+  "global_energy_cjk_actual": 146,
+  "industry_operator_cjk_actual": 169,
+  "signal_card_cjk_actual": [
+    291,
+    291,
+    301,
+    289
+  ],
+  "ledger_column_count": 43,
+  "ledger_row_count": 5,
+  "evidence_record_count": 5,
+  "source_url_count_distinct": 4,
+  "window_eligible_unique_source_count": 4,
+  "window_eligible_evidence_record_count": 5,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "signal_priority_ranking": [
+    {
+      "rank": 1,
+      "evidence": [
+        "E01"
+      ],
+      "reason": "实物相关管道排程，需等实际进气和装船"
+    },
+    {
+      "rank": 2,
+      "evidence": [
+        "E02",
+        "E03"
+      ],
+      "reason": "同一篇Reuters盘中即时报价，非两独立来源"
+    },
+    {
+      "rank": 3,
+      "evidence": [
+        "E04"
+      ],
+      "reason": "官方会商对国内履约有直接研究价值，但不是已发生停供"
+    },
+    {
+      "rank": 4,
+      "evidence": [
+        "E05"
+      ],
+      "reason": "潜在液化投资的公开报道，既非批准也非近期供给"
+    }
+  ],
+  "source_binding_id_url_check": "5/5",
+  "window_status": "PASS_ALL_ADMITTED_SOURCES_EXACT_CLOCK_AND_TIMEZONE",
+  "source_matrix_status": "PASS_WITH_EXPLICIT_PRICE_AND_LPG_GAPS",
+  "unsupported_core_claims": 0,
+  "unverified_source_count": 0,
+  "unverified_external_source_count": 0,
+  "guessed_url_count": 0,
+  "encoding_integrity_status": "PASS_PUBLIC_V4_FILES",
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "Reuters原文盘中时点、WSJ盘中、上期能源交易日、CME与ICE同月口径、前一正式日报",
+      "admitted": [
+        "E02",
+        "E03"
+      ],
+      "excluded_or_limited": "只纳真实同时间两项盘中基准，WSJ仅旁证方向；缺同时点可比Henry Hub/TTF/JKM。"
+    },
+    {
+      "channel": "D",
+      "checked": "Enercast日期气日原表、LNG船期隆众原页、金联创原页、天津原报版面及政务转载、Reuters及FT项目披露",
+      "admitted": [
+        "E01",
+        "E05"
+      ],
+      "excluded_or_limited": "排程非装船；天津政务所见发布时间07:44在左窗前，隆众/金联创原船期正文受限；仅确认项目报道，不确认FID。"
+    },
+    {
+      "channel": "A",
+      "checked": "重庆交易中心720号原文、上交及交易中心公开成交、应急管理部、隆众运费原页",
+      "admitted": [],
+      "excluded_or_limited": "原料气720号权威网页只标日期，留背景；预定竞价在窗后；缺当窗华南等地同口径真实成交。"
+    },
+    {
+      "channel": "B",
+      "checked": "隆众全国液化气午评、金联创安徽/高栏原页与挂牌目录、重庆交易中心正式历史成交",
+      "admitted": [],
+      "excluded_or_limited": "午评正文要求登录且公开部分只为自动摘要，价格原件受限；不据计划到港或跨品级比价。"
+    },
+    {
+      "channel": "E",
+      "checked": "应急管理部原文可见18:18及其同页PubDate；对照财联社快讯",
+      "admitted": [
+        "E04"
+      ],
+      "excluded_or_limited": "会商部署非已发生停供，不作价格或到库证据。"
+    }
+  ],
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "只纳真实同时间两项盘中基准，WSJ仅旁证方向；缺同时点可比Henry Hub/TTF/JKM。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "排程非装船；天津政务所见发布时间07:44在左窗前，隆众/金联创原船期正文受限；仅确认项目报道，不确认FID。"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "原料气720号权威网页只标日期，留背景；预定竞价在窗后；缺当窗华南等地同口径真实成交。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "午评正文要求登录且公开部分只为自动摘要，价格原件受限；不据计划到港或跨品级比价。"
+    }
+  ],
+  "date_only_context_excluded": [
+    "重庆交易中心720号只能核实日期，不借后发网页时钟；仅列背景观察",
+    "未采用订阅或验证拦截页面的搜索摘录或自动摘要作证据",
+    "前一交易日结算只作正式历史对照"
+  ],
+  "historical_references_not_current": [
+    {
+      "basis": "美国12/11交易日结算，12/12日报原价",
+      "source_url": "https://www.cls.cn/detail/2560329"
+    },
+    {
+      "basis": "美国12/11交易日亨利港，12/12日报同口径参照",
+      "source_url": "https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc"
+    }
+  ],
+  "candidate_files_sha256": {
+    "evidence.json": "7496b13e2c7400b670743b09eefa8ae97533beebdff398e99ce00701b9aa837e",
+    "evidence_ledger_v2_2026-12-14.csv": "1f5c4910f7c7cf107d929ce8151c088aeb3051e60efd2482503da1950bc0f3f0",
+    "public_core.md": "0ef833e24bcfb33f4214c6ad6bde5a824c15bfa84cb7ee96ae78cf56109d7107"
+  },
+  "frozen_at": "2026-12-14T02:33:59.188547+00:00",
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "consumer_status": "NOT_RUN_AT_FREEZE",
+  "reader_status": "NOT_RUN_AT_FREEZE",
+  "work_may_rewrite": false,
+  "strict_v2_ledger_status": "PASS",
+  "evidence_status": "PASS",
+  "policy_drift_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "numeric_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "post_run_self_audit_status": "PASS",
+  "native_gate_execution": {
+    "v4": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "b113cb05330f72bc146059b38d227ae09335a103a15edb6f3a455dda8713eec2"
+    },
+    "policy": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "d14ad85431a837ed3fc93008cf616ac5331ca8e9d811ea3e3cb81f3bfa22226c"
+    },
+    "citation": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "citation.json",
+      "receipt_sha256": "a97a99b434d0f7991451631e427342fb01febfe24d97f2bf0cf37dfb0106ae42"
+    },
+    "evidence": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "evidence.json",
+      "receipt_sha256": "83887a18ea4253102513703b6c41083b7176d733f04c5923d8d4f34db9ebd771"
+    },
+    "temporal": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "temporal.stdout",
+      "receipt_sha256": "c82ffad03e07a58c810e8a67a84e24b47f5a8540b7ae67ba8a4313f2798ccdad"
+    },
+    "content": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "content.stdout",
+      "receipt_sha256": "383bd6d90dbfe93aac3dec4e33199baafbe98f7851024fe97041d31d22ff9179"
+    },
+    "encoding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "encoding.json",
+      "receipt_sha256": "4d1756157d7445fdacb4d65264ae427f09e5d14ed95eed80725f4e7269a497e9"
+    },
+    "window_structure_and_binding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "binding.json",
+      "receipt_sha256": "b0d4e75852f538f81c8e1e9c792f49b0373b31c575f3a10654dccf40493d3cd0"
+    },
+    "numeric": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "daily_numeric_integrity_validation_20261214.md",
+      "receipt_sha256": "4e00e8c6cc5aa795591123e784f3d2b4b4ac268b9c96b9a7b0cc0e12b888a6af"
+    }
+  },
+  "non_governing_diagnostics": {
+    "legacy_source_acquisition_audit": "LEGACY_REQUIRES_PRE_V4_S_SOURCE_TABLE; V4 uses Evidence and inline identity gates; not a substituted PASS"
+  },
+  "date": "2026-12-14",
+  "automation_id": "6b177c14b29081918a8069f73f2ba871",
+  "started_at": "2026-12-14T02:27:59.604157Z",
+  "completed_at": "2026-12-14T02:35:24.037453+00:00",
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
+  "p2_status": "STAGED_NATIVE_VALIDATION_SEPARATE",
+  "candidate_readback_status": "PASS_EXACT_BASE64_SHA256_TWICE",
+  "producer_artifact_commit": "40d8e32660cbfe017443e5db4dfc79b0e70d1366",
+  "readback_rounds": 2,
+  "work_invocations": 0,
+  "work_quota_5h": "UNKNOWN",
+  "work_quota_7d": "UNKNOWN",
+  "failure_reason": null,
+  "failure_stage": null,
+  "verified_sources": [
+    {
+      "url": "https://mail.enercast.com/daily-summary/2026/12/13/",
+      "title": "Natural Gas Supply & Demand — December 13, 2026",
+      "publisher": "Enercast",
+      "publication_time": "2026-12-13T12:15:00+00:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "使用公共日期专页可核的当次生成/实质快照时点，不以烟囱式网站更新时间或气日午夜伪作首发。网页SHA256 8bee2e80b83d1c6b5f4ae8ee07acac26b3d360f22a66fbb429c0942545a72b64。"
+    },
+    {
+      "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
+      "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+      "publisher": "Reuters",
+      "publication_time": "2026-12-14T01:51:46+00:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "初发与本条盘中时间皆在窗内；只采该窗内盘中观察，不采以后更新。"
+    },
+    {
+      "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
+      "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+      "publisher": "Reuters",
+      "publication_time": "2026-12-14T01:51:46+00:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "同一具名原稿；报价观察01:10 UTC，报道首发01:51:46 UTC。"
+    },
+    {
+      "url": "https://www.mem.gov.cn/xw/bndt/202612/t20261213_742491.shtml",
+      "title": "国家防减救灾委办公室、应急管理部会商调度重点地区重点领域低温雨雪冰冻灾害防范应对工作",
+      "publisher": "中华人民共和国应急管理部",
+      "publication_time": "2026-12-13T18:18:00+08:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "用于提示履约证据核查，不作为天气情景定量输入。"
+    },
+    {
+      "url": "https://www.reuters.com/business/energy/exxon-approve-major-lng-plants-mozambique-papua-new-guinea-ft-reports-2026-12-13/",
+      "title": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports",
+      "publisher": "Reuters",
+      "publication_time": "2026-12-13T13:06:53+00:00",
+      "verification_method": "OPENED_EXACT_DOCUMENT",
+      "availability_boundary": "保留FT原始报道归因，不将路透发布时间赋给FT或公司；转述只证明公开报道内容，不证明项目已批准。"
+    }
+  ],
+  "candidate_files": [
+    {
+      "name": "evidence.json",
+      "bytes": 11949,
+      "sha256": "7496b13e2c7400b670743b09eefa8ae97533beebdff398e99ce00701b9aa837e",
+      "git_blob_sha": "1677bfdd205778e5e72bf098cedec193360dc0d9"
+    },
+    {
+      "name": "evidence_ledger_v2_2026-12-14.csv",
+      "bytes": 5945,
+      "sha256": "1f5c4910f7c7cf107d929ce8151c088aeb3051e60efd2482503da1950bc0f3f0",
+      "git_blob_sha": "8b2ef3aded79377671f29a24a64ead752553756a"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 9896,
+      "sha256": "77d45607de20058cec38590141778129f76f4232e4e97dc562bb23c8bd4fc6a6",
+      "git_blob_sha": "0cc09e97118c56a196af0e9f0f42253176aa6ef2"
+    },
+    {
+      "name": "public_core.md",
+      "bytes": 13829,
+      "sha256": "0ef833e24bcfb33f4214c6ad6bde5a824c15bfa84cb7ee96ae78cf56109d7107",
+      "git_blob_sha": "7a58c9f56f9b9b1fa5430471bbdf31c8bcb1f4bb"
+    }
+  ],
+  "files": {
+    "evidence.json": {
+      "sha256": "7496b13e2c7400b670743b09eefa8ae97533beebdff398e99ce00701b9aa837e",
+      "blob": "1677bfdd205778e5e72bf098cedec193360dc0d9"
+    },
+    "evidence_ledger_v2_2026-12-14.csv": {
+      "sha256": "1f5c4910f7c7cf107d929ce8151c088aeb3051e60efd2482503da1950bc0f3f0",
+      "blob": "8b2ef3aded79377671f29a24a64ead752553756a"
+    },
+    "manifest.json": {
+      "sha256": "77d45607de20058cec38590141778129f76f4232e4e97dc562bb23c8bd4fc6a6",
+      "blob": "0cc09e97118c56a196af0e9f0f42253176aa6ef2"
+    },
+    "public_core.md": {
+      "sha256": "0ef833e24bcfb33f4214c6ad6bde5a824c15bfa84cb7ee96ae78cf56109d7107",
+      "blob": "7a58c9f56f9b9b1fa5430471bbdf31c8bcb1f4bb"
+    }
+  },
+  "research_checkpoint": {
+    "status": "VERIFIED_RESEARCH_RETAINED",
+    "channels_completed": [
+      "C",
+      "D",
+      "A",
+      "B",
+      "E"
+    ],
+    "library_file_id": "libfile_1cb330f77ef48191a11683dbf67aa942",
+    "verified_sources": [
+      {
+        "url": "https://mail.enercast.com/daily-summary/2026/12/13/",
+        "title": "Natural Gas Supply & Demand — December 13, 2026",
+        "publisher": "Enercast",
+        "publication_time": "2026-12-13T12:15:00+00:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "使用公共日期专页可核的当次生成/实质快照时点，不以烟囱式网站更新时间或气日午夜伪作首发。网页SHA256 8bee2e80b83d1c6b5f4ae8ee07acac26b3d360f22a66fbb429c0942545a72b64。"
+      },
+      {
+        "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
+        "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+        "publisher": "Reuters",
+        "publication_time": "2026-12-14T01:51:46+00:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "初发与本条盘中时间皆在窗内；只采该窗内盘中观察，不采以后更新。"
+      },
+      {
+        "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
+        "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+        "publisher": "Reuters",
+        "publication_time": "2026-12-14T01:51:46+00:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "同一具名原稿；报价观察01:10 UTC，报道首发01:51:46 UTC。"
+      },
+      {
+        "url": "https://www.mem.gov.cn/xw/bndt/202612/t20261213_742491.shtml",
+        "title": "国家防减救灾委办公室、应急管理部会商调度重点地区重点领域低温雨雪冰冻灾害防范应对工作",
+        "publisher": "中华人民共和国应急管理部",
+        "publication_time": "2026-12-13T18:18:00+08:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "用于提示履约证据核查，不作为天气情景定量输入。"
+      },
+      {
+        "url": "https://www.reuters.com/business/energy/exxon-approve-major-lng-plants-mozambique-papua-new-guinea-ft-reports-2026-12-13/",
+        "title": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports",
+        "publisher": "Reuters",
+        "publication_time": "2026-12-13T13:06:53+00:00",
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "availability_boundary": "保留FT原始报道归因，不将路透发布时间赋给FT或公司；转述只证明公开报道内容，不证明项目已批准。"
+      }
+    ],
+    "verified_claims": [
+      {
+        "id": "E01",
+        "channel": "D",
+        "claim": "Enercast汇总美国LNG出口设施20.316十亿立方英尺/日管道排程量，比上一气日同排程轮次增加0.250十亿立方英尺/日。",
+        "url": "https://mail.enercast.com/daily-summary/2026/12/13/",
+        "support_excerpt": "原气日系列快照页脚 2026-12-13 12:15 UTC；Today’s Snapshot LNG Feedgas行及同轮次变化栏。",
+        "boundary": "公开管道排程，不是最终实际进气、货物装卸、出口量、船期、海关或价格。当日数据可能随轮次修订。"
+      },
+      {
+        "id": "E02",
+        "channel": "C",
+        "claim": "北京时间12月14日09:10，布伦特期货报85.42美元/桶，较上一交易日结算高0.65美元/桶。",
+        "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
+        "support_excerpt": "路透原稿的发布索引01:51:46 UTC；原正文盘中段写85.42美元/桶与01:10 GMT。",
+        "boundary": "早盘观察，不是当日结算、实货价格或同月价差；报道未逐一标注交割月。"
+      },
+      {
+        "id": "E03",
+        "channel": "C",
+        "claim": "北京时间12月14日09:10，WTI期货报77.71美元/桶，较上一交易日结算高0.51美元/桶。",
+        "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
+        "support_excerpt": "路透原稿发布索引01:51:46 UTC，同一盘中段WTI行列77.71及上涨0.51。",
+        "boundary": "早盘观察，不是收盘或同月价差；与同篇布伦特不是独立交叉来源。"
+      },
+      {
+        "id": "E04",
+        "channel": "E",
+        "claim": "应急管理部称12月13日组织相关部门和湖北、河南、安徽等省份会商，部署道路通行和能源民生保障。",
+        "url": "https://www.mem.gov.cn/xw/bndt/202612/t20261213_742491.shtml",
+        "support_excerpt": "原官网可见18:18并由同页PubDate明确18:18:00，北京时间；正文会商段和油气运保障段。",
+        "boundary": "部署不是实际断供、交易、库存或实际交通停运。"
+      },
+      {
+        "id": "E05",
+        "channel": "D",
+        "claim": "路透援引金融时报称埃克森美孚可能推进莫桑比克及巴布亚新几内亚两项LNG项目，联合估算接近450亿美元。",
+        "url": "https://www.reuters.com/business/energy/exxon-approve-major-lng-plants-mozambique-papua-new-guinea-ft-reports-2026-12-13/",
+        "support_excerpt": "实际打开路透报道的首段，带直接归因及计划/估算用语；发布时间为路透原文发布索引13:06:53 UTC。",
+        "boundary": "是据报道的可能投资决定，总额为估算；不是已批准FID、已投资本、已开工、产量或新增现货。"
+      }
+    ],
+    "source_gaps": [
+      {
+        "channel": "C",
+        "status": "DATA_GAP",
+        "reason": "只纳真实同时间两项盘中基准，WSJ仅旁证方向；缺同时点可比Henry Hub/TTF/JKM。"
+      },
+      {
+        "channel": "D",
+        "status": "DATA_GAP",
+        "reason": "排程非装船；天津政务所见发布时间07:44在左窗前，隆众/金联创原船期正文受限；仅确认项目报道，不确认FID。"
+      },
+      {
+        "channel": "A",
+        "status": "DATA_GAP",
+        "reason": "原料气720号权威网页只标日期，留背景；预定竞价在窗后；缺当窗华南等地同口径真实成交。"
+      },
+      {
+        "channel": "B",
+        "status": "DATA_GAP",
+        "reason": "午评正文要求登录且公开部分只为自动摘要，价格原件受限；不据计划到港或跨品级比价。"
+      }
+    ]
+  }
+}
