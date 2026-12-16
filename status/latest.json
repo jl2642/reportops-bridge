@@ -1,7 +1,7 @@
 {
   "schema_version": "REPORTOPS_R3_1_CHAT_STATUS_V1_5_SINGLE_SITE",
-  "scheduled_date": "2026-12-15",
-  "target_date": "2026-12-15",
+  "scheduled_date": "2026-12-16",
+  "target_date": "2026-12-16",
   "current_day_status": "FORMAL_PROMOTED__SITE_PUBLISHED",
   "scheduled_run_status": "DOT_SCHEDULED_PRODUCER__DOT_NATIVE_FORMALLY_PUBLISHED",
   "correction_backlog": {
@@ -29,13 +29,13 @@
   "signal_priority_status": "PASS_EDITORIAL_RANKING",
   "exact_v4_machine_structure_status": "PASS",
   "v4_public_depth_gate_status": "PASS",
-  "cjk_characters_actual": 2672,
-  "executive_cjk_actual": 218,
+  "cjk_characters_actual": 2356,
+  "executive_cjk_actual": 175,
   "key_signal_cjk_actual": 959,
   "signal_card_cjk_actual": [
-    337,
-    311,
-    302
+    303,
+    321,
+    322
   ],
   "china_chain_cjk_actual": 189,
   "global_energy_cjk_actual": 158,
@@ -45,32 +45,32 @@
   "privacy_status": "PASS",
   "window_status": "PASS_ALL_ADMITTED_SOURCES_EXACT_CLOCK_AND_TIMEZONE",
   "data_gap_boundary_status": "PASS",
-  "current_daily_public": "2026-12-15",
+  "current_daily_public": "2026-12-16",
   "current_weekly_public": "2026-W50",
   "formal_status": "FORMAL_PROMOTED",
   "canonical_promotion_performed": true,
   "site_publication_performed": true,
-  "public_site_version": 152,
+  "public_site_version": 153,
   "public_site_status": "SITE_PUBLISHED",
   "manifest_reconciliation_status": "FROZEN_PRODUCER_MANIFEST_RETAINED__FORMAL_STATE_FROM_V117",
-  "metadata_freshness": "PASS_V148_MIRROR_BYTE_PARITY",
-  "state_consistency_pointer_sha256": "af3b089fff3e72449c4fde67e0445c82bb792c622e86d2ccdddae32b0a6f88d4",
+  "metadata_freshness": "PASS_V149_MIRROR_BYTE_PARITY",
+  "state_consistency_pointer_sha256": "705053218694e9c9ff157458619a2505effedc341800e7bc4a8b08f5d4fa9e0c",
   "failure_stage": null,
   "failure_reason": null,
   "next_action": null,
-  "updated_at": "2026-12-15T02:43:22.181Z",
+  "updated_at": "2026-12-16T02:34:51.619Z",
   "queue_remaining": [],
   "pending_product": null,
   "manual_intervention_required": false,
-  "authority_package_sha256": "10c288f0257bae8e84e9b150499c8ef53c23864ff3e05b073ed75d30b1b0421c",
+  "authority_package_sha256": "a7ce4d2361cd45803d45157cd8e1155b684412f933be97789d7e2ffe69e06a24",
   "queue_initial": [
     "2026-12-12"
   ],
   "products_preflighted": [
-    "2026-12-15"
+    "2026-12-16"
   ],
   "products_promoted": [
-    "2026-12-15"
+    "2026-12-16"
   ],
   "products_blocked_local": [],
   "eligible_unpublished_products": [],
@@ -86,7 +86,7 @@
     "producer_automation_restored": true,
     "prior_2026_09_26_correction_preserved": true
   },
-  "real_remote_readback_status": "PASS_14_OF_14_DAILY_20261215",
+  "real_remote_readback_status": "PASS_14_OF_14_DAILY_20261216",
   "download_sha_status": "PASS_EXACT",
   "public_daily_2026_09_25_download_sha256": "3751ca19db9b690c9b9ac15f1314431df8b0cc1fc32f5d120107a20a731fc281",
   "public_weekly_2026_w38_download_sha256": "b328db513afe5011ea3ab9e6b583f0d1a668e394a1fce149d9b6f99ea440dc52",
@@ -136,7 +136,7 @@
   "public_weekly_2026_w39_download_sha256": "4a0d029702d79447028235e7ad856d9f13d09ea601995a817a4e9111b76441e2",
   "run_started_at": "2026-12-13T02:31:56.118678Z",
   "continuity_scan_status": "PASS__ALL_DUE_DATES_ACCOUNTED",
-  "current_daily_public_at_start": "2026-12-14",
+  "current_daily_public_at_start": "2026-12-15",
   "expected_dates": [
     "2026-10-02",
     "2026-10-03"
@@ -152,10 +152,10 @@
   ],
   "oldest_pending_date": null,
   "products_completed_this_run": [
-    "2026-12-15"
+    "2026-12-16"
   ],
   "github_write_status": "UPDATED_AND_READBACK_PASS",
-  "github_readback_status": "V148_V152_TARGET_BOUND_RUNTIME",
+  "github_readback_status": "V149_V153_TARGET_BOUND_RUNTIME",
   "concurrency_reconciliation": {
     "detected": true,
     "issue": "LATE_HEARTBEAT_STALE_STATUS_OVERWRITE_FROM_IN_FLIGHT_10_15_RUN",
@@ -173,11 +173,11 @@
   "public_daily_2026_09_30_download_sha256": "c9cb876285ccf713b651bfc8b551c2fad8525e7149979fc6388ceb507724014d",
   "public_daily_2026_10_01_download_sha256": "98851fc1d8897fd2402c53b9e457a31e1cbc4136c48f4c2f58b5574289e18725",
   "authority_sha_runtime_reconciliation": {
-    "authority": "10c288f0257bae8e84e9b150499c8ef53c23864ff3e05b073ed75d30b1b0421c",
-    "sidecar": "10c288f0257bae8e84e9b150499c8ef53c23864ff3e05b073ed75d30b1b0421c",
+    "authority": "a7ce4d2361cd45803d45157cd8e1155b684412f933be97789d7e2ffe69e06a24",
+    "sidecar": "a7ce4d2361cd45803d45157cd8e1155b684412f933be97789d7e2ffe69e06a24",
     "status": "PASS"
   },
-  "runtime_sync_status": "V148_DAILY_20261215__SITE_V152_REMOTE_VERIFIED",
+  "runtime_sync_status": "V149_DAILY_20261216__SITE_V153_REMOTE_VERIFIED",
   "recovery_provenance_2026_10_02": {
     "mode": "BOUNDED_INTERACTIVE_CONTINUITY_RECOVERY",
     "original_scheduled_run_observed": true,
@@ -276,9 +276,9 @@
     "historical_rule_cross_check": "PASS__2026-09-27_AND_2026-09-28_USE_SAME_TERMINAL_LF_NORMALIZATION"
   },
   "monthly_2026_09_exact_source_status": "PASS__LIBRARY_CHAT_FINAL_R3_PRESERVED",
-  "current_daily_canonical": "2026-12-15",
+  "current_daily_canonical": "2026-12-16",
   "current_quarterly_public": "2026-Q3",
-  "library_sidecar_sha256": "10c288f0257bae8e84e9b150499c8ef53c23864ff3e05b073ed75d30b1b0421c",
+  "library_sidecar_sha256": "a7ce4d2361cd45803d45157cd8e1155b684412f933be97789d7e2ffe69e06a24",
   "stale_views": [],
   "candidate_2026_10_05": {
     "product_status": "PUBLIC_CORE_ACCEPTED_PENDING_WORK",
@@ -471,26 +471,26 @@
     "root_cause": "UNKNOWN__SCHEDULED_RUN_HISTORY_UNAVAILABLE"
   },
   "current_annual_public": "NO_FORMAL_2026_PRODUCT",
-  "last_updated": "2026-12-15T02:43:22.181Z",
+  "last_updated": "2026-12-16T02:34:51.619Z",
   "final_closure_status": "R6_FORMAL_T11_PASS",
   "status": "FORMAL_PROMOTED__SITE_PUBLISHED",
-  "public_site_publication_receipt_status": "V152_LIVE_VERIFIED",
+  "public_site_publication_receipt_status": "V153_LIVE_VERIFIED",
   "public_daily_2026_10_13_download_sha256": "9f208040c99e46ce8752577be3b77387592d25776f3fb89940e91f727add246d",
   "public_weekly_2026_w41_download_sha256": "cc05e865be0ca86e17d9ca1c83a5f5a77d67b9f176a8058edf5482921f911fc0",
-  "upstream_producer_status": "DOT_NATURAL_1030_20261215__FORMALLY_CONSUMED",
+  "upstream_producer_status": "DOT_NATURAL_1030_20261216__FORMALLY_CONSUMED",
   "producer_gap": [],
   "stable_operation_accepted": false,
   "public_remote_readback": {
-    "current_daily": "2026-12-15",
+    "current_daily": "2026-12-16",
     "current_weekly": "2026-W50",
     "homepage": "PASS",
     "daily_archive": "PASS",
     "target_body": "PASS",
     "download_center": "PASS",
-    "html_comparison": "VERIFIED_KNOWN_HOST_TRANSPORT_OR_EXACT",
-    "target_zip_sha256": "37613db711580e93fd5267a8dfaf4c43ee7833e8a384dc36d8471fa708a5036d",
+    "html_comparison": "EXACT_OR_VERIFIED_KNOWN_HOST_TRANSPORT_ONLY",
+    "target_zip_sha256": "6f5acdbe8b96e875393637da1fa3c95a38b03e8692b5a173a7ca093b08cd98d5",
     "target_zip_exact_bytes": true,
-    "historical_source_bytes": "PASS_968_UNCHANGED",
+    "historical_source_bytes": "PASS_972_UNCHANGED",
     "legacy_historical_zip_remote_sha": "PASS_4_OF_4_EXACT",
     "legacy_html_transport": "PASS_4_OF_4_KNOWN_TRANSPORT_OR_EXACT"
   },
@@ -498,7 +498,7 @@
   "public_daily_2026_10_14_download_sha256": "7198e935f91376c06aad940c241be3066617a338a4e6977e3edacd42295927fd",
   "public_daily_2026_10_15_download_sha256": "85bf61157397670325c5c7cfb7853e1436f69c99efacad464ceb55678954b00b",
   "authority_sha_runtime_reconciliation_status": "PASS",
-  "current_derived_views_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V148",
+  "current_derived_views_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V149",
   "producer_automation_status": "UNATTENDED_RELIABILITY_NOT_ACCEPTED",
   "public_daily_2026_10_16_download_sha256": "5ee3f31227ba541f8e3b79a6045c5f25dd13d9c066322327bbf7354b366896ba",
   "public_daily_2026_10_17_download_sha256": "c5da3880a3439a600d27939eaa94df9cfdaf21687fc640813ca552e8073db5e0",
@@ -526,7 +526,7 @@
     "completed_at": "2026-10-19T05:17:35.424Z"
   },
   "preflight_blocker_matrix_as_of": "2026-10-19T12:33:36+08:00__HISTORICAL_PRIOR_WORK_PREFLIGHT_DO_NOT_USE_FOR_2026_10_20",
-  "current_daily": "2026-12-15",
+  "current_daily": "2026-12-16",
   "current_weekly": "2026-W50",
   "public_daily_2026_10_20_download_sha256": "e6451e584fea7e43109aae2553c06c5b7fcfdc7353d6e73f8e03e3e2ecb0b93c",
   "public_weekly_2026_w42_download_sha256": "c240fd90c92fc3f61e54a0fc888c821c369cc0bac67e69ae6169d93f22855132",
@@ -609,7 +609,7 @@
   "site_failure_reason": null,
   "remote_zip_verification": {
     "status": "PASS",
-    "last_verified_site_version": 152,
+    "last_verified_site_version": 153,
     "sha256": {
       "2026-12-05": "a61b3bca0b7c871c73686f813ccaf958181927fb60f86ae6c4152084484e798f",
       "2026-12-06": "a87ffcc62e5e9c0ecd91ff54ad4ad95fc1654d3b36eb1004ecd577422f4211de",
@@ -619,22 +619,23 @@
       "2026-12-11": "c6a44a958e859db3c9747f78d125990aa7542579398d8a7825bd769c0958ee8b",
       "2026-12-12": "d64d5d6d41ea91afacee09881eb570401179673d6a0b649bab12646ce20c8ebd",
       "2026-12-14": "0e66ca995d9b6a1812110dc4e9646f184064f7f08b229d5babf988b2bd05ac48",
-      "2026-12-15": "37613db711580e93fd5267a8dfaf4c43ee7833e8a384dc36d8471fa708a5036d"
+      "2026-12-15": "37613db711580e93fd5267a8dfaf4c43ee7833e8a384dc36d8471fa708a5036d",
+      "2026-12-16": "6f5acdbe8b96e875393637da1fa3c95a38b03e8692b5a173a7ca093b08cd98d5"
     }
   },
   "current_before": {
-    "daily": "2026-12-14",
-    "weekly": "2026-W50",
-    "monthly": "2026-11",
-    "quarterly": "2026-Q3"
-  },
-  "current_after": {
     "daily": "2026-12-15",
     "weekly": "2026-W50",
     "monthly": "2026-11",
     "quarterly": "2026-Q3"
   },
-  "current_pointer_sha256": "af3b089fff3e72449c4fde67e0445c82bb792c622e86d2ccdddae32b0a6f88d4",
+  "current_after": {
+    "daily": "2026-12-16",
+    "weekly": "2026-W50",
+    "monthly": "2026-11",
+    "quarterly": "2026-Q3"
+  },
+  "current_pointer_sha256": "705053218694e9c9ff157458619a2505effedc341800e7bc4a8b08f5d4fa9e0c",
   "w43_work_preflight": {
     "chat_final_assets_readback": "PASS_11_OF_11",
     "round2_report_sha256": "05ca5e6d1c98d8cbbdc82503154cb81f312cff0b52cd953b016b8eabb5b8ac85",
@@ -655,16 +656,16 @@
   "public_site_url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site",
   "candidate_products_pending_gates": [],
   "current_run_canonical_promotion_performed": true,
-  "current_run_authority_sha256": "10c288f0257bae8e84e9b150499c8ef53c23864ff3e05b073ed75d30b1b0421c",
-  "current_run_pointer_sha256": "af3b089fff3e72449c4fde67e0445c82bb792c622e86d2ccdddae32b0a6f88d4",
+  "current_run_authority_sha256": "a7ce4d2361cd45803d45157cd8e1155b684412f933be97789d7e2ffe69e06a24",
+  "current_run_pointer_sha256": "705053218694e9c9ff157458619a2505effedc341800e7bc4a8b08f5d4fa9e0c",
   "stability_status": "LONG_TERM_STABILITY_NOT_ACCEPTED",
   "external_mirror_readback_status": "PASS_15_OF_15_EXACT",
   "stable_operation_status": "NATURAL_RUN_ACCEPTANCE_PENDING",
-  "derived_state_completeness_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V148",
+  "derived_state_completeness_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V149",
   "correction_backlog_status": "HISTORICAL_DAILY_AND_SITE_BACKLOG_ZERO_AS_OF_2026_11_13",
   "site_source_preparation": {
     "status": "PUSHED_AND_PACKAGED_SAME_ORIGINAL_SITE",
-    "source_commit": "23ec7a94d7644fb167d053e9811603c00cf216a3",
+    "source_commit": "77c5218e2a5bb5b98bd3dab28e7555dec8faeac9",
     "project_id": "appgprj_6a5893ab380c8191b03a261860f67102",
     "static_directory": "dist"
   },
@@ -788,13 +789,13 @@
   },
   "weekly_status": "FORMAL_CANONICAL_PUBLISHED",
   "site_status": "SITE_PUBLISHED",
-  "package_status": "FORMAL_CURRENT_2026_12_15",
+  "package_status": "FORMAL_CURRENT_2026_12_16",
   "pending_work_runtime_formalization": false,
   "site_deployment_receipt": {
-    "id": "appgdep_6b20a90dffe88191b08b0bac65fbedf1",
+    "id": "appgdep_6b21f8a911e08191b9dcfe067a7549b9",
     "project_id": "appgprj_6a5893ab380c8191b03a261860f67102",
     "title": "能源周期报告中心·分享版",
-    "version_id": "appgprj_6a5893ab380c8191b03a261860f67102~appgver_ec52f99778688191af8ce4e33982c66b",
+    "version_id": "appgprj_6a5893ab380c8191b03a261860f67102~appgver_66065d49ac9c81919db7b9b2c4b43a99",
     "type": "publish",
     "status": "succeeded",
     "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site",
@@ -803,11 +804,11 @@
     "provider_deployment_id": "ljjx2020--energy-cycle-report-share",
     "failure_message": null,
     "env_set_revision": 0,
-    "updated_at": "2026-12-15T02:42:28.350398+00:00"
+    "updated_at": "2026-12-16T02:34:24.710917+00:00"
   },
   "remaining_product_debt": [],
   "current_run_promoted_products": [
-    "2026-12-15"
+    "2026-12-16"
   ],
   "daily_reconsumed_this_run": false,
   "public_daily_2026_11_02_download_sha256": "dbc114f8d061c0bc60c6f0b5c81f28d8a8c71dc391d2ccd23d528d9642af347c",
@@ -5086,5 +5087,28 @@
     "work_launched": false,
     "checked_at": "2026-12-15T02:43:22.181Z"
   },
-  "public_daily_2026_12_15_download_sha256": "37613db711580e93fd5267a8dfaf4c43ee7833e8a384dc36d8471fa708a5036d"
+  "public_daily_2026_12_15_download_sha256": "37613db711580e93fd5267a8dfaf4c43ee7833e8a384dc36d8471fa708a5036d",
+  "post_commit_reconciliation_20261216": {
+    "target_date": "2026-12-16",
+    "authority_version": 149,
+    "authority_file_id": "file_00000000c90882129367cbe51139736d",
+    "authority_sha256": "a7ce4d2361cd45803d45157cd8e1155b684412f933be97789d7e2ffe69e06a24",
+    "pointer_sha256": "705053218694e9c9ff157458619a2505effedc341800e7bc4a8b08f5d4fa9e0c",
+    "site_version": 153,
+    "site_deployment_id": "appgdep_6b21f8a911e08191b9dcfe067a7549b9",
+    "site_source_commit": "77c5218e2a5bb5b98bd3dab28e7555dec8faeac9",
+    "remote_zip_sha256": "6f5acdbe8b96e875393637da1fa3c95a38b03e8692b5a173a7ca093b08cd98d5",
+    "formal_status": "FORMAL_PROMOTED",
+    "site_status": "SITE_PUBLISHED",
+    "mirror_readback": "15/15",
+    "p8g_precommit": "10/10 PASS",
+    "p8g_commit_verification": "10/10 PASS",
+    "target_browser": "NOT_RUN",
+    "visual_disposition": "INHERITED_LOW_RISK_DAILY",
+    "remote_html_transport": "EXACT_OR_VERIFIED_KNOWN_HOST_TRANSPORT_ONLY",
+    "execution_mode": "DOT_NATIVE_FORMAL_RELEASE",
+    "work_launched": false,
+    "checked_at": "2026-12-16T02:34:51.619Z"
+  },
+  "public_daily_2026_12_16_download_sha256": "6f5acdbe8b96e875393637da1fa3c95a38b03e8692b5a173a7ca093b08cd98d5"
 }
