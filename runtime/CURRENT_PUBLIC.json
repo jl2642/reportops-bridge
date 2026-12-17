@@ -1,7 +1,7 @@
 {
   "schema_version": "REPORTOPS_PUBLIC_RUNTIME_CURRENT_V1",
   "status": "FORMAL_PROMOTED__SITE_PUBLISHED",
-  "current_daily_public": "2026-12-16",
+  "current_daily_public": "2026-12-17",
   "current_weekly_public": "2026-W50",
   "current_monthly_public": "2026-11",
   "current_quarterly_public": "2026-Q3",
@@ -11,23 +11,23 @@
   "scheduled_work_consumer_time_local": "12:30",
   "live_site_mode": "SINGLE_SITE_V4_PUBLIC",
   "private_site_status": "RETIRED_FROM_LIVE_OPERATION",
-  "public_site_version": 153,
+  "public_site_version": 154,
   "public_site_url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site",
   "public_remote_readback": {
-    "current_daily": "2026-12-16",
+    "current_daily": "2026-12-17",
     "current_weekly": "2026-W50",
     "homepage": "PASS",
     "daily_archive": "PASS",
     "target_body": "PASS",
     "download_center": "PASS",
     "html_comparison": "EXACT_OR_VERIFIED_KNOWN_HOST_TRANSPORT_ONLY",
-    "target_zip_sha256": "6f5acdbe8b96e875393637da1fa3c95a38b03e8692b5a173a7ca093b08cd98d5",
+    "target_zip_sha256": "dda7a9bbe63b495ea485132131774ffd1bc6f731e5ee0ab0726486c3d97401a0",
     "target_zip_exact_bytes": true,
-    "historical_source_bytes": "PASS_972_UNCHANGED",
+    "historical_source_bytes": "PASS_976_UNCHANGED",
     "legacy_historical_zip_remote_sha": "PASS_4_OF_4_EXACT",
     "legacy_html_transport": "PASS_4_OF_4_KNOWN_TRANSPORT_OR_EXACT"
   },
-  "authority_package_sha256": "a7ce4d2361cd45803d45157cd8e1155b684412f933be97789d7e2ffe69e06a24",
+  "authority_package_sha256": "2d2c925df78747099c14f330d21a70ce519918482fc5e1292ea413b4e3669582",
   "github_role": "PUBLIC_SAFE_BRIDGE",
   "canonical_authority": "LIBRARY",
   "daily_runtime_contract_current": "V1_5_FORMAL_AUTHORITY",
@@ -37,17 +37,17 @@
   "pending_work_runtime_formalization": false,
   "final_closure_status": "R6_FORMAL_T11_PASS",
   "pending_product": null,
-  "last_updated": "2026-12-16T02:34:51.619Z",
+  "last_updated": "2026-12-17T02:35:28.077Z",
   "deployment_state_ref": "runtime/DEPLOYMENT_STATE.json",
-  "metadata_freshness": "PASS_V149_MIRROR_BYTE_PARITY",
-  "state_consistency_pointer_sha256": "705053218694e9c9ff157458619a2505effedc341800e7bc4a8b08f5d4fa9e0c",
+  "metadata_freshness": "PASS_V150_MIRROR_BYTE_PARITY",
+  "state_consistency_pointer_sha256": "0e31aa76f64deadac65fc9dbd24b63fe58f5d20f877997566a7d1435a85163d9",
   "stale_views": [],
   "queue_remaining": [],
   "eligible_unpublished_products": [],
   "correction_backlog_status": "HISTORICAL_DAILY_AND_SITE_BACKLOG_ZERO_AS_OF_2026_11_13",
   "manifest_reconciliation_status": "FROZEN_PRODUCER_MANIFEST_RETAINED__FORMAL_STATE_FROM_V117",
   "measurement_parity_status": "PASS_AUTHORITY_CONSUMER_ACTUALS",
-  "derived_state_completeness_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V149",
+  "derived_state_completeness_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V150",
   "stable_operation_accepted": false,
   "public_weekly_2026_w38_download_sha256": "b328db513afe5011ea3ab9e6b583f0d1a668e394a1fce149d9b6f99ea440dc52",
   "higher_cycle_dependency_state": "W50_DAILY_7_OF_7__FORMAL_PROMOTED__SITE_PUBLISHED",
@@ -59,17 +59,17 @@
   "public_daily_2026_09_30_download_sha256": "c9cb876285ccf713b651bfc8b551c2fad8525e7149979fc6388ceb507724014d",
   "public_daily_2026_10_01_download_sha256": "98851fc1d8897fd2402c53b9e457a31e1cbc4136c48f4c2f58b5574289e18725",
   "authority_sha_runtime_reconciliation": {
-    "authority": "a7ce4d2361cd45803d45157cd8e1155b684412f933be97789d7e2ffe69e06a24",
-    "sidecar": "a7ce4d2361cd45803d45157cd8e1155b684412f933be97789d7e2ffe69e06a24",
+    "authority": "2d2c925df78747099c14f330d21a70ce519918482fc5e1292ea413b4e3669582",
+    "sidecar": "2d2c925df78747099c14f330d21a70ce519918482fc5e1292ea413b4e3669582",
     "status": "PASS"
   },
   "public_daily_2026_10_02_download_sha256": "9a45fcf57e9048c524ab0f1ebdbb547a6eeb34fbe23821f5cf43e252c4ed9237",
-  "current_daily_canonical": "2026-12-16",
-  "library_sidecar_sha256": "a7ce4d2361cd45803d45157cd8e1155b684412f933be97789d7e2ffe69e06a24",
+  "current_daily_canonical": "2026-12-17",
+  "library_sidecar_sha256": "2d2c925df78747099c14f330d21a70ce519918482fc5e1292ea413b4e3669582",
   "current_package_site_publication_performed": true,
-  "runtime_sync_status": "V149_DAILY_20261216__SITE_V153_REMOTE_VERIFIED",
+  "runtime_sync_status": "V150_DAILY_20261217__SITE_V154_REMOTE_VERIFIED",
   "stable": false,
-  "updated_at": "2026-12-16T02:34:51.619Z",
+  "updated_at": "2026-12-17T02:35:28.077Z",
   "public_weekly_2026_w40_download_sha256": "7d5d10199df404c830519bf51f4639196e4d3c8256416b4362a65d640fd5c49e",
   "public_daily_2026_10_04_download_sha256": "e34a69cb519d7db802c80f20e56387358953f22667d170bd7136982150568f78",
   "failure_stage": null,
@@ -92,42 +92,42 @@
   "current_annual_public": "NO_FORMAL_2026_PRODUCT",
   "canonical_promotion_performed": true,
   "public_site_status": "SITE_PUBLISHED",
-  "real_remote_readback_status": "PASS_14_OF_14_DAILY_20261216",
+  "real_remote_readback_status": "PASS_14_OF_14_DAILY_20261217",
   "download_sha_status": "PASS_EXACT",
   "reportops_status": "R6_FORMAL_T11_PASS",
   "site_publication_performed": true,
-  "public_site_publication_receipt_status": "V153_LIVE_VERIFIED",
+  "public_site_publication_receipt_status": "V154_LIVE_VERIFIED",
   "next_action": null,
   "public_daily_2026_10_13_download_sha256": "9f208040c99e46ce8752577be3b77387592d25776f3fb89940e91f727add246d",
   "public_weekly_2026_w41_download_sha256": "cc05e865be0ca86e17d9ca1c83a5f5a77d67b9f176a8058edf5482921f911fc0",
-  "upstream_producer_status": "DOT_NATURAL_1030_20261216__FORMALLY_CONSUMED",
+  "upstream_producer_status": "DOT_NATURAL_1030_20261217__FORMALLY_CONSUMED",
   "producer_gap": [],
-  "scheduled_date": "2026-12-16",
-  "target_date": "2026-12-16",
+  "scheduled_date": "2026-12-17",
+  "target_date": "2026-12-17",
   "current_day_status": "FORMAL_PROMOTED__SITE_PUBLISHED",
   "formal_status": "FORMAL_PROMOTED",
   "download_integrity": "PASS_REMOTE_BYTES_SHA256",
   "public_daily_2026_10_14_download_sha256": "7198e935f91376c06aad940c241be3066617a338a4e6977e3edacd42295927fd",
   "products_preflighted": [
-    "2026-12-16"
+    "2026-12-17"
   ],
   "products_promoted": [
-    "2026-12-16"
+    "2026-12-17"
   ],
   "products_blocked_local": [],
   "products_deferred_dependency": [],
   "preflight_blocker_matrix": [],
   "last_work_reconciled_at": "2026-12-01T04:53:49.834Z",
   "public_daily_2026_10_15_download_sha256": "85bf61157397670325c5c7cfb7853e1436f69c99efacad464ceb55678954b00b",
-  "current_derived_views_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V149",
+  "current_derived_views_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V150",
   "producer_automation_status": "UNATTENDED_RELIABILITY_NOT_ACCEPTED",
   "public_daily_2026_10_16_download_sha256": "5ee3f31227ba541f8e3b79a6045c5f25dd13d9c066322327bbf7354b366896ba",
   "public_daily_2026_10_17_download_sha256": "c5da3880a3439a600d27939eaa94df9cfdaf21687fc640813ca552e8073db5e0",
-  "current_daily": "2026-12-16",
+  "current_daily": "2026-12-17",
   "current_weekly": "2026-W50",
   "public_daily_2026_10_20_download_sha256": "e6451e584fea7e43109aae2553c06c5b7fcfdc7353d6e73f8e03e3e2ecb0b93c",
   "public_weekly_2026_w42_download_sha256": "c240fd90c92fc3f61e54a0fc888c821c369cc0bac67e69ae6169d93f22855132",
-  "github_readback_status": "V149_V153_TARGET_BOUND_RUNTIME",
+  "github_readback_status": "V150_V154_TARGET_BOUND_RUNTIME",
   "site_only_corrective_republish_required": false,
   "site_only_corrective_republish_receipt": {
     "status": "PASS_V113",
@@ -167,7 +167,7 @@
   "site_failure_reason": null,
   "remote_zip_verification": {
     "status": "PASS",
-    "last_verified_site_version": 153,
+    "last_verified_site_version": 154,
     "sha256": {
       "2026-12-05": "a61b3bca0b7c871c73686f813ccaf958181927fb60f86ae6c4152084484e798f",
       "2026-12-06": "a87ffcc62e5e9c0ecd91ff54ad4ad95fc1654d3b36eb1004ecd577422f4211de",
@@ -178,7 +178,8 @@
       "2026-12-12": "d64d5d6d41ea91afacee09881eb570401179673d6a0b649bab12646ce20c8ebd",
       "2026-12-14": "0e66ca995d9b6a1812110dc4e9646f184064f7f08b229d5babf988b2bd05ac48",
       "2026-12-15": "37613db711580e93fd5267a8dfaf4c43ee7833e8a384dc36d8471fa708a5036d",
-      "2026-12-16": "6f5acdbe8b96e875393637da1fa3c95a38b03e8692b5a173a7ca093b08cd98d5"
+      "2026-12-16": "6f5acdbe8b96e875393637da1fa3c95a38b03e8692b5a173a7ca093b08cd98d5",
+      "2026-12-17": "dda7a9bbe63b495ea485132131774ffd1bc6f731e5ee0ab0726486c3d97401a0"
     }
   },
   "current_pointer_sha256": "705053218694e9c9ff157458619a2505effedc341800e7bc4a8b08f5d4fa9e0c",
@@ -201,7 +202,7 @@
   },
   "candidate_products_pending_gates": [],
   "current_run_canonical_promotion_performed": true,
-  "current_run_authority_sha256": "a7ce4d2361cd45803d45157cd8e1155b684412f933be97789d7e2ffe69e06a24",
+  "current_run_authority_sha256": "2d2c925df78747099c14f330d21a70ce519918482fc5e1292ea413b4e3669582",
   "current_run_pointer_sha256": "705053218694e9c9ff157458619a2505effedc341800e7bc4a8b08f5d4fa9e0c",
   "stability_status": "LONG_TERM_STABILITY_NOT_ACCEPTED",
   "external_mirror_readback_status": "PASS_15_OF_15_EXACT",
@@ -282,13 +283,13 @@
   "authority_sha_runtime_reconciliation_status": "PASS",
   "remaining_product_debt": [],
   "current_run_promoted_products": [
-    "2026-12-16"
+    "2026-12-17"
   ],
   "daily_reconsumed_this_run": false,
   "queue_for_12_30_work": [],
   "oldest_pending_date": null,
   "products_completed_this_run": [
-    "2026-12-16"
+    "2026-12-17"
   ],
   "public_daily_2026_11_02_download_sha256": "dbc114f8d061c0bc60c6f0b5c81f28d8a8c71dc391d2ccd23d528d9642af347c",
   "public_daily_2026_11_01_download_sha256": "61ed9961ce667f2449d9bf6b2c07e752ef0a3621f6d96347360d67c8eca7a458",
@@ -3040,8 +3041,8 @@
   "execution_mode": "DOT_NATIVE_FORMAL_RELEASE",
   "reader_w44_compatibility_repair": "ORIGINAL_CITATION_MARKERS_PRESERVED__WEEKLY_NATIVE_CONTRACT_PASS",
   "current_weekly_canonical": "2026-W50",
-  "authority_version": 147,
-  "authority_file_id": "file_00000000434082a79a7b2446872a0439",
+  "authority_version": 150,
+  "authority_file_id": "file_00000000409081f68c00e101bc6e2716",
   "authority_commit_rule": "R3_SINGLE_AUTHORITY_CAS_ACTIVE",
   "current_read_rule": "PIN_AUTHORITY_VERSION_AND_INTERNAL_POINTER",
   "external_pointer_role": "REPAIRABLE_DERIVED_MIRROR",
@@ -3660,7 +3661,7 @@
     "site_source_commit": "ee292454ab523e1e74e0f219c654f8daa7c6a88e",
     "checked_at": "2026-12-14T05:50:51.101Z"
   },
-  "current_daily_public_at_start": "2026-12-15",
+  "current_daily_public_at_start": "2026-12-16",
   "post_commit_reconciliation_20261215": {
     "target_date": "2026-12-15",
     "authority_version": 148,
@@ -3706,5 +3707,9 @@
     "work_launched": false,
     "checked_at": "2026-12-16T02:34:51.619Z"
   },
-  "public_daily_2026_12_16_download_sha256": "6f5acdbe8b96e875393637da1fa3c95a38b03e8692b5a173a7ca093b08cd98d5"
+  "public_daily_2026_12_16_download_sha256": "6f5acdbe8b96e875393637da1fa3c95a38b03e8692b5a173a7ca093b08cd98d5",
+  "queue_initial": [
+    "2026-12-17"
+  ],
+  "public_daily_2026_12_17_download_sha256": "dda7a9bbe63b495ea485132131774ffd1bc6f731e5ee0ab0726486c3d97401a0"
 }
