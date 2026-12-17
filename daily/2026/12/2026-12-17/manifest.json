@@ -1,0 +1,253 @@
+{
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "target_date": "2026-12-17",
+  "window_start": "2026-12-16T10:00:00+08:00",
+  "window_end": "2026-12-17T10:00:00+08:00",
+  "scheduled_for": "2026-12-17T10:30:00+08:00",
+  "scheduled_for_utc": "2026-12-17T02:30:00Z",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
+  "production_provenance": "DOT_NATURAL_1030_20261217",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_queue_eligible": false,
+  "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
+  "authority_version": 149,
+  "producer_authority_version": 149,
+  "authority_file_id": "file_00000000c90882129367cbe51139736d",
+  "authority_sha256": "a7ce4d2361cd45803d45157cd8e1155b684412f933be97789d7e2ffe69e06a24",
+  "producer_authority_sha256": "a7ce4d2361cd45803d45157cd8e1155b684412f933be97789d7e2ffe69e06a24",
+  "authority_pointer_sha256": "705053218694e9c9ff157458619a2505effedc341800e7bc4a8b08f5d4fa9e0c",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "source_identity_gate_status": "PASS_V2",
+  "inline_citation_gate_status": "PASS",
+  "inline_clickable_evidence_count": 37,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "signal_card_count": 3,
+  "cjk_characters_actual": 2304,
+  "executive_cjk_actual": 162,
+  "key_signal_cjk_actual": 1033,
+  "china_chain_cjk_actual": 168,
+  "global_energy_cjk_actual": 133,
+  "industry_operator_cjk_actual": 179,
+  "signal_card_cjk_actual": [
+    337,
+    347,
+    340
+  ],
+  "ledger_column_count": 43,
+  "ledger_row_count": 6,
+  "evidence_record_count": 6,
+  "source_url_count_distinct": 4,
+  "window_eligible_unique_source_count": 4,
+  "window_eligible_evidence_record_count": 6,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "signal_priority_ranking": [
+    {
+      "rank": 1,
+      "evidence": [
+        "E01",
+        "E02",
+        "E04"
+      ],
+      "reason": "丙烷招标/评估和国内报价分化"
+    },
+    {
+      "rank": 2,
+      "evidence": [
+        "E03"
+      ],
+      "reason": "实质LNG承购变化，不代表当期货量"
+    },
+    {
+      "rank": 3,
+      "evidence": [
+        "E05",
+        "E06"
+      ],
+      "reason": "两种原油分别结算，和亚洲实货分开"
+    }
+  ],
+  "source_binding_id_url_check": "6/6",
+  "window_status": "PASS_ALL_ADMITTED_SOURCES_EXACT_CLOCK_AND_TIMEZONE",
+  "source_matrix_status": "PASS_WITH_EXPLICIT_PRICE_AND_LPG_GAPS",
+  "unsupported_core_claims": 0,
+  "unverified_source_count": 0,
+  "unverified_external_source_count": 0,
+  "guessed_url_count": 0,
+  "encoding_integrity_status": "PASS_PUBLIC_V4_FILES",
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "WSJ与Reuters原油结算；美气原稿交叉；公开JKM/TTF评估",
+      "admitted": [
+        "E05",
+        "E06"
+      ],
+      "excluded_or_limited": "只认各自结算；美气不同前值未匹配，LNG同月未闭。"
+    },
+    {
+      "channel": "D",
+      "checked": "Reuters及公司声明转载，核Texas LNG承购条款",
+      "admitted": [
+        "E03"
+      ],
+      "excluded_or_limited": "新承购替换开发商贸易份额；未证投产或当期船货。"
+    },
+    {
+      "channel": "A",
+      "checked": "iFind原价源；重庆CLP日期页；隆众LNG与交易中心",
+      "admitted": [
+        "E04"
+      ],
+      "excluded_or_limited": "iFind报价规格地区不明，CLP首发时点及实际交付缺证。"
+    },
+    {
+      "channel": "B",
+      "checked": "OPIS原文及JSON-LD，隆众分类报价与华东名单",
+      "admitted": [
+        "E01",
+        "E02"
+      ],
+      "excluded_or_limited": "招标、评估与实际交付分开；地区和至港成本不可混用。"
+    },
+    {
+      "channel": "E",
+      "checked": "EIA WPSR发布时间表、亚洲发电历史汇编",
+      "admitted": [],
+      "excluded_or_limited": "EIA未逐项绑定实际批次；历史季度汇编留作背景，不计当窗行情。"
+    }
+  ],
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "只认各自结算；美气不同前值未匹配，LNG同月未闭。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "新承购替换开发商贸易份额；未证投产或当期船货。"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "iFind报价规格地区不明，CLP首发时点及实际交付缺证。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "招标、评估与实际交付分开；地区和至港成本不可混用。"
+    }
+  ],
+  "date_only_context_excluded": [
+    "CLP仅观测日期；隆众列表未闭原文；亚洲跨地区汇编实际统计到9月，不当作新鲜市场数据。"
+  ],
+  "historical_references_not_current": [
+    {
+      "basis": "12月15日交易日原油结算83.17、76.08，仅作为前值",
+      "source_url": "https://www.wsj.com/finance/commodities-futures/oil-treads-water-as-supply-expectations-vie-with-war-risk-ce2c8c28"
+    },
+    {
+      "basis": "1至9月亚洲发电结构，非当期交易数据",
+      "source_url": "https://www.reuters.com/business/energy/war-driven-lng-squeeze-drives-up-asian-coal-power-even-china-uses-less-2026-12-16/"
+    }
+  ],
+  "candidate_files_sha256": {
+    "evidence.json": "af085af568090983833d4ba466875597adb42cdb0165b4bda08b29f451acf0c2",
+    "evidence_ledger_v2_2026-12-17.csv": "4d4d58500d44c39171be67cf08997ae20f231142e2691d3583e22f41856aa608",
+    "public_core.md": "8349a814c7759d9459f5d97ec9bc3029c8d3fb4e85f35edd4caf9b5ae33b2c9c"
+  },
+  "frozen_at": "2026-12-17T02:29:38.267210+00:00",
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "consumer_status": "NOT_RUN_AT_FREEZE",
+  "reader_status": "NOT_RUN_AT_FREEZE",
+  "work_may_rewrite": false,
+  "strict_v2_ledger_status": "PASS",
+  "evidence_status": "PASS",
+  "policy_drift_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "numeric_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "post_run_self_audit_status": "PASS",
+  "native_gate_execution": {
+    "v4": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "e75ae5d181f5b318a873a7f7f05eadf44ac372ff6d95d6dd0b5e78ac1d5b8cb1"
+    },
+    "policy": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "1821b1c362ee08f7e0f2c69e2605a4462467535d877985a61060df05e771ab33"
+    },
+    "citation": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "citation.json",
+      "receipt_sha256": "d2b6b9bb578d760c660b45f5e9657ab6414d20e2c81e9c4e8e196b19ac153c88"
+    },
+    "evidence": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "evidence.json",
+      "receipt_sha256": "6eb4a0136c6fc7bb581d3da91fe92c2263e218764b8a06fac13c178cafa18df0"
+    },
+    "temporal": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "temporal.stdout",
+      "receipt_sha256": "509a7cf885703759a6db93421c198c72e34b27102a35d85933c42a2959cf3e92"
+    },
+    "content": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "content.stdout",
+      "receipt_sha256": "50e61d996d0875b50a9dd86715c75dc12be5f7cffaa96382f1ae112c9015fca7"
+    },
+    "encoding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "encoding.json",
+      "receipt_sha256": "820707c17f647ae8a21340d45baf0c1c24f231346de7ace84dbb7d30bcc2bb81"
+    },
+    "window_structure_and_binding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "binding.json",
+      "receipt_sha256": "1b5c06ce1f148aa533f841519e9cbc24ee84ac6fec557514eb22d12f17df5bb5"
+    },
+    "numeric": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "daily_numeric_integrity_validation_20261217.md",
+      "receipt_sha256": "a916ee1f0306e37ced80fcf5f4bb6b7ef3738f43ae40130b44c910c5ae4ebf58"
+    }
+  },
+  "non_governing_diagnostics": {
+    "legacy_source_acquisition_audit": "LEGACY_REQUIRES_PRE_V4_S_SOURCE_TABLE; V4 uses Evidence and inline identity gates; not a substituted PASS"
+  }
+}
