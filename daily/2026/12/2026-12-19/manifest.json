@@ -1,0 +1,272 @@
+{
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "target_date": "2026-12-19",
+  "window_start": "2026-12-18T10:00:00+08:00",
+  "window_end": "2026-12-19T10:00:00+08:00",
+  "scheduled_for": "2026-12-19T10:30:00+08:00",
+  "scheduled_for_utc": "2026-12-19T02:30:00Z",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
+  "production_provenance": "DOT_NATURAL_1030_20261219",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_queue_eligible": false,
+  "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
+  "authority_version": 151,
+  "producer_authority_version": 151,
+  "authority_file_id": "file_00000000114c81fd8a37d8b4bc5a8dc9",
+  "authority_sha256": "f749ace138561cf647c6050c685c123fc62ab69c93723a041976cfd270b5d5c4",
+  "producer_authority_sha256": "f749ace138561cf647c6050c685c123fc62ab69c93723a041976cfd270b5d5c4",
+  "authority_pointer_sha256": "e01e5fecbc02460447f032700644f8a66002c9c6e63af08e7989ebfdac168df8",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "source_identity_gate_status": "PASS_V2",
+  "inline_citation_gate_status": "PASS",
+  "inline_clickable_evidence_count": 51,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "signal_card_count": 4,
+  "cjk_characters_actual": 2766,
+  "executive_cjk_actual": 189,
+  "key_signal_cjk_actual": 1296,
+  "china_chain_cjk_actual": 150,
+  "global_energy_cjk_actual": 153,
+  "industry_operator_cjk_actual": 150,
+  "signal_card_cjk_actual": [
+    347,
+    312,
+    326,
+    299
+  ],
+  "ledger_column_count": 43,
+  "ledger_row_count": 8,
+  "evidence_record_count": 8,
+  "source_url_count_distinct": 7,
+  "window_eligible_unique_source_count": 7,
+  "window_eligible_evidence_record_count": 8,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "signal_priority_ranking": [
+    {
+      "rank": 1,
+      "evidence": [
+        "E01"
+      ],
+      "reason": "完成实际保税LNG加注"
+    },
+    {
+      "rank": 2,
+      "evidence": [
+        "E02",
+        "E03"
+      ],
+      "reason": "民用气价格与交割口径分化"
+    },
+    {
+      "rank": 3,
+      "evidence": [
+        "E04"
+      ],
+      "reason": "国内管道现货真实成交周价"
+    },
+    {
+      "rank": 4,
+      "evidence": [
+        "E05"
+      ],
+      "reason": "亚洲保供框架的可执行边界"
+    }
+  ],
+  "source_binding_id_url_check": "8/8",
+  "window_status": "PASS_ALL_ADMITTED_SOURCES_EXACT_CLOCK_AND_TIMEZONE",
+  "source_matrix_status": "PASS_WITH_EXPLICIT_PRICE_AND_PHYSICAL_GAPS",
+  "unsupported_core_claims": 0,
+  "unverified_source_count": 0,
+  "unverified_external_source_count": 0,
+  "guessed_url_count": 0,
+  "encoding_integrity_status": "PASS_PUBLIC_V4_FILES",
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "财联社及新华社结算互核，WSJ纽约更新，Baker Hughes原表，亚洲JKM/TTF检索",
+      "admitted": [
+        "E06",
+        "E07",
+        "E08"
+      ],
+      "excluded_or_limited": "亚洲合格同卸期价格与运费未闭；盘中与结算分开。"
+    },
+    {
+      "channel": "D",
+      "checked": "中新社实际加注、华东接收站历史政府原报、金联创船期",
+      "admitted": [
+        "E01"
+      ],
+      "excluded_or_limited": "保税船燃不是当窗进口接卸；盐城累计消息此前已披露。"
+    },
+    {
+      "channel": "A",
+      "checked": "新华财经原文与机器时间，重庆CLP、上海挂牌、隆众华南及山西LNG",
+      "admitted": [
+        "E04"
+      ],
+      "excluded_or_limited": "国内槽车可交量未验证，重庆指数只有日期，隆众价格正文受限。"
+    },
+    {
+      "channel": "B",
+      "checked": "隆众山东日评、全国日评及华南午评",
+      "admitted": [
+        "E02",
+        "E03"
+      ],
+      "excluded_or_limited": "无跨区同一品级净价、完整全国逐票出库及成交量。"
+    },
+    {
+      "channel": "E",
+      "checked": "韩国主管部门原始PDF与JERA三月原公告",
+      "admitted": [
+        "E05"
+      ],
+      "excluded_or_limited": "政策未披露卸期、价量或已经执行的货权。"
+    }
+  ],
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "亚洲合格同卸期价格与运费未闭；盘中与结算分开。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "保税船燃不是当窗进口接卸；盐城累计消息此前已披露。"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "国内槽车可交量未验证，重庆指数只有日期，隆众价格正文受限。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "无跨区同一品级净价、完整全国逐票出库及成交量。"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "政策未披露卸期、价量或已经执行的货权。"
+    }
+  ],
+  "date_only_context_excluded": [
+    "CLP与若干厂站挂牌仅日期；盐城接卸数据较早政府网站已披露；油价早段不是最终结算。"
+  ],
+  "historical_references_not_current": [
+    {
+      "basis": "盐城前11月接卸累计与该笔6.84万吨作业早于本窗",
+      "source_url": "https://www.jiangsu.gov.cn/art/2026/12/16/art_84324_11875279.html"
+    }
+  ],
+  "candidate_files_sha256": {
+    "public_core.md": "5d6ebda78d983325e937befdd342483e4e6c9debdf369e6acfc94dc7b38d1451",
+    "evidence_ledger_v2_2026-12-19.csv": "70b9bd140d07ecee240bea352ee506e9df465427faaf8028989a21a2939832ce",
+    "evidence.json": "ccb479b0f30cb9e1a4376f2403c80b4fb7d7d23f61b5c92f86aadaf4878e6256"
+  },
+  "frozen_at": "2026-12-19T02:33:46.474869+00:00",
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "consumer_status": "NOT_RUN_AT_FREEZE",
+  "reader_status": "NOT_RUN_AT_FREEZE",
+  "work_may_rewrite": false,
+  "strict_v2_ledger_status": "PASS",
+  "evidence_status": "PASS",
+  "policy_drift_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "numeric_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "post_run_self_audit_status": "PASS",
+  "native_gate_execution": {
+    "v4": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "7e4ca16b294d76fe5c6c301980af386ff30242ceeb739718ff1080ce70973a9d"
+    },
+    "policy": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "457733ac780ee5c65f41a69de9e71929ad26957b48fd279420667e9dadd2af04"
+    },
+    "citation": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "citation.json",
+      "receipt_sha256": "8fb69351e3db2e5fb62dc759780a465e80252169545ea4cd8de340fbdd10698b"
+    },
+    "evidence": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "evidence.json",
+      "receipt_sha256": "c7e1854d5b0fcbdf3a2f37f73ce492be0a057a9f3684c7f09ec9303da86d9a29"
+    },
+    "temporal": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "temporal.stdout",
+      "receipt_sha256": "2294ef7b597b980f45769c01ac56e1b3f6ef23be66354934b9f259d3efceffe0"
+    },
+    "content": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "content.stdout",
+      "receipt_sha256": "bcbae9f522e65f4f728ded47c382a9924c0267fc2b4aa1db0bd65e7a4d37cc61"
+    },
+    "encoding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "encoding.json",
+      "receipt_sha256": "b42592050b4d25d77652a2a7dccd52f2753266480658b140587f18b7463cfa0b"
+    },
+    "window_structure_and_binding": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "binding.json",
+      "receipt_sha256": "5e8382bcc4ba58f1fdc4c371010180727e784d92424e90af64c1e4b94e166558"
+    },
+    "numeric": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "daily_numeric_integrity_validation_20261219.md",
+      "receipt_sha256": "1891fa315dd96cffcee562e00a25e09952bf24e9e19caee38eb223a6fc88846b"
+    }
+  },
+  "non_governing_diagnostics": {
+    "legacy_companion_markdown_encoding_and_information_window": "Not applicable to Public V4; requires retired sources_YYYY-MM-DD and quality_check. Actual four public files, fixed-window source timestamps, and exact links verified."
+  },
+  "unsupported_core_claims_provenance": {
+    "method": "PRODUCER_ACTUAL_NATIVE_EVIDENCE_AND_EXACT_SOURCE_BOUNDARY_REVIEW",
+    "core_claim_ids": [],
+    "evidence_records": 8,
+    "unique_claim_ids": 8,
+    "native_evidence_blocking": 0,
+    "formal_source_identity": "PASS",
+    "formal_inline_citation": "PASS"
+  }
+}
