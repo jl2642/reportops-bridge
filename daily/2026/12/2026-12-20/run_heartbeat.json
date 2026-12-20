@@ -10,7 +10,7 @@
   "production_provenance": "DOT_NATURAL_1030_20261220",
   "producer_status": "PUBLIC_CORE_ACCEPTED",
   "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
-  "formal_status": "NOT_PROMOTED",
+  "formal_status": "FORMAL_PROMOTED",
   "formal_queue_eligible": true,
   "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
   "authority_version": 152,
@@ -169,9 +169,9 @@
     "evidence_ledger_v2_2026-12-20.csv": "8af41cefd341722b64c8f574a52e48bce3f40794c662b7376155f1f4dfab9260"
   },
   "frozen_at": "2026-12-20T02:38:37.025770+00:00",
-  "canonical_mutation_performed": false,
-  "site_publication_performed": false,
-  "formal_promotion_performed": false,
+  "canonical_mutation_performed": true,
+  "site_publication_performed": true,
+  "formal_promotion_performed": true,
   "consumer_status": "PENDING",
   "reader_status": "ISOLATED_LINKS_PASS_FINAL_READER_PENDING",
   "work_may_rewrite": false,
@@ -262,7 +262,7 @@
   "status": "SUCCESS",
   "candidate_count": 1,
   "work_eligible_candidate_count": 1,
-  "p2_status": "CONSUMER_ELIGIBLE_ISOLATED_FINAL_TRANSACTION_PENDING",
+  "p2_status": "FORMAL_CURRENT_AND_SITE_PUBLISHED",
   "candidate_readback_status": "PASS_EXACT_BASE64_SHA256_TWICE",
   "producer_artifact_commit": "17adcec90339355de1c53960993493407ad4f2fb",
   "readback_rounds": 2,
@@ -304,5 +304,30 @@
       "boundary": "媒体正文发布时间15:08；另对读国家能源局原件数值一致，原件只载日期，不把媒体时刻移植到原件。不是燃气发电量。"
     }
   ],
-  "checkpoint_library_file_id": "libfile_e994c9cc544481918903eb59f39cf0c4"
+  "checkpoint_library_file_id": "libfile_e994c9cc544481918903eb59f39cf0c4",
+  "release": {
+    "target_date": "2026-12-20",
+    "authority_version": 153,
+    "authority_file_id": "file_00000000d2188212852b9ea2cba8fb30",
+    "authority_sha256": "ef493916cbdabf980001cc98132c18b5b329b9d0b17c4ca8725f960782aaed4a",
+    "pointer_sha256": "ed9560a1e71cf9d9a474227403f968c3ff29650e64195ca62ca186732acb2a2c",
+    "site_version": 157,
+    "site_deployment_id": "appgdep_6b2740ea83a48191b175050e89545b6c",
+    "site_source_commit": "939c38feeaf52370bc8e1bd9bfb2b674bc760b0b",
+    "remote_zip_sha256": "6c4a77d16464150c1478a795ce1d9197bbabf514eeeb2ddf74b64763388d421e",
+    "formal_status": "FORMAL_PROMOTED",
+    "site_status": "SITE_PUBLISHED",
+    "mirror_readback": "15/15",
+    "p8g_precommit": "10/10 PASS",
+    "p8g_commit_verification": "10/10 PASS",
+    "target_browser": "NOT_RUN",
+    "visual_disposition": "INHERITED_LOW_RISK_DAILY",
+    "remote_html_transport": "EXACT_OR_VERIFIED_KNOWN_HOST_TRANSPORT_ONLY",
+    "execution_mode": "DOT_NATIVE_FORMAL_RELEASE",
+    "work_launched": false,
+    "checked_at": "2026-12-20T02:44:31.656Z",
+    "real_remote_readback_status": "PASS_14_OF_14_DAILY_20261220",
+    "mirror_readback_status": "PASS_15_OF_15_EXACT_V153_BYTES"
+  },
+  "remaining_release_debt": 0
 }
