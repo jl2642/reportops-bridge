@@ -1,0 +1,308 @@
+{
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "target_date": "2026-12-20",
+  "window_start": "2026-12-19T10:00:00+08:00",
+  "window_end": "2026-12-20T10:00:00+08:00",
+  "scheduled_for": "2026-12-20T10:30:00+08:00",
+  "scheduled_for_utc": "2026-12-20T02:30:00Z",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
+  "production_provenance": "DOT_NATURAL_1030_20261220",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "formal_status": "NOT_PROMOTED",
+  "formal_queue_eligible": true,
+  "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
+  "authority_version": 152,
+  "producer_authority_version": 152,
+  "authority_file_id": "file_00000000763881f5a2b520d702410369",
+  "authority_sha256": "4ce2beb9f10ff4f2edaaa2c406e0d03463eb78c6e8493a8b6926c901ba45a3e4",
+  "producer_authority_sha256": "4ce2beb9f10ff4f2edaaa2c406e0d03463eb78c6e8493a8b6926c901ba45a3e4",
+  "authority_pointer_sha256": "b5a22ba61ce5acba4e1e597722ee7c34f410b3d6ca47059deea059b55db89e4d",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "source_identity_gate_status": "PASS_V2",
+  "inline_citation_gate_status": "PASS",
+  "inline_clickable_evidence_count": 38,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "signal_card_count": 3,
+  "cjk_characters_actual": 2378,
+  "executive_cjk_actual": 207,
+  "key_signal_cjk_actual": 968,
+  "china_chain_cjk_actual": 165,
+  "global_energy_cjk_actual": 150,
+  "industry_operator_cjk_actual": 157,
+  "signal_card_cjk_actual": [
+    347,
+    322,
+    290
+  ],
+  "ledger_column_count": 43,
+  "ledger_row_count": 5,
+  "evidence_record_count": 5,
+  "source_url_count_distinct": 5,
+  "window_eligible_unique_source_count": 5,
+  "window_eligible_evidence_record_count": 5,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "signal_priority_ranking": [
+    {
+      "rank": 1,
+      "evidence": [
+        "E01"
+      ],
+      "reason": "国内天然气成本及供给条件"
+    },
+    {
+      "rank": 2,
+      "evidence": [
+        "E02",
+        "E03"
+      ],
+      "reason": "分品规原料挂牌与可外供边界"
+    },
+    {
+      "rank": 3,
+      "evidence": [
+        "E04"
+      ],
+      "reason": "区域供应链的容量恢复"
+    },
+    {
+      "rank": 4,
+      "evidence": [
+        "E05"
+      ],
+      "reason": "用电需求背景非气电消耗"
+    }
+  ],
+  "source_binding_id_url_check": "PASS",
+  "window_status": "PASS",
+  "source_matrix_status": "PASS_WITH_DISCLOSED_GAPS",
+  "unsupported_core_claims": 0,
+  "unverified_source_count": 0,
+  "unverified_external_source_count": 0,
+  "guessed_url_count": 0,
+  "encoding_integrity_status": "PASS",
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "核运营商TW替代通知、Tariff、Baker Hughes官方周报日程、CME结算页及CLS回顾",
+      "admitted": [
+        "E04"
+      ],
+      "excluded_or_limited": "美油气结算上期已用；钻机美中时间12月18日12点即北京19日02点，窗外；亚洲同卸期报价及运费待证。"
+    },
+    {
+      "channel": "D",
+      "checked": "核上海交易中心卖出挂牌、盐城及河北港公开报道、用电量官方原文及有时间的同日媒体页",
+      "admitted": [
+        "E05"
+      ],
+      "excluded_or_limited": "未取得当窗逐船接卸证据；挂牌日非发布时间。用电量只作需求背景。"
+    },
+    {
+      "channel": "A",
+      "checked": "核隆众山西与国内周末市场、华夏时报具名采访、气库国内与进口挂牌权限",
+      "admitted": [
+        "E01"
+      ],
+      "excluded_or_limited": "市场原件观察各有口径；实际可交量和票级价格未核；山西原文窗外。"
+    },
+    {
+      "channel": "B",
+      "checked": "核隆众陕西、天津、广州产品原稿，补看大连东营及金联创入口",
+      "admitted": [
+        "E02",
+        "E03"
+      ],
+      "excluded_or_limited": "大连东营付费正文未读；广州原文窗外；没有同规格成交价差。"
+    },
+    {
+      "channel": "E",
+      "checked": "核库穆尔原公告及首发时区、亚太后续报道",
+      "admitted": [],
+      "excluded_or_limited": "同一PNG LNG签约卖方原件早于本窗，转载不算新增；非Papua LNG新建能力。"
+    }
+  ],
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "美油气结算上期已用；钻机美中时间12月18日12点即北京19日02点，窗外；亚洲同卸期报价及运费待证。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "未取得当窗逐船接卸证据；挂牌日非发布时间。用电量只作需求背景。"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "市场原件观察各有口径；实际可交量和票级价格未核；山西原文窗外。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "大连东营付费正文未读；广州原文窗外；没有同规格成交价差。"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "同一PNG LNG签约卖方原件早于本窗，转载不算新增；非Papua LNG新建能力。"
+    }
+  ],
+  "date_only_context_excluded": [
+    "国家能源局原件只有日期，以本窗具时分的独立媒体文档作发布记录；交易中心挂牌未见原发布时间。"
+  ],
+  "historical_references_not_current": [
+    {
+      "basis": "PNG LNG卖方原件2026-12-18 05:29:56 UTC，窗外；同一合同转载不纳入",
+      "source_url": "https://kumulpetroleum.com/2026/12/18/kumul-petroleum-osaka-gas-and-equinor-sign-a-spa-for-lng-from-the-png-lng-project/"
+    }
+  ],
+  "candidate_files_sha256": {
+    "public_core.md": "beb5b186d4e0d831a63da3f460f43795108e7221533d55be6163c212d829c1f3",
+    "evidence.json": "11de8cfd05ad05554b914f405ec9e0fa514445217fce19001f11d5ff72dabae9",
+    "evidence_ledger_v2_2026-12-20.csv": "8af41cefd341722b64c8f574a52e48bce3f40794c662b7376155f1f4dfab9260"
+  },
+  "frozen_at": "2026-12-20T02:38:37.025770+00:00",
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "consumer_status": "PENDING",
+  "reader_status": "ISOLATED_LINKS_PASS_FINAL_READER_PENDING",
+  "work_may_rewrite": false,
+  "strict_v2_ledger_status": "PASS_WITH_WARNINGS",
+  "evidence_status": "PASS_WITH_WARNINGS",
+  "policy_drift_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "numeric_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "post_run_self_audit_status": "PASS",
+  "native_gate_execution": {
+    "v4": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "ff0d580ddfe772aa995a235a14029aa0614a2455d8f8d936283bdb4bc6375fad"
+    },
+    "policy": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "89a5b760dc615a8d45376faeee4abadd9fc5a455b438fa0d02cad5c3494d9b7e"
+    },
+    "citation": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "citation.json",
+      "receipt_sha256": "365c07c1bfd0e5eb3176fbd3ac79ea8238ed1071a9bb6a8af73447de93c2bdaa"
+    },
+    "evidence": {
+      "exit_code": 0,
+      "status": "PASS_WITH_WARNINGS",
+      "receipt": "evidence.json",
+      "receipt_sha256": "81ef298abaa20edb46a9e0946161340709896a01515c6789dfd9965358af6043"
+    },
+    "temporal": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "daily_temporal_integrity_validator.txt",
+      "receipt_sha256": "f3e1ef46e5de6e6907055e6d1a6adf647b948ea0987f63bf87e0682feb30115a"
+    },
+    "content": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "daily_content_integrity_validator.txt",
+      "receipt_sha256": "93eb84b720fd249aad59caa6a7e9cf800d1c93a83200071b8e39f904741f1d1f"
+    },
+    "encoding_public_files": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "encoding.json",
+      "receipt_sha256": "18413506c459c8d4a6ab39d43abd39dfe4f5db2b037c5c8596162e054f5859c4"
+    },
+    "numeric": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "daily_numeric_integrity_validation_20261220.md",
+      "receipt_sha256": "8005880cf4387142a18a37c3ca8a99da0227235175e3add890a02b417337c2a0"
+    },
+    "reader_links_isolated": {
+      "exit_code": 0,
+      "status": "PASS",
+      "receipt": "reader_links.json",
+      "receipt_sha256": "07668157449f0a7b0efdd12530ab5431d85e2b47c3a3532772b2e4746f37ed39"
+    }
+  },
+  "non_governing_diagnostics": {
+    "legacy_companion_markdown_encoding_and_information_window": "Existing Public V4 excludes retired markdown companions. Native inspect on actual source files, independent timestamp comparison for all five, and exact canonical citation gate run."
+  },
+  "date": "2026-12-20",
+  "automation_id": "6b177c14b29081918a8069f73f2ba871",
+  "started_at": "2026-12-20T02:30:00Z",
+  "completed_at": "2026-12-20T02:39:19.896Z",
+  "status": "SUCCESS",
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "p2_status": "CONSUMER_ELIGIBLE_ISOLATED_FINAL_TRANSACTION_PENDING",
+  "candidate_readback_status": "PASS_EXACT_BASE64_SHA256_TWICE",
+  "producer_artifact_commit": "17adcec90339355de1c53960993493407ad4f2fb",
+  "readback_rounds": 2,
+  "work_invocations": 0,
+  "work_quota_5h": "94%",
+  "work_quota_7d": "99%",
+  "work_quota_reset": "5h 1609s; 7d 588409s from check",
+  "failure_reason": null,
+  "failure_stage": null,
+  "verified_sources": [
+    {
+      "id": "E01",
+      "url": "https://finance.eastmoney.com/a/202612193959742277.html",
+      "publication_time": "2026-12-19T13:28:00+08:00",
+      "boundary": "转载保留原媒体采访正文及发布时分；估计值，不是本日成交、全国核证数据或可交定价。"
+    },
+    {
+      "id": "E02",
+      "url": "https://nenghua.mysteel.com/a/26121911/C561C0877F85334F.html",
+      "publication_time": "2026-12-19T11:21:03+08:00",
+      "boundary": "隆众署名原文与结构化首次公开时间；竞拍底价，不是实际成交、出库证据或民用气。"
+    },
+    {
+      "id": "E03",
+      "url": "https://nenghua.mysteel.com/a/26121911/7E26509029A1D9C8.html",
+      "publication_time": "2026-12-19T11:52:30+08:00",
+      "boundary": "原文明确同站异品规，部分表格未完全公开；不把报价当可执行成交或跨区套利依据。"
+    },
+    {
+      "id": "E04",
+      "url": "https://tgcmessenger.energytransfer.com/ipost/notice/show/122523?asset=TW",
+      "publication_time": "2026-12-19T07:29:00-06:00",
+      "boundary": "公告列12月19日07:29；运营商Tariff按Central Clock Time。恢复容量不是实际提名、管流或LNG原料气。"
+    },
+    {
+      "id": "E05",
+      "url": "https://www.mrjjxw.com/articles/2026-12-19/4682447.html",
+      "publication_time": "2026-12-19T15:08:00+08:00",
+      "boundary": "媒体正文发布时间15:08；另对读国家能源局原件数值一致，原件只载日期，不把媒体时刻移植到原件。不是燃气发电量。"
+    }
+  ],
+  "checkpoint_library_file_id": "libfile_e994c9cc544481918903eb59f39cf0c4"
+}
