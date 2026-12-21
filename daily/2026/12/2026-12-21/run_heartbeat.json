@@ -1,0 +1,265 @@
+{
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "source_identity_gate_status": "PASS_V2",
+  "inline_citation_gate_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "policy_drift_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "numeric_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "source_binding_id_url_check": "PASS",
+  "encoding_integrity_status": "PASS",
+  "work_may_rewrite": false,
+  "target_date": "2026-12-21",
+  "window_start": "2026-12-20T10:00:00+08:00",
+  "window_end": "2026-12-21T10:00:00+08:00",
+  "scheduled_for": "2026-12-21T10:30:00+08:00",
+  "scheduled_for_utc": "2026-12-21T02:30:00Z",
+  "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
+  "production_provenance": "DOT_NATURAL_1030_20261221",
+  "formal_status": "NOT_PROMOTED",
+  "formal_queue_eligible": true,
+  "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
+  "authority_version": 153,
+  "producer_authority_version": 153,
+  "authority_file_id": "file_00000000d2188212852b9ea2cba8fb30",
+  "authority_sha256": "ef493916cbdabf980001cc98132c18b5b329b9d0b17c4ca8725f960782aaed4a",
+  "producer_authority_sha256": "ef493916cbdabf980001cc98132c18b5b329b9d0b17c4ca8725f960782aaed4a",
+  "authority_pointer_sha256": "ed9560a1e71cf9d9a474227403f968c3ff29650e64195ca62ca186732acb2a2c",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "inline_clickable_evidence_count": 42,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "signal_card_count": 3,
+  "cjk_characters_actual": 2125,
+  "executive_cjk_actual": 175,
+  "key_signal_cjk_actual": 882,
+  "china_chain_cjk_actual": 154,
+  "global_energy_cjk_actual": 140,
+  "industry_operator_cjk_actual": 147,
+  "signal_card_cjk_actual": [
+    293,
+    301,
+    279
+  ],
+  "ledger_column_count": 43,
+  "ledger_row_count": 4,
+  "evidence_record_count": 4,
+  "source_url_count_distinct": 4,
+  "window_eligible_unique_source_count": 4,
+  "window_eligible_evidence_record_count": 4,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "signal_priority_ranking": [
+    {
+      "rank": 1,
+      "evidence": [
+        "E01"
+      ],
+      "reason": "实际城市天然气流量、峰值管理"
+    },
+    {
+      "rank": 2,
+      "evidence": [
+        "E02",
+        "E03"
+      ],
+      "reason": "国内分品规和交货点的周末实际挂牌披露"
+    },
+    {
+      "rank": 3,
+      "evidence": [
+        "E04"
+      ],
+      "reason": "区域实际运行预警和调度费用条件"
+    }
+  ],
+  "window_status": "PASS",
+  "source_matrix_status": "PASS_WITH_DISCLOSED_GAPS",
+  "unsupported_core_claims": 0,
+  "guessed_url_count": 0,
+  "unverified_external_source_count": 0,
+  "unverified_source_count": 0,
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "TW操作员真实页面，FGT公告、周末亚洲报价及挪威故障二手聚合对照",
+      "admitted": [
+        "E04"
+      ],
+      "excluded_or_limited": "FGT发布时间窗外；挪威原始故障时间与亚洲同卸期未证。"
+    },
+    {
+      "channel": "D",
+      "checked": "SHPGX当天挂牌与运营商/天津消息",
+      "admitted": [],
+      "excluded_or_limited": "挂牌日不是首发；天津旧业务晨间稿窗外，未证逐船实际接卸。"
+    },
+    {
+      "channel": "A",
+      "checked": "南昌发布多媒体转述、液厂及接收站挂牌、天气原页",
+      "admitted": [
+        "E01"
+      ],
+      "excluded_or_limited": "南昌原政务页未单独核准时刻，明确使用人民财讯刊载的同源披露；周末厂站未见逐票。"
+    },
+    {
+      "channel": "B",
+      "checked": "浏览器开隆众广州华凯、万华、山东汇丰原页；金联创目录点击后正文不可读",
+      "admitted": [
+        "E02",
+        "E03"
+      ],
+      "excluded_or_limited": "广州公开部分挂牌；万华仅标题支持方向；山东停报无现货量，不作新增价。"
+    },
+    {
+      "channel": "E",
+      "checked": "西北厂价卖方网页、气电合作及法定政策原发布日期",
+      "admitted": [],
+      "excluded_or_limited": "杨凌可见索引但官网实开未见6740及精确首发；境外同周转载非本窗首发。"
+    }
+  ],
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "FGT发布时间窗外；挪威原始故障时间与亚洲同卸期未证。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "挂牌日不是首发；天津旧业务晨间稿窗外，未证逐船实际接卸。"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "南昌原政务页未单独核准时刻，明确使用人民财讯刊载的同源披露；周末厂站未见逐票。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "广州公开部分挂牌；万华仅标题支持方向；山东停报无现货量，不作新增价。"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "杨凌可见索引但官网实开未见6740及精确首发；境外同周转载非本窗首发。"
+    }
+  ],
+  "candidate_files_sha256": {
+    "public_core.md": "e38023085fde6ff0ad3ff8f8e3c7a179fd78a5ec9db90c662146d0e441746dad",
+    "evidence.json": "2b201b95fa55cb1ac11b7c4b08778e77d84438c7dfb3cf08e21a3b92dccd5832",
+    "evidence_ledger_v2_2026-12-21.csv": "3d955601c1bee72b15524af74fe7cc5fd3ed2f9b479eff457da62a29e7f3e906"
+  },
+  "frozen_at": "2026-12-21T02:31:55.042465+00:00",
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "consumer_status": "PENDING",
+  "reader_status": "ISOLATED_LINKS_PASS_FINAL_READER_PENDING",
+  "strict_v2_ledger_status": "PASS",
+  "evidence_status": "PASS",
+  "post_run_self_audit_status": "PENDING_GITHUB_EXACT_READBACK",
+  "non_governing_diagnostics": {
+    "legacy_companion_markdown_encoding_and_information_window": "Public V4 excludes legacy companions; exact-format byte checks, independent source timestamps and cited underlying publisher pages applied."
+  },
+  "native_gate_execution": {
+    "v4": {
+      "status": "PASS_WITH_WARNINGS",
+      "receipt": "v4.json",
+      "receipt_sha256": "eb302d74cb2ee1ce45e93202a238b3190c4b6eb1bc1e426715edce79bed10f33"
+    },
+    "policy": {
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "b2ffbb1cdb946ad0f4e62a310a22d14d5aa1712c7aa9172f9ae50b415f222beb"
+    },
+    "citation": {
+      "status": "PASS",
+      "receipt": "citation.json",
+      "receipt_sha256": "11847d479a5935374f5ba525676d0820821dfcd2036e4dc9846eeb92f6f8d378"
+    },
+    "evidence": {
+      "status": "PASS",
+      "receipt": "evidence.json",
+      "receipt_sha256": "c86c5871af6a440e82f2f31d4e33e90b9e0d63a3a40b5eed287e9d77e3001752"
+    },
+    "temporal": {
+      "status": "PASS",
+      "receipt": "daily_temporal_integrity_validator.txt",
+      "receipt_sha256": "cce9ed75e0e8fd04781d8d413073ce2c917a5c3e162b0b50ca669b2da93e9148"
+    },
+    "content": {
+      "status": "PASS",
+      "receipt": "daily_content_integrity_validator.txt",
+      "receipt_sha256": "01a7366460ca6239ac038140a2cf0669e28bd6bd5f056d1657f469fc4fedc0ed"
+    },
+    "numeric": {
+      "status": "PASS",
+      "receipt": "daily_numeric_integrity_validation_20261221.md",
+      "receipt_sha256": "48f5ad959599f7c677af4498994c609bc2550807a8ff2a6b6d2a04b16aca3443"
+    },
+    "encoding_public_files": {
+      "status": "PASS",
+      "receipt": "encoding.json",
+      "receipt_sha256": "f682bbfeff63e676a3afdb3e9de89bd2abab389262671aedc8a87b011350149e"
+    },
+    "reader_links": {
+      "status": "PASS",
+      "receipt": "reader_links.json",
+      "receipt_sha256": "08b000ac5ecf100727b153f41605be52770bf8d3d7d419e4e9d1f40fedf58864"
+    }
+  },
+  "status": "SUCCESS",
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "p2_status": "CONSUMER_ELIGIBLE_ISOLATED_FINAL_TRANSACTION_PENDING",
+  "candidate_readback_status": "PASS_EXACT_BASE64_SHA256_TWICE",
+  "producer_artifact_commit": "318e4927a9ea33d7b10b3de76ffccae5b6ff3036",
+  "readback_rounds": 2,
+  "checkpoint_library_file_id": "libfile_df34325ce3b08191a6e37f7107992f69",
+  "window_verified_receipts": [
+    {
+      "id": "E01",
+      "url": "https://www.stcn.com/article/detail/4388579.html",
+      "publication_time": "2026-12-20T20:12:00+08:00",
+      "boundary": "原网页实际读取时间、标题及正文；共同来源为南昌发布，并非独立城市数据。观察日19日，非现货价格、非LNG实物采购。"
+    },
+    {
+      "id": "E02",
+      "url": "https://nenghua.mysteel.com/a/26122010/05625DEC63625BA4.html",
+      "publication_time": "2026-12-20T10:35:00+08:00",
+      "boundary": "实际浏览器打开原文，公开部分列值及时间足够，不声称取得付费全文；为卖方挂牌，不是实际成交或全国市场价。"
+    },
+    {
+      "id": "E03",
+      "url": "https://nenghua.mysteel.com/a/26122109/7E28E1C68B2F59CB.html",
+      "publication_time": "2026-12-21T09:48:00+08:00",
+      "boundary": "原页面实际打开，标题与公开时间09:48；正文需登录，方向仅由标题支持，绝对值、降幅与成交未核。"
+    },
+    {
+      "id": "E04",
+      "url": "https://tgcmessenger.energytransfer.com/ipost/notice/show/122541?asset=TW",
+      "publication_time": "2026-12-20T06:18:00-06:00",
+      "boundary": "实际回读运营商正文，Tariff用Central Clock Time；仅本地范围和超提条件，非流量和出口量。"
+    }
+  ],
+  "work_invocations": 0
+}
