@@ -27,7 +27,7 @@
   "scheduled_for_utc": "2026-12-21T02:30:00Z",
   "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
   "production_provenance": "DOT_NATURAL_1030_20261221",
-  "formal_status": "NOT_PROMOTED",
+  "formal_status": "FORMAL_PROMOTED",
   "formal_queue_eligible": true,
   "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
   "authority_version": 153,
@@ -164,9 +164,9 @@
     "evidence_ledger_v2_2026-12-21.csv": "3d955601c1bee72b15524af74fe7cc5fd3ed2f9b479eff457da62a29e7f3e906"
   },
   "frozen_at": "2026-12-21T02:31:55.042465+00:00",
-  "canonical_mutation_performed": false,
-  "site_publication_performed": false,
-  "formal_promotion_performed": false,
+  "canonical_mutation_performed": true,
+  "site_publication_performed": true,
+  "formal_promotion_performed": true,
   "consumer_status": "PENDING",
   "reader_status": "ISOLATED_LINKS_PASS_FINAL_READER_PENDING",
   "strict_v2_ledger_status": "PASS",
@@ -230,7 +230,7 @@
   "status": "SUCCESS",
   "candidate_count": 1,
   "work_eligible_candidate_count": 1,
-  "p2_status": "CONSUMER_ELIGIBLE_ISOLATED_FINAL_TRANSACTION_PENDING",
+  "p2_status": "FORMAL_CURRENT_AND_SITE_PUBLISHED",
   "candidate_readback_status": "PASS_EXACT_BASE64_SHA256_TWICE",
   "producer_artifact_commit": "318e4927a9ea33d7b10b3de76ffccae5b6ff3036",
   "readback_rounds": 2,
@@ -261,5 +261,30 @@
       "boundary": "实际回读运营商正文，Tariff用Central Clock Time；仅本地范围和超提条件，非流量和出口量。"
     }
   ],
-  "work_invocations": 0
+  "work_invocations": 0,
+  "release": {
+    "target_date": "2026-12-21",
+    "authority_version": 154,
+    "authority_file_id": "file_0000000048c081f99cd6c4a07232d686",
+    "authority_sha256": "742260bbe4739635081bab8e69ba73a21ac201297b55efa6d4b9de95e8418de1",
+    "pointer_sha256": "8cc0185684299f316cb8a7fea5ae77473882ba957b00a4fd067342c63b98665f",
+    "site_version": 158,
+    "site_deployment_id": "appgdep_6b2890e7bc748191ab72054cf27bf5be",
+    "site_source_commit": "3457a5e53ec7a19cbcfa118e7832cb45ca6afd71",
+    "remote_zip_sha256": "3160decc73f80df6b16dd2311b7783f9f960fcd0970d6bd9520af4ae43be09fb",
+    "formal_status": "FORMAL_PROMOTED",
+    "site_status": "SITE_PUBLISHED",
+    "mirror_readback": "15/15",
+    "p8g_precommit": "10/10 PASS",
+    "p8g_commit_verification": "10/10 PASS",
+    "target_browser": "NOT_RUN",
+    "visual_disposition": "INHERITED_LOW_RISK_DAILY",
+    "remote_html_transport": "EXACT_OR_VERIFIED_KNOWN_HOST_TRANSPORT_ONLY",
+    "execution_mode": "DOT_NATIVE_FORMAL_RELEASE",
+    "work_launched": false,
+    "checked_at": "2026-12-21T02:37:57.870525+00:00",
+    "real_remote_readback_status": "PASS_14_OF_14_DAILY_20261221",
+    "mirror_readback_status": "PASS_15_OF_15_EXACT_V154_BYTES"
+  },
+  "remaining_release_debt": 0
 }
