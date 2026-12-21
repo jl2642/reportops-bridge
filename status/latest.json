@@ -46,23 +46,23 @@
   "window_status": "PASS",
   "data_gap_boundary_status": "PASS",
   "current_daily_public": "2026-12-21",
-  "current_weekly_public": "2026-W50",
+  "current_weekly_public": "2026-W51",
   "formal_status": "FORMAL_PROMOTED",
   "canonical_promotion_performed": true,
   "site_publication_performed": true,
-  "public_site_version": 158,
+  "public_site_version": 159,
   "public_site_status": "SITE_PUBLISHED",
   "manifest_reconciliation_status": "FROZEN_PRODUCER_MANIFEST_RETAINED__FORMAL_STATE_FROM_V117",
-  "metadata_freshness": "PASS_V154_MIRROR_BYTE_PARITY",
-  "state_consistency_pointer_sha256": "8cc0185684299f316cb8a7fea5ae77473882ba957b00a4fd067342c63b98665f",
+  "metadata_freshness": "PASS_V155_MIRROR_BYTE_PARITY",
+  "state_consistency_pointer_sha256": "d046e9daa20fb8ee788152af6a31ab6a3141e0995daa797788103c0ed16643e1",
   "failure_stage": null,
   "failure_reason": null,
   "next_action": null,
-  "updated_at": "2026-12-21T02:37:57.870525+00:00",
+  "updated_at": "2026-12-21T05:41:31.753833+00:00",
   "queue_remaining": [],
   "pending_product": null,
   "manual_intervention_required": false,
-  "authority_package_sha256": "742260bbe4739635081bab8e69ba73a21ac201297b55efa6d4b9de95e8418de1",
+  "authority_package_sha256": "f0ed2a029fe1bf525703183745e45adcfc0b51f038bf603b8e41746a79326f7f",
   "queue_initial": [
     "2026-12-20"
   ],
@@ -86,11 +86,11 @@
     "producer_automation_restored": true,
     "prior_2026_09_26_correction_preserved": true
   },
-  "real_remote_readback_status": "PASS_14_OF_14_DAILY_20261221",
+  "real_remote_readback_status": "PASS_14_OF_14_WEEKLY_2026_W51",
   "download_sha_status": "PASS_EXACT",
   "public_daily_2026_09_25_download_sha256": "3751ca19db9b690c9b9ac15f1314431df8b0cc1fc32f5d120107a20a731fc281",
   "public_weekly_2026_w38_download_sha256": "b328db513afe5011ea3ab9e6b583f0d1a668e394a1fce149d9b6f99ea440dc52",
-  "higher_cycle_dependency_state": "W50_DAILY_7_OF_7__FORMAL_PROMOTED__SITE_PUBLISHED",
+  "higher_cycle_dependency_state": "W51_DAILY_7_OF_7__FORMAL_PROMOTED__SITE_PUBLISHED",
   "correction_provenance": {
     "corrected_at": "2026-09-26T14:08:00+08:00",
     "changed_records": [
@@ -173,11 +173,11 @@
   "public_daily_2026_09_30_download_sha256": "c9cb876285ccf713b651bfc8b551c2fad8525e7149979fc6388ceb507724014d",
   "public_daily_2026_10_01_download_sha256": "98851fc1d8897fd2402c53b9e457a31e1cbc4136c48f4c2f58b5574289e18725",
   "authority_sha_runtime_reconciliation": {
-    "authority": "742260bbe4739635081bab8e69ba73a21ac201297b55efa6d4b9de95e8418de1",
-    "sidecar": "742260bbe4739635081bab8e69ba73a21ac201297b55efa6d4b9de95e8418de1",
+    "authority": "f0ed2a029fe1bf525703183745e45adcfc0b51f038bf603b8e41746a79326f7f",
+    "sidecar": "f0ed2a029fe1bf525703183745e45adcfc0b51f038bf603b8e41746a79326f7f",
     "status": "PASS"
   },
-  "runtime_sync_status": "V154_DAILY_20261221__SITE_V158_REMOTE_VERIFIED",
+  "runtime_sync_status": "V155_WEEKLY_2026_W51__SITE_V159_REMOTE_VERIFIED",
   "recovery_provenance_2026_10_02": {
     "mode": "BOUNDED_INTERACTIVE_CONTINUITY_RECOVERY",
     "original_scheduled_run_observed": true,
@@ -278,7 +278,7 @@
   "monthly_2026_09_exact_source_status": "PASS__LIBRARY_CHAT_FINAL_R3_PRESERVED",
   "current_daily_canonical": "2026-12-21",
   "current_quarterly_public": "2026-Q3",
-  "library_sidecar_sha256": "742260bbe4739635081bab8e69ba73a21ac201297b55efa6d4b9de95e8418de1",
+  "library_sidecar_sha256": "f0ed2a029fe1bf525703183745e45adcfc0b51f038bf603b8e41746a79326f7f",
   "stale_views": [],
   "candidate_2026_10_05": {
     "product_status": "PUBLIC_CORE_ACCEPTED_PENDING_WORK",
@@ -471,10 +471,10 @@
     "root_cause": "UNKNOWN__SCHEDULED_RUN_HISTORY_UNAVAILABLE"
   },
   "current_annual_public": "NO_FORMAL_2026_PRODUCT",
-  "last_updated": "2026-12-21T02:37:57.870525+00:00",
+  "last_updated": "2026-12-21T05:41:31.753833+00:00",
   "final_closure_status": "R6_FORMAL_T11_PASS",
   "status": "FORMAL_PROMOTED__SITE_PUBLISHED",
-  "public_site_publication_receipt_status": "V158_LIVE_VERIFIED",
+  "public_site_publication_receipt_status": "V159_LIVE_VERIFIED",
   "public_daily_2026_10_13_download_sha256": "9f208040c99e46ce8752577be3b77387592d25776f3fb89940e91f727add246d",
   "public_weekly_2026_w41_download_sha256": "cc05e865be0ca86e17d9ca1c83a5f5a77d67b9f176a8058edf5482921f911fc0",
   "upstream_producer_status": "DOT_NATURAL_1030_20261221__FORMALLY_CONSUMED",
@@ -482,7 +482,7 @@
   "stable_operation_accepted": false,
   "public_remote_readback": {
     "current_daily": "2026-12-21",
-    "current_weekly": "2026-W50",
+    "current_weekly": "2026-W51",
     "homepage": "PASS",
     "daily_archive": "PASS",
     "target_body": "PASS",
@@ -492,13 +492,18 @@
     "target_zip_exact_bytes": true,
     "historical_source_bytes": "PASS_992_UNCHANGED",
     "legacy_historical_zip_remote_sha": "PASS_4_OF_4_EXACT",
-    "legacy_html_transport": "PASS_4_OF_4_KNOWN_TRANSPORT_OR_EXACT"
+    "legacy_html_transport": "PASS_4_OF_4_KNOWN_TRANSPORT_OR_EXACT",
+    "weekly_archive": "PASS",
+    "weekly_body": "PASS",
+    "weekly_zip_sha256": "fd94c39e671d1467c5d9e3d2f7dc80ec0f0a6c5d8eadaaa506c2c32431a0f1f7",
+    "weekly_zip_exact_bytes": true,
+    "weekly_checks": 14
   },
   "download_integrity": "PASS_REMOTE_BYTES_SHA256",
   "public_daily_2026_10_14_download_sha256": "7198e935f91376c06aad940c241be3066617a338a4e6977e3edacd42295927fd",
   "public_daily_2026_10_15_download_sha256": "85bf61157397670325c5c7cfb7853e1436f69c99efacad464ceb55678954b00b",
   "authority_sha_runtime_reconciliation_status": "PASS",
-  "current_derived_views_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V154",
+  "current_derived_views_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V155",
   "producer_automation_status": "UNATTENDED_RELIABILITY_NOT_ACCEPTED",
   "public_daily_2026_10_16_download_sha256": "5ee3f31227ba541f8e3b79a6045c5f25dd13d9c066322327bbf7354b366896ba",
   "public_daily_2026_10_17_download_sha256": "c5da3880a3439a600d27939eaa94df9cfdaf21687fc640813ca552e8073db5e0",
@@ -527,7 +532,7 @@
   },
   "preflight_blocker_matrix_as_of": "2026-10-19T12:33:36+08:00__HISTORICAL_PRIOR_WORK_PREFLIGHT_DO_NOT_USE_FOR_2026_10_20",
   "current_daily": "2026-12-21",
-  "current_weekly": "2026-W50",
+  "current_weekly": "2026-W51",
   "public_daily_2026_10_20_download_sha256": "e6451e584fea7e43109aae2553c06c5b7fcfdc7353d6e73f8e03e3e2ecb0b93c",
   "public_weekly_2026_w42_download_sha256": "c240fd90c92fc3f61e54a0fc888c821c369cc0bac67e69ae6169d93f22855132",
   "site_only_corrective_republish_required": false,
@@ -662,7 +667,7 @@
   "stability_status": "LONG_TERM_STABILITY_NOT_ACCEPTED",
   "external_mirror_readback_status": "PASS_15_OF_15_EXACT",
   "stable_operation_status": "NATURAL_RUN_ACCEPTANCE_PENDING",
-  "derived_state_completeness_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V154",
+  "derived_state_completeness_status": "PASS_13_OF_13_LIBRARY_DERIVED_MIRRORS_V155",
   "correction_backlog_status": "HISTORICAL_DAILY_AND_SITE_BACKLOG_ZERO_AS_OF_2026_11_13",
   "site_source_preparation": {
     "status": "PUSHED_AND_PACKAGED_SAME_ORIGINAL_SITE",
@@ -5173,5 +5178,18 @@
     "real_remote_readback_status": "PASS_14_OF_14_DAILY_20261221",
     "mirror_readback_status": "PASS_15_OF_15_EXACT_V154_BYTES"
   },
-  "public_daily_2026_12_21_download_sha256": "3160decc73f80df6b16dd2311b7783f9f960fcd0970d6bd9520af4ae43be09fb"
+  "public_daily_2026_12_21_download_sha256": "3160decc73f80df6b16dd2311b7783f9f960fcd0970d6bd9520af4ae43be09fb",
+  "public_weekly_2026_w51_download_sha256": "fd94c39e671d1467c5d9e3d2f7dc80ec0f0a6c5d8eadaaa506c2c32431a0f1f7",
+  "weekly_release_2026_w51": {
+    "status": "FORMAL_PROMOTED__SITE_PUBLISHED",
+    "authority_version": 155,
+    "site_version": 159,
+    "site_source_commit": "6a4f3982df3843c8dff710819bafe4fd7a44b0b3",
+    "public_url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/weekly/2026-W51/",
+    "zip_sha256": "fd94c39e671d1467c5d9e3d2f7dc80ec0f0a6c5d8eadaaa506c2c32431a0f1f7",
+    "mirrors": "PASS_15_OF_15",
+    "readback": "PASS_14_OF_14",
+    "protected_previous_daily_heartbeat": true,
+    "checked_at": "2026-12-21T05:41:31.753833+00:00"
+  }
 }
