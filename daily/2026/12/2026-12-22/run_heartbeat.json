@@ -1,0 +1,301 @@
+{
+  "source_identity_gate_status": "PASS_V2",
+  "inline_citation_gate_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "policy_drift_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "numeric_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "encoding_integrity_status": "PASS",
+  "window_status": "PASS",
+  "strict_v2_ledger_status": "PASS",
+  "evidence_status": "PASS",
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "work_may_rewrite": false,
+  "target_date": "2026-12-22",
+  "window_start": "2026-12-21T10:00:00+08:00",
+  "window_end": "2026-12-22T10:00:00+08:00",
+  "scheduled_for": "2026-12-22T10:30:00+08:00",
+  "scheduled_for_utc": "2026-12-22T02:30:00Z",
+  "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
+  "production_provenance": "DOT_NATURAL_1030_20261222",
+  "formal_status": "NOT_PROMOTED",
+  "formal_queue_eligible": true,
+  "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
+  "authority_version": 155,
+  "producer_authority_version": 155,
+  "authority_file_id": "file_00000000445c8211aa27d7de131308b0",
+  "authority_sha256": "f0ed2a029fe1bf525703183745e45adcfc0b51f038bf603b8e41746a79326f7f",
+  "producer_authority_sha256": "f0ed2a029fe1bf525703183745e45adcfc0b51f038bf603b8e41746a79326f7f",
+  "authority_pointer_sha256": "d046e9daa20fb8ee788152af6a31ab6a3141e0995daa797788103c0ed16643e1",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "inline_clickable_evidence_count": 55,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "signal_card_count": 4,
+  "cjk_characters_actual": 2875,
+  "executive_cjk_actual": 179,
+  "key_signal_cjk_actual": 1390,
+  "china_chain_cjk_actual": 161,
+  "global_energy_cjk_actual": 159,
+  "industry_operator_cjk_actual": 168,
+  "signal_card_cjk_actual": [
+    376,
+    331,
+    335,
+    336
+  ],
+  "ledger_column_count": 43,
+  "ledger_row_count": 7,
+  "evidence_record_count": 7,
+  "source_url_count_distinct": 7,
+  "window_eligible_unique_source_count": 7,
+  "window_eligible_evidence_record_count": 7,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "signal_priority_ranking": [
+    {
+      "rank": 1,
+      "evidence": [
+        "E01",
+        "E04"
+      ],
+      "reason": "国内冬季调度和区域LNG价格"
+    },
+    {
+      "rank": 2,
+      "evidence": [
+        "E02"
+      ],
+      "reason": "丙烷市场调查独立方向"
+    },
+    {
+      "rank": 3,
+      "evidence": [
+        "E03"
+      ],
+      "reason": "未来7日排船而非已卸"
+    },
+    {
+      "rank": 4,
+      "evidence": [
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "reason": "海外气价、油价及运营约束"
+    }
+  ],
+  "source_matrix_status": "PASS_WITH_DISCLOSED_GAPS",
+  "guessed_url_count": 0,
+  "unverified_external_source_count": 0,
+  "unverified_source_count": 0,
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "环球市场播报TTF及原油、EGT公告原文；对照路透、FT、Anadolu",
+      "admitted": [
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "excluded_or_limited": "油气国际同卸期实物、运费缺证；TTF盘中而非结算，原油不同月份分别记录。"
+    },
+    {
+      "channel": "D",
+      "checked": "隆众排船、E-Gas 12月21日与14日原文；交易中心报价页",
+      "admitted": [
+        "E03"
+      ],
+      "excluded_or_limited": "E-Gas仅日期；实际接卸未核，不能填充现货。"
+    },
+    {
+      "channel": "A",
+      "checked": "新华网及中石油同源公开报道",
+      "admitted": [
+        "E04"
+      ],
+      "excluded_or_limited": "15日实际供应，21日披露，非全国需求。"
+    },
+    {
+      "channel": "B",
+      "checked": "隆众山西、丙烷、槽批和广东转让公开正文；华东华南及京津冀鲁搜索",
+      "admitted": [
+        "E01",
+        "E02"
+      ],
+      "excluded_or_limited": "实际逐票及具体槽批量未取，不将调查作为实际成交。"
+    },
+    {
+      "channel": "E",
+      "checked": "金联创价格索引及交易中心报价",
+      "admitted": [],
+      "excluded_or_limited": "指数及列表缺独立首发时刻，不作为当窗证据。"
+    }
+  ],
+  "frozen_at": "2026-12-22T03:17:08.035827+00:00",
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "consumer_status": "PENDING",
+  "reader_status": "ISOLATED_LINKS_PASS_FINAL_READER_PENDING",
+  "post_run_self_audit_status": "PASS_GITHUB_EXACT_READBACK",
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "油气国际同卸期实物、运费缺证；TTF盘中而非结算，原油不同月份分别记录。"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "E-Gas仅日期；实际接卸未核，不能填充现货。"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "15日实际供应，21日披露，非全国需求。"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "实际逐票及具体槽批量未取，不将调查作为实际成交。"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "指数及列表缺独立首发时刻，不作为当窗证据。"
+    }
+  ],
+  "candidate_files_sha256": {
+    "public_core.md": "6e89a7c5f786540f6bcefe3201888f0a5b7909dc95bc91385efff683ae92754d",
+    "evidence.json": "985fd159eeafd2c13329c0f272cdf5ceca062a10cce4362a44e0fac42923c64c",
+    "evidence_ledger_v2_2026-12-22.csv": "fef45eae51451aae9bffe34a86ca307e17bb0cd559ded86e474a85dacd05b84b"
+  },
+  "native_gate_execution": {
+    "v4": {
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "cc9d84785b4da21cec27903d21e4eb5cd1bedb3cb864290ee98e5f9f9736552e"
+    },
+    "policy": {
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "53753732e085d0cdf4d758e0a04dd7bd08b2d4082c7c5e37c21c286f77e74885"
+    },
+    "citation": {
+      "status": "PASS",
+      "receipt": "citation.json",
+      "receipt_sha256": "6d87726cf128f5d34775b382ebf309d974a23d1fc02817c3206b0e368fe31156"
+    },
+    "evidence": {
+      "status": "PASS",
+      "receipt": "evidence.json",
+      "receipt_sha256": "bc1e52998b4563d5185b0f250d9b95bc8331d532c8d78dab9c426e1ca113a52b"
+    },
+    "temporal": {
+      "status": "PASS",
+      "receipt": "temporal.log",
+      "receipt_sha256": "73150ad48e8451fd23237370555296308ebc42446864904b50c24c7a1227ccd0"
+    },
+    "content": {
+      "status": "PASS",
+      "receipt": "content.log",
+      "receipt_sha256": "eff7372e237413b46f935af3b49f364ceac4087b651faa59668bc09284e807d9"
+    },
+    "numeric": {
+      "status": "PASS",
+      "receipt": "daily_numeric_integrity_validation_20261222.md",
+      "receipt_sha256": "af990292397c52a3dcfc25191ab201a883e13d425166ee7ab3a8a5fca4472907"
+    },
+    "reader_links": {
+      "status": "PASS",
+      "receipt": "reader_links.json",
+      "receipt_sha256": "f64c0709fae2068f64344c40db0e040b63a3dbd3d738b8e4062f376d0c6277a7"
+    }
+  },
+  "unsupported_core_claims": 0,
+  "unsupported_core_claims_provenance": {
+    "method": "CONSUMER_NATIVE_CLAIM_GROUPED_EVIDENCE_V2",
+    "core_claim_ids": [],
+    "evidence_records": 7,
+    "unique_claim_ids": 7,
+    "native_evidence_blocking": 0,
+    "formal_source_identity": "PASS",
+    "formal_inline_citation": "PASS",
+    "native_v4_content": "PASS",
+    "native_temporal": "PASS",
+    "ledger_sha256": "fef45eae51451aae9bffe34a86ca307e17bb0cd559ded86e474a85dacd05b84b",
+    "body_sha256": "6e89a7c5f786540f6bcefe3201888f0a5b7909dc95bc91385efff683ae92754d"
+  },
+  "status": "SUCCESS",
+  "candidate_count": 1,
+  "work_eligible_candidate_count": 1,
+  "p2_status": "CONSUMER_ELIGIBLE_ISOLATED_FINAL_TRANSACTION_PENDING",
+  "candidate_readback_status": "PASS_EXACT_BASE64_SHA256_TWICE",
+  "producer_artifact_commit": "cf9992b054b9e3d8a86b30c4134773b1597dcf83",
+  "readback_rounds": 2,
+  "window_verified_receipts": [
+    {
+      "id": "E01",
+      "url": "https://nenghua.mysteel.com/a/26122116/C2DFCBFDDD17E44E.html",
+      "publication_time": "2026-12-21T16:22:00+08:00",
+      "boundary": "原文公开市场动态报告周边城燃补库、工厂排期紧张及部分限量；价格是区域主流调查报价，不是逐票成交或全国均价。"
+    },
+    {
+      "id": "E02",
+      "url": "https://nenghua.mysteel.com/a/26122117/357733A279F0868D.html",
+      "publication_time": "2026-12-21T17:22:00+08:00",
+      "boundary": "原网页公开正文价格表，非具体成交单或到库成本。"
+    },
+    {
+      "id": "E03",
+      "url": "https://nenghua.mysteel.com/a/26122110/8F9DBBF12765C083.html",
+      "publication_time": "2026-12-21T10:40:00+08:00",
+      "boundary": "原网页公开前段，统计日21日，未来7天预测，未核清与其他平台相同样本边界或真实接卸；不作为已实现供应。"
+    },
+    {
+      "id": "E04",
+      "url": "https://www.xinhuanet.com/energy/20261221/bb2e9507f821412c8712fb5c910acebf/c.html",
+      "publication_time": "2026-12-21T14:07:10+08:00",
+      "boundary": "新华网正文与中国石油新闻中心同日16:29同源披露，按较早可核发布时间；统计对象为该公司，非全国日需求、非当日流量、非LNG采购量。"
+    },
+    {
+      "id": "E05",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewzhu1258320.shtml",
+      "publication_time": "2026-12-21T20:36:00+08:00",
+      "boundary": "精确原文报道，盘中报价非结算价，储气率日期20日；不是欧洲实物LNG交割价、非亚洲现货。"
+    },
+    {
+      "id": "E06",
+      "url": "https://lclngmessenger.energytransfer.com/ipost/base/popup-report/3859?asset=EGT&title=Critical+Notices",
+      "publication_time": "2026-12-21T07:23:00-06:00",
+      "boundary": "公告实际回读，运营商列表明确CST与6658绑定；是未来生效的运营约束，非已发生供给损失或液化出口减少。"
+    },
+    {
+      "id": "E07",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexwnk1004171.shtml",
+      "publication_time": "2026-12-22T04:29:00+08:00",
+      "boundary": "媒体结算披露交付月不同；另查每经05:39:49同值报道，不将不同月份差值当套利；未取得交易所逐笔及LNG对应油挂价。"
+    }
+  ],
+  "work_invocations": 0,
+  "checked_at": "2026-12-22T03:26:03.633Z"
+}
