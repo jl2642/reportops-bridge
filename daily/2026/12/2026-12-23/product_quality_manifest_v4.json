@@ -1,0 +1,257 @@
+{
+  "source_identity_gate_status": "PASS_V2",
+  "inline_citation_gate_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "policy_drift_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "numeric_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "encoding_integrity_status": "PASS",
+  "window_status": "PASS",
+  "strict_v2_ledger_status": "PASS",
+  "evidence_status": "PASS",
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "work_may_rewrite": false,
+  "target_date": "2026-12-23",
+  "window_start": "2026-12-22T10:00:00+08:00",
+  "window_end": "2026-12-23T10:00:00+08:00",
+  "scheduled_for": "2026-12-23T10:30:00+08:00",
+  "scheduled_for_utc": "2026-12-23T02:30:00Z",
+  "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
+  "production_provenance": "DOT_NATURAL_1030_20261223",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_queue_eligible": false,
+  "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
+  "authority_version": 156,
+  "producer_authority_version": 156,
+  "authority_file_id": "file_00000000d41081f59b21c5cd98a22c69",
+  "authority_sha256": "fa41474d2e7f668b3143378d2aaccc0aa61c16a3118e3c18b21b8439db1ae5a5",
+  "producer_authority_sha256": "fa41474d2e7f668b3143378d2aaccc0aa61c16a3118e3c18b21b8439db1ae5a5",
+  "authority_pointer_sha256": "61c005c07cb1d3944c343676e68c879303fea04d0b88b86cc23cfd3268eaf89d",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "inline_clickable_evidence_count": 59,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "signal_card_count": 5,
+  "cjk_characters_actual": 3276,
+  "executive_cjk_actual": 215,
+  "key_signal_cjk_actual": 1724,
+  "china_chain_cjk_actual": 165,
+  "global_energy_cjk_actual": 164,
+  "industry_operator_cjk_actual": 179,
+  "signal_card_cjk_actual": [
+    357,
+    353,
+    332,
+    333,
+    334
+  ],
+  "ledger_column_count": 43,
+  "ledger_row_count": 7,
+  "evidence_record_count": 7,
+  "source_url_count_distinct": 7,
+  "window_eligible_unique_source_count": 7,
+  "window_eligible_evidence_record_count": 7,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "source_matrix_status": "PASS_WITH_DISCLOSED_GAPS",
+  "guessed_url_count": 0,
+  "unverified_external_source_count": 0,
+  "unverified_source_count": 0,
+  "frozen_at": "2026-12-23T02:36:33.901820+00:00",
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "consumer_status": "PENDING",
+  "reader_status": "ISOLATED_LINKS_PASS_FINAL_READER_PENDING",
+  "post_run_self_audit_status": "PENDING_GITHUB_EXACT_READBACK",
+  "unsupported_core_claims": 0,
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "新华社原件与每经交叉；Reuters原文与卡塔尔公告；查挪威官方及TTF",
+      "admitted": [
+        "E06",
+        "E07"
+      ],
+      "excluded_or_limited": "挪威官方缺时分；TTF同窗结算缺；远期合同不算现货"
+    },
+    {
+      "channel": "D",
+      "checked": "上海交易中心海南运力公告及列表、船期、槽批搜索",
+      "admitted": [
+        "E05"
+      ],
+      "excluded_or_limited": "未取得实卸、标段成交及运费"
+    },
+    {
+      "channel": "A",
+      "checked": "中国石油新闻中心、新华网与能源局保供披露",
+      "admitted": [],
+      "excluded_or_limited": "可见重要保供原文早于截止窗口"
+    },
+    {
+      "channel": "B",
+      "checked": "隆众京津冀鲁、山西、丙烷原文索引及公开摘要",
+      "admitted": [
+        "E02",
+        "E03",
+        "E04"
+      ],
+      "excluded_or_limited": "正文访问403，摘录外数据不采用；成交样本非逐票物流"
+    },
+    {
+      "channel": "E",
+      "checked": "SHPGX官方CLD周度分析、报价列表",
+      "admitted": [
+        "E01"
+      ],
+      "excluded_or_limited": "CLD跨交月，历史观察首次当窗披露；报价列表无时分"
+    }
+  ],
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "挪威官方缺时分；TTF同窗结算缺；远期合同不算现货"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "未取得实卸、标段成交及运费"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "可见重要保供原文早于截止窗口"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "正文访问403，摘录外数据不采用；成交样本非逐票物流"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "CLD跨交月，历史观察首次当窗披露；报价列表无时分"
+    }
+  ],
+  "signal_priority_ranking": [
+    {
+      "rank": 1,
+      "evidence": [
+        "E02",
+        "E03"
+      ],
+      "reason": "北方实物接货价"
+    },
+    {
+      "rank": 2,
+      "evidence": [
+        "E01"
+      ],
+      "reason": "官方进口评估"
+    },
+    {
+      "rank": 3,
+      "evidence": [
+        "E04"
+      ],
+      "reason": "丙烷方向"
+    },
+    {
+      "rank": 4,
+      "evidence": [
+        "E05"
+      ],
+      "reason": "季度运力交易"
+    },
+    {
+      "rank": 5,
+      "evidence": [
+        "E06",
+        "E07"
+      ],
+      "reason": "国际油价及远期供货"
+    }
+  ],
+  "candidate_files_sha256": {
+    "public_core.md": "00969cd2f2d7741c9f9fdd7863b348b491c6a794628b3bed7473d81b20d61330",
+    "evidence.json": "b2bac2b5d3bad135700af649b9e100af4cf0241a9c46ff717a27c4ff4329312d",
+    "evidence_ledger_v2_2026-12-23.csv": "b042162309cd5a0eb14986b761b88bb0260a36ebcf6b2463489e9b6d03cffe5f"
+  },
+  "native_gate_execution": {
+    "v4": {
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "c97016cb66516ec4a52ab0a88db22f7e603e6f9001754fdf7ab4b57ab01c9b80"
+    },
+    "policy": {
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "status": "PASS",
+      "receipt": "source_identity_gate_v2_receipt.json",
+      "receipt_sha256": "2676e6dda8ae21d81abb893e5daf1fc7d5aad5b9cc16686dd357bf5d8b62afc2"
+    },
+    "citation": {
+      "status": "PASS",
+      "receipt": "inline_citation_gate_v2_receipt.json",
+      "receipt_sha256": "15ad9817ab5a84d4613e0f318ff32ccbc2d4666091f817430217e3a9952abdc7"
+    },
+    "evidence": {
+      "status": "PASS_WITH_WARNINGS",
+      "receipt": "evidence_product_gate.json",
+      "receipt_sha256": "b8aa745a74d08421ea84ea79024ad48fd43324d51ec73addfa7532650eda0140"
+    },
+    "temporal": {
+      "status": "PASS",
+      "receipt": "temporal.log",
+      "receipt_sha256": "2da1e1f1ea02c932172564327d26312e8e4a41c5fb4d283872fa4154b3fb7490"
+    },
+    "content": {
+      "status": "PASS",
+      "receipt": "content.log",
+      "receipt_sha256": "e3c6367228e33d641f55f3530abcba3c497a26a41a68fd6d5e0e1b6f03d765d2"
+    },
+    "numeric": {
+      "status": "PASS",
+      "receipt": "daily_numeric_integrity_validation_20261223.md",
+      "receipt_sha256": "8dcbe23bb9e18369023ad768203edc80f1f5aa58b8860c3efda394323bc76e0b"
+    },
+    "reader_links": {
+      "status": "PASS",
+      "receipt": "reader_links.json",
+      "receipt_sha256": "0686c840937596cf265bc8d768f7f21ef97355849adb950f1cab2355612b3519"
+    }
+  },
+  "evidence_freshness_warning": "CLD观察期12月18日，12月22日首次周度披露，明确跨月与历史观察，不作为当日即期成交。",
+  "encoding_check_scope": "V4 four-piece actual UTF-8 decode and no replacement/private-use chars; retired legacy sources/quality file check not applicable",
+  "unsupported_core_claims_provenance": {
+    "method": "CONSUMER_NATIVE_CLAIM_GROUPED_EVIDENCE_V2",
+    "core_claim_ids": [],
+    "evidence_records": 7,
+    "unique_claim_ids": 7,
+    "native_evidence_blocking": 0,
+    "formal_source_identity": "PASS",
+    "formal_inline_citation": "PASS",
+    "native_v4_content": "PASS",
+    "native_temporal": "PASS",
+    "ledger_sha256": "b042162309cd5a0eb14986b761b88bb0260a36ebcf6b2463489e9b6d03cffe5f",
+    "body_sha256": "00969cd2f2d7741c9f9fdd7863b348b491c6a794628b3bed7473d81b20d61330"
+  }
+}
