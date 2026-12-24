@@ -4,13 +4,11 @@
   "window_end": "2026-12-24T10:00:00+08:00",
   "scheduled_for": "2026-12-24T10:30:00+08:00",
   "started_at": "2026-12-24T02:30:11.445665Z",
-  "status": "PRODUCER_SUCCESS_CANDIDATES_PENDING_WORK",
+  "status": "FORMAL_PROMOTED__SITE_PUBLISHED",
   "authority_version": 157,
   "authority_file_id": "file_00000000b4c482128eb63ef2f4cf2b61",
   "authority_sha256": "6d9636b20256d6771fd2abd666db18fafc745b3ef7a7391531c1f7234bb411d1",
-  "queue_for_12_30_work": [
-    "2026-12-24"
-  ],
+  "queue_for_12_30_work": [],
   "research_checkpoint": {
     "status": "P1_FROZEN_AND_READ_BACK",
     "verified_sources": [
@@ -273,7 +271,7 @@
       "LNG/LPG and oil market search underway; not a qualified product."
     ]
   },
-  "completed_at": "2026-12-24T02:35:52.112Z",
+  "completed_at": "2026-12-24T02:44:58.955Z",
   "post_run_self_audit_status": "PASS",
   "evidence_claim_role_status": "PASS",
   "evidence_support_alignment_status": "PASS",
@@ -675,8 +673,8 @@
       ]
     ]
   },
-  "formal_status": "NOT_FORMALLY_PROMOTED",
-  "formal_queue_eligible": true,
+  "formal_status": "FORMAL_PROMOTED",
+  "formal_queue_eligible": false,
   "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
   "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
   "producer_status": "PUBLIC_CORE_ACCEPTED",
@@ -728,5 +726,70 @@
   "checked_claim_ids": 6,
   "evidence_record_count": 6,
   "window_eligible_unique_source_count": 6,
-  "candidate_manifest_sha256": "26dfca41e0415d7b1a9d04ecc166c06737a2e96ed5bf0ebe57d6daf86d5405f4"
+  "candidate_manifest_sha256": "26dfca41e0415d7b1a9d04ecc166c06737a2e96ed5bf0ebe57d6daf86d5405f4",
+  "site_status": "SITE_PUBLISHED",
+  "site_publication_performed": true,
+  "formal_promotion_performed": true,
+  "canonical_mutation_performed": true,
+  "publication_debt": 0,
+  "release_debt": 0,
+  "formal_release": {
+    "target_date": "2026-12-24",
+    "authority_version": 158,
+    "authority_file_id": "file_000000007e5c92a7bb83c00d180a77dc",
+    "authority_sha256": "0a2e8589f3fc7e0fde4f12423517cc01ed3dfff437f5a70334ce79b6ee87637c",
+    "pointer_sha256": "cb79c2841dd466c686ba741b6fce8225a52137cb89315ab69e0533e3f83f95c3",
+    "site_version": 162,
+    "site_deployment_id": "appgdep_6b2c86be7124819197c5ec04c5dbdee1",
+    "site_source_commit": "762df5d590f3545f95cd259b094321fc4b988a56",
+    "remote_zip_sha256": "2931182a4c2bb96327902776d353278da97d49d4eafd1fafd7b4509453e28e94",
+    "formal_status": "FORMAL_PROMOTED",
+    "site_status": "SITE_PUBLISHED",
+    "mirror_readback": "15/15",
+    "p8g_precommit": "10/10 PASS",
+    "p8g_commit_verification": "10/10 PASS",
+    "target_browser": "NOT_RUN",
+    "visual_disposition": "INHERITED_LOW_RISK_DAILY",
+    "remote_html_transport": "VERIFIED_KNOWN_HOST_TRANSPORT_ONLY",
+    "execution_mode": "DOT_NATIVE_FORMAL_RELEASE",
+    "work_launched": false,
+    "checked_at": "2026-12-24T02:44:45.549Z",
+    "real_remote_readback_status": "PASS_14_OF_14_DAILY_20261224",
+    "authority_cas_count": 1,
+    "committed_immutable_readback": "EXACT_ZIP_PTR_15_MIRRORS",
+    "visual_binding": {
+      "internal_html_sha256": "7cc9055df66eded33173c3968641d76ce2e289397f6118614ec6784e3d450c60",
+      "public_html_sha256": "d219c51478e17e81343c191459b93d4539a1ab232c4c74ee3f944aad2222da08",
+      "css_sha256": "c8ac8659b396547b6ada3b7128e86813b984dcdd51d1fc0ed2879a88de5a26ab",
+      "renderer_sha256": "e52d1af516768914dc081c91aab51e7c325a330713324bd82719bdbc745a2cba",
+      "visual_release_manifest_sha256": "7ac338d475b7d48f5216cb54077fad2238e111a9b19ae62ca74415d488e2379a",
+      "disposition": "No new tags/classes/layout/table/style; five cards, previous max text 253 vs 282; native static and P8G pass. Browser NOT_RUN."
+    },
+    "protected_site_file_count_unchanged": 1008,
+    "site_changed_existing_files": 3,
+    "site_new_files": 4,
+    "source_count": 6,
+    "evidence_record_count": 6,
+    "article_cjk": 3099,
+    "signal_cards": 5,
+    "publication_debt": 0,
+    "mirror_readback_status": "PASS_15_OF_15_EXACT_V158_BYTES"
+  },
+  "github_runtime_readback": [
+    {
+      "path": "runtime/CURRENT_PUBLIC.json",
+      "exact": true,
+      "sha": true
+    },
+    {
+      "path": "runtime/DEPLOYMENT_STATE.json",
+      "exact": true,
+      "sha": true
+    },
+    {
+      "path": "status/latest.json",
+      "exact": true,
+      "sha": true
+    }
+  ]
 }
