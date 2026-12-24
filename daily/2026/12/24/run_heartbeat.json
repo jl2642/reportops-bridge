@@ -1,0 +1,40 @@
+{
+  "target_date": "2026-12-24",
+  "window_start": "2026-12-23T10:00:00+08:00",
+  "window_end": "2026-12-24T10:00:00+08:00",
+  "scheduled_for": "2026-12-24T10:30:00+08:00",
+  "started_at": "2026-12-24T02:30:11.445665Z",
+  "status": "RUN_STARTED_BEFORE_PREFLIGHT",
+  "authority_version": 157,
+  "authority_file_id": "file_00000000b4c482128eb63ef2f4cf2b61",
+  "authority_sha256": "6d9636b20256d6771fd2abd666db18fafc745b3ef7a7391531c1f7234bb411d1",
+  "queue_for_12_30_work": [],
+  "research_checkpoint": {
+    "status": "UNACCEPTED_RESEARCH_CHECKPOINT",
+    "verified_sources": [
+      {
+        "title": "Stocks of Crude Oil, Commercial (Excl. Lease Stock)",
+        "publisher": "EIA",
+        "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_a_EPC0_SAX_mbbl_w.htm",
+        "publication_time": "2026-12-23T10:30:00-05:00",
+        "time_basis": "Actual table release date plus EIA official WPSR schedule https://www.eia.gov/petroleum/supply/weekly/schedule.php; Wednesday 10:30 EST, not listed exception",
+        "claim": "12/18 U.S. commercial crude 423309 thousand barrels vs 422481 thousand barrels 12/11 (+828 thousand); Cushing 25452 vs 24234 (+1218 thousand).",
+        "boundary": "Weekly stock estimate, not daily flow or LNG supply."
+      },
+      {
+        "title": "[LNG]：12月23日京津冀鲁市场LNG价格行情",
+        "publisher": "隆众资讯",
+        "url": "https://nenghua.mysteel.com/a/26122315/CE3AB1854B77777D.html",
+        "publication_time": "2026-12-23T15:38:00+08:00",
+        "time_basis": "Search exact document indexed publisher date/time, direct opening returned inaccessible",
+        "claim": "北京7455(+145)、天津7340(+135)、河北7190(+46)、山东7450持平，元/吨；35采集点、22有效样本，取价数据100%成交；成交一般。",
+        "boundary": "Public indexed excerpt only; sampled aggregate, not individual trades or nationwide spot; reverify before acceptance."
+      }
+    ],
+    "gaps": [
+      "Scarborough first cargo ASX announcement timestamp appears before window; not eligible as new signal unless actual qualified update proven.",
+      "JKM, TTF, shipping and physical cargo single-ticket data not yet verified.",
+      "LNG/LPG and oil market search underway; not a qualified product."
+    ]
+  }
+}
