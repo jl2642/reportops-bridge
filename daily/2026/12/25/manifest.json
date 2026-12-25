@@ -1,0 +1,262 @@
+{
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "work_may_rewrite": false,
+  "target_date": "2026-12-25",
+  "window_start": "2026-12-24T10:00:00+08:00",
+  "window_end": "2026-12-25T10:00:00+08:00",
+  "scheduled_for": "2026-12-25T10:30:00+08:00",
+  "scheduled_for_utc": "2026-12-25T02:30:00Z",
+  "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
+  "production_provenance": "DOT_NATURAL_1030_20261225",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_queue_eligible": false,
+  "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
+  "authority_version": 159,
+  "producer_authority_version": 159,
+  "authority_file_id": "file_0000000059c891f581e305b66e3e0545",
+  "authority_sha256": "c30493555e99ea95b23692a7b5ce3b139e4c66d5ce7d08b39153389faf438b2b",
+  "producer_authority_sha256": "c30493555e99ea95b23692a7b5ce3b139e4c66d5ce7d08b39153389faf438b2b",
+  "authority_pointer_sha256": "cb79c2841dd466c686ba741b6fce8225a52137cb89315ab69e0533e3f83f95c3",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "inline_clickable_evidence_count": 45,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "signal_card_count": 5,
+  "cjk_characters_actual": 2869,
+  "executive_cjk_actual": 193,
+  "key_signal_cjk_actual": 1510,
+  "china_chain_cjk_actual": 154,
+  "global_energy_cjk_actual": 151,
+  "industry_operator_cjk_actual": 153,
+  "signal_card_cjk_actual": [
+    288,
+    306,
+    308,
+    280,
+    313
+  ],
+  "ledger_column_count": 43,
+  "ledger_row_count": 6,
+  "evidence_record_count": 6,
+  "source_url_count_distinct": 6,
+  "window_eligible_unique_source_count": 6,
+  "window_eligible_evidence_record_count": 6,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "source_matrix_status": "PASS_WITH_DISCLOSED_GAPS",
+  "guessed_url_count": 0,
+  "unverified_external_source_count": 0,
+  "unverified_source_count": 0,
+  "frozen_at": "2026-12-25T02:37:31.575467+00:00",
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "consumer_status": "PENDING",
+  "reader_status": "PENDING",
+  "post_run_self_audit_status": "PENDING_GITHUB_EXACT_READBACK",
+  "unsupported_core_claims": 0,
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "新华社2月原油收盘；Reuters滚动稿、EIA及发改委核查",
+      "admitted": [
+        "E03"
+      ],
+      "excluded_or_limited": "不采用滚动稿不明确更新时间"
+    },
+    {
+      "channel": "D",
+      "checked": "FT/Reuters欧洲供应与服务拟议、公开TTF/Henry Hub/JKM、PQA船期及租金",
+      "admitted": [
+        "E05"
+      ],
+      "excluded_or_limited": "FT正文受限；精确相应合约结算及实际物流未取得；Wind辅助查口径未得所需合约，不进入公共数据"
+    },
+    {
+      "channel": "A",
+      "checked": "隆众京津冀鲁明时摘录、重庆及上海交易中心挂牌、金联创指数",
+      "admitted": [
+        "E01"
+      ],
+      "excluded_or_limited": "挂牌非逐票，指数无精确发布时分"
+    },
+    {
+      "channel": "B",
+      "checked": "隆众华中、华北、华东及国际丙丁烷来源",
+      "admitted": [
+        "E02"
+      ],
+      "excluded_or_limited": "华中明时；其他报价不使用时点或口径不充分记录"
+    },
+    {
+      "channel": "E",
+      "checked": "发改委调价、惠州项目中新及南方网前期、交易中心公告",
+      "admitted": [
+        "E04",
+        "E06"
+      ],
+      "excluded_or_limited": "仅惠州新披露容量、分阶段参数；既有开工不刷新；运力结果未核"
+    }
+  ],
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "不采用滚动稿不明确更新时间"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "FT正文受限；精确相应合约结算及实际物流未取得；Wind辅助查口径未得所需合约，不进入公共数据"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "挂牌非逐票，指数无精确发布时分"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "华中明时；其他报价不使用时点或口径不充分记录"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "仅惠州新披露容量、分阶段参数；既有开工不刷新；运力结果未核"
+    }
+  ],
+  "signal_priority_ranking": [
+    {
+      "rank": 1,
+      "evidence": [
+        "E01"
+      ],
+      "reason": "区域LNG接货再上调"
+    },
+    {
+      "rank": 2,
+      "evidence": [
+        "E06"
+      ],
+      "reason": "接收站实际分期与能力新增披露"
+    },
+    {
+      "rank": 3,
+      "evidence": [
+        "E03",
+        "E04"
+      ],
+      "reason": "成品油政策实际调整与同月原油收盘"
+    },
+    {
+      "rank": 4,
+      "evidence": [
+        "E02"
+      ],
+      "reason": "民用LPG区域价格"
+    },
+    {
+      "rank": 5,
+      "evidence": [
+        "E05"
+      ],
+      "reason": "欧洲LNG终端拟议动向"
+    }
+  ],
+  "candidate_files_sha256": {
+    "public_core.md": "3699d7836fd003678a20c36b39a8e80958e3273e2af0cd2077e1232b4bf7a81c",
+    "evidence.json": "790b059379d55abb4381321637ee45b823cf517f44100409ee7598b0415cfdf7",
+    "evidence_ledger_v2_2026-12-25.csv": "fe9d9738642c93ef7963242273e7668af9775cae7e48335d3b48ba0819768ed9"
+  },
+  "native_gate_execution": {
+    "v4": {
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "4d2a6919e79fe1c177dd487bdba6b09a85b4d23189d7a41cadc522b970c83460"
+    },
+    "policy": {
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "status": "PASS",
+      "receipt": "source.json",
+      "receipt_sha256": "f60056fea2a70a7f5bfcf93f4bcf5c32f11c28f78fadebd6395872bb2780ad80"
+    },
+    "citation": {
+      "status": "PASS",
+      "receipt": "inline.json",
+      "receipt_sha256": "30141616e957be481213923f47f8ab8aa91abcf82a2d0751d4ba3ee9ac858d30"
+    },
+    "evidence": {
+      "status": "PASS",
+      "receipt": "evidence_gate.json",
+      "receipt_sha256": "0565e3e5a477ed51c0c6d02c4fc404b1d6acaf68a2cbdd784f9d05207c7d43b7"
+    },
+    "temporal": {
+      "status": "PASS",
+      "receipt": "temporal.log",
+      "receipt_sha256": "600f3489fbbaa8e3c522f30be4b7770d3a6a2fed192f3cc1538b6fc8fe2d0147"
+    },
+    "content": {
+      "status": "PASS",
+      "receipt": "content.log",
+      "receipt_sha256": "c23573730be468127e190ed9f0e1d865e5d7bc20458642d60c5bdfd1b706e247"
+    },
+    "numeric": {
+      "status": "PASS",
+      "receipt": "daily_numeric_integrity_validation_20261225.md",
+      "receipt_sha256": "4555a7ac143e41e0063742f82200daae24630d1c19cb128bc7d69b4ef89c4abf"
+    }
+  },
+  "encoding_check_scope": "UTF8实际解码、无替换或私用字符；旧V3文件不适用",
+  "inline_citation_gate_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "policy_drift_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "numeric_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "encoding_integrity_status": "PASS",
+  "window_status": "PASS",
+  "strict_v2_ledger_status": "PASS",
+  "evidence_status": "PASS",
+  "source_identity_gate_status": "PASS_V2",
+  "visual_risk_review": {
+    "disposition": "INHERITED_LOW_RISK_DAILY",
+    "target_day_desktop": "NOT_RUN",
+    "target_day_mobile": "NOT_RUN",
+    "comparator": "2026-12-24",
+    "native_static_status": "PASS",
+    "target_html_sha256": "c88971242c7308028ebaf2e1d958b5adc07f6a707740127d6cb8a87bda6b3bfc",
+    "approved_css_sha256": "c8ac8659b396547b6ada3b7128e86813b984dcdd51d1fc0ed2879a88de5a26ab",
+    "renderer_sha256": "e52d1af516768914dc081c91aab51e7c325a330713324bd82719bdbc745a2cba",
+    "visual_release_manifest_sha256": "7ac338d475b7d48f5216cb54077fad2238e111a9b19ae62ca74415d488e2379a",
+    "reason": "同一renderer/CSS/基线，静态门禁通过，同类十个h2/六个h3/18p，类集合一致，无表格或新组件，无异常不可分割正文；未运行当日浏览器"
+  },
+  "unsupported_core_claims_provenance": {
+    "method": "CONSUMER_NATIVE_CLAIM_GROUPED_EVIDENCE_V2",
+    "core_claim_ids": [],
+    "evidence_records": 6,
+    "unique_claim_ids": 6,
+    "native_evidence_blocking": 0,
+    "formal_source_identity": "PASS",
+    "formal_inline_citation": "PASS",
+    "native_v4_content": "PASS",
+    "native_temporal": "PASS",
+    "ledger_sha256": "fe9d9738642c93ef7963242273e7668af9775cae7e48335d3b48ba0819768ed9",
+    "body_sha256": "3699d7836fd003678a20c36b39a8e80958e3273e2af0cd2077e1232b4bf7a81c"
+  }
+}
