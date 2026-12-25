@@ -940,5 +940,24 @@
         "verification": "EXACT_BYTES"
       }
     ]
-  }
+  },
+  "github_runtime_readback": [
+    {
+      "path": "runtime/CURRENT_PUBLIC.json",
+      "exact": true,
+      "sha": "6ecebc39a14bd47c24389ab887f04fe055d78bc7"
+    },
+    {
+      "path": "runtime/DEPLOYMENT_STATE.json",
+      "exact": true,
+      "sha": "bc434d3d4fe0282795488540521df2fbf44a6943"
+    },
+    {
+      "path": "status/latest.json",
+      "exact": true,
+      "sha": "aab890d95c380da7b6d4998746210285622cffb3"
+    }
+  ],
+  "github_runtime_readback_commit": "50c1fe8c83e9fede7b3887ded1ea36828aae89ac",
+  "github_runtime_readback_status": "PASS_3_OF_3_EXACT_TWO_READS"
 }
