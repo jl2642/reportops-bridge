@@ -4,13 +4,15 @@
   "window_end": "2026-12-25T10:00:00+08:00",
   "scheduled_for": "2026-12-25T10:30:00+08:00",
   "started_at": "2026-12-25T02:32:28Z",
-  "status": "RESEARCH_CHECKPOINT",
+  "status": "SUCCESS",
   "authority_version": 159,
   "authority_file_id": "file_0000000059c891f581e305b66e3e0545",
   "authority_sha256": "c30493555e99ea95b23692a7b5ce3b139e4c66d5ce7d08b39153389faf438b2b",
-  "queue_for_12_30_work": [],
+  "queue_for_12_30_work": [
+    "2026-12-25"
+  ],
   "research_checkpoint": {
-    "status": "VERIFIED_RESEARCH_PARTIAL",
+    "status": "P1_FROZEN_AND_READ_BACK",
     "verified_sources": [
       {
         "id": "E01",
@@ -268,5 +270,461 @@
     "gaps": [
       "当窗JKM、TTF、Henry Hub精确同合约数据仍需核查；逐票、实际港口卸货和租金缺证。"
     ]
-  }
+  },
+  "completed_at": "2026-12-25T02:38:19.528Z",
+  "post_run_self_audit_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "failure_stage": "",
+  "failure_reason": "",
+  "production_provenance": "DOT_NATURAL_1030_20261225",
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "新华社2月原油收盘；Reuters滚动稿、EIA及发改委核查",
+      "admitted": [
+        "E03"
+      ],
+      "excluded_or_limited": "不采用滚动稿不明确更新时间"
+    },
+    {
+      "channel": "D",
+      "checked": "FT/Reuters欧洲供应与服务拟议、公开TTF/Henry Hub/JKM、PQA船期及租金",
+      "admitted": [
+        "E05"
+      ],
+      "excluded_or_limited": "FT正文受限；精确相应合约结算及实际物流未取得；Wind辅助查口径未得所需合约，不进入公共数据"
+    },
+    {
+      "channel": "A",
+      "checked": "隆众京津冀鲁明时摘录、重庆及上海交易中心挂牌、金联创指数",
+      "admitted": [
+        "E01"
+      ],
+      "excluded_or_limited": "挂牌非逐票，指数无精确发布时分"
+    },
+    {
+      "channel": "B",
+      "checked": "隆众华中、华北、华东及国际丙丁烷来源",
+      "admitted": [
+        "E02"
+      ],
+      "excluded_or_limited": "华中明时；其他报价不使用时点或口径不充分记录"
+    },
+    {
+      "channel": "E",
+      "checked": "发改委调价、惠州项目中新及南方网前期、交易中心公告",
+      "admitted": [
+        "E04",
+        "E06"
+      ],
+      "excluded_or_limited": "仅惠州新披露容量、分阶段参数；既有开工不刷新；运力结果未核"
+    }
+  ],
+  "source_gaps": [
+    {
+      "channel": "C",
+      "status": "DATA_GAP",
+      "reason": "不采用滚动稿不明确更新时间"
+    },
+    {
+      "channel": "D",
+      "status": "DATA_GAP",
+      "reason": "FT正文受限；精确相应合约结算及实际物流未取得；Wind辅助查口径未得所需合约，不进入公共数据"
+    },
+    {
+      "channel": "A",
+      "status": "DATA_GAP",
+      "reason": "挂牌非逐票，指数无精确发布时分"
+    },
+    {
+      "channel": "B",
+      "status": "DATA_GAP",
+      "reason": "华中明时；其他报价不使用时点或口径不充分记录"
+    },
+    {
+      "channel": "E",
+      "status": "DATA_GAP",
+      "reason": "仅惠州新披露容量、分阶段参数；既有开工不刷新；运力结果未核"
+    }
+  ],
+  "candidate_files_sha256": {
+    "public_core.md": "3699d7836fd003678a20c36b39a8e80958e3273e2af0cd2077e1232b4bf7a81c",
+    "evidence.json": "790b059379d55abb4381321637ee45b823cf517f44100409ee7598b0415cfdf7",
+    "evidence_ledger_v2_2026-12-25.csv": "fe9d9738642c93ef7963242273e7668af9775cae7e48335d3b48ba0819768ed9",
+    "manifest.json": "4f7027a35ba3fe605176fb2336f6b6ad4b496dbc2b0dbd0ccb428ae08ad14d48"
+  },
+  "candidate_files_blob_sha": {
+    "public_core.md": "67ca63c61f3f9ceaa98032509aba18a9ecf7e425",
+    "evidence.json": "1bc22251f866b4c5a18f8cdf2f8247380a6e3b21",
+    "evidence_ledger_v2_2026-12-25.csv": "e992b284a5cb4850a739cfd6d0625a060d3bfc5f",
+    "manifest.json": "40deb6f09d21f86e7df0984b400a5360dfa48281"
+  },
+  "github_readback": {
+    "status": "PASS",
+    "rounds": 2,
+    "files": 4,
+    "proof": [
+      [
+        {
+          "path": "public_core.md",
+          "ok": true,
+          "sha": "67ca63c61f3f9ceaa98032509aba18a9ecf7e425",
+          "sha256": "3699d7836fd003678a20c36b39a8e80958e3273e2af0cd2077e1232b4bf7a81c"
+        },
+        {
+          "path": "evidence.json",
+          "ok": true,
+          "sha": "1bc22251f866b4c5a18f8cdf2f8247380a6e3b21",
+          "sha256": "790b059379d55abb4381321637ee45b823cf517f44100409ee7598b0415cfdf7"
+        },
+        {
+          "path": "evidence_ledger_v2_2026-12-25.csv",
+          "ok": true,
+          "sha": "e992b284a5cb4850a739cfd6d0625a060d3bfc5f",
+          "sha256": "fe9d9738642c93ef7963242273e7668af9775cae7e48335d3b48ba0819768ed9"
+        },
+        {
+          "path": "manifest.json",
+          "ok": true,
+          "sha": "40deb6f09d21f86e7df0984b400a5360dfa48281",
+          "sha256": "4f7027a35ba3fe605176fb2336f6b6ad4b496dbc2b0dbd0ccb428ae08ad14d48"
+        }
+      ],
+      [
+        {
+          "path": "public_core.md",
+          "ok": true,
+          "sha": "67ca63c61f3f9ceaa98032509aba18a9ecf7e425",
+          "sha256": "3699d7836fd003678a20c36b39a8e80958e3273e2af0cd2077e1232b4bf7a81c"
+        },
+        {
+          "path": "evidence.json",
+          "ok": true,
+          "sha": "1bc22251f866b4c5a18f8cdf2f8247380a6e3b21",
+          "sha256": "790b059379d55abb4381321637ee45b823cf517f44100409ee7598b0415cfdf7"
+        },
+        {
+          "path": "evidence_ledger_v2_2026-12-25.csv",
+          "ok": true,
+          "sha": "e992b284a5cb4850a739cfd6d0625a060d3bfc5f",
+          "sha256": "fe9d9738642c93ef7963242273e7668af9775cae7e48335d3b48ba0819768ed9"
+        },
+        {
+          "path": "manifest.json",
+          "ok": true,
+          "sha": "40deb6f09d21f86e7df0984b400a5360dfa48281",
+          "sha256": "4f7027a35ba3fe605176fb2336f6b6ad4b496dbc2b0dbd0ccb428ae08ad14d48"
+        }
+      ]
+    ]
+  },
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_queue_eligible": true,
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "native_gate_execution": {
+    "v4": {
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "4d2a6919e79fe1c177dd487bdba6b09a85b4d23189d7a41cadc522b970c83460"
+    },
+    "policy": {
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "status": "PASS",
+      "receipt": "source.json",
+      "receipt_sha256": "f60056fea2a70a7f5bfcf93f4bcf5c32f11c28f78fadebd6395872bb2780ad80"
+    },
+    "citation": {
+      "status": "PASS",
+      "receipt": "inline.json",
+      "receipt_sha256": "30141616e957be481213923f47f8ab8aa91abcf82a2d0751d4ba3ee9ac858d30"
+    },
+    "evidence": {
+      "status": "PASS",
+      "receipt": "evidence_gate.json",
+      "receipt_sha256": "0565e3e5a477ed51c0c6d02c4fc404b1d6acaf68a2cbdd784f9d05207c7d43b7"
+    },
+    "temporal": {
+      "status": "PASS",
+      "receipt": "temporal.log",
+      "receipt_sha256": "600f3489fbbaa8e3c522f30be4b7770d3a6a2fed192f3cc1538b6fc8fe2d0147"
+    },
+    "content": {
+      "status": "PASS",
+      "receipt": "content.log",
+      "receipt_sha256": "c23573730be468127e190ed9f0e1d865e5d7bc20458642d60c5bdfd1b706e247"
+    },
+    "numeric": {
+      "status": "PASS",
+      "receipt": "daily_numeric_integrity_validation_20261225.md",
+      "receipt_sha256": "4555a7ac143e41e0063742f82200daae24630d1c19cb128bc7d69b4ef89c4abf"
+    }
+  },
+  "policy_drift_status": "PASS",
+  "source_binding_status": "PASS",
+  "checked_claim_ids": 6,
+  "evidence_record_count": 6,
+  "window_eligible_unique_source_count": 6,
+  "candidate_manifest_sha256": "4f7027a35ba3fe605176fb2336f6b6ad4b496dbc2b0dbd0ccb428ae08ad14d48",
+  "verified_sources": [
+    {
+      "id": "E01",
+      "claim_id": "D20261225-A001",
+      "channel": "A",
+      "claim_type": "PRICE",
+      "claim_role": "MATERIAL",
+      "publisher": "隆众资讯（Mysteel）",
+      "source_publisher": "隆众资讯（Mysteel）",
+      "title": "[LNG]：12月24日京津冀鲁市场LNG价格行情",
+      "url": "https://nenghua.mysteel.com/a/26122411/222AF499094DBF9E.html",
+      "canonical_url": "https://nenghua.mysteel.com/a/26122411/222AF499094DBF9E.html",
+      "publication_time": "2026-12-24T11:41:00+08:00",
+      "source_type": "ORIGINAL_MEDIA",
+      "source_tier": "T2_PROFESSIONAL",
+      "independence_group": "隆众资讯（Mysteel）",
+      "cross_check_required": false,
+      "cross_check_group": "",
+      "usage_policy": "PRIMARY",
+      "confidence": "MEDIUM",
+      "claim": "河北7287元/吨，较前日涨97；山东7560元/吨，前日报告7450；35个采集点22个有效样本，取价来自成交，成交表现一般。",
+      "support_excerpt": "河北7287元/吨，较前日涨97；山东7560元/吨，前日报告7450；35个采集点22个有效样本，取价来自成交，成交表现一般。；原文索引明确时分及价格；完整原页受限。区域采样成交价格，不是逐票成交量。",
+      "boundary": "原文索引明确时分及价格；完整原页受限。区域采样成交价格，不是逐票成交量。",
+      "notes": "发布日期、观察期及适用范围分开。",
+      "url_identity_status": "PASS",
+      "url_verified_date": "2026-12-25",
+      "source_identity_receipt": {
+        "verification_method": "SEARCH_RESULT_OBSERVED",
+        "observed_url": "https://nenghua.mysteel.com/a/26122411/222AF499094DBF9E.html",
+        "canonical_url": "https://nenghua.mysteel.com/a/26122411/222AF499094DBF9E.html",
+        "observed_title": "[LNG]：12月24日京津冀鲁市场LNG价格行情",
+        "observed_publisher": "隆众资讯（Mysteel）",
+        "title_match_status": "EXACT",
+        "verified_at": "2026-12-25T02:35:24.594Z"
+      },
+      "support": "DIRECT",
+      "proxy_disclosure": "NOT_A_PROXY",
+      "data_period_end": "2026-12-24",
+      "beijing_time": "2026-12-24T11:41:00.000+08:00",
+      "price_value": "7287",
+      "price_unit": "元/吨",
+      "price_currency": "CNY",
+      "price_geography": "河北",
+      "price_basis": "区域主流接货成交样本价",
+      "price_observation_time": "2026-12-24"
+    },
+    {
+      "id": "E02",
+      "claim_id": "D20261225-B002",
+      "channel": "B",
+      "claim_type": "PRICE",
+      "claim_role": "MATERIAL",
+      "publisher": "隆众资讯（Mysteel）",
+      "source_publisher": "隆众资讯（Mysteel）",
+      "title": "[液化气]：华中液化气市场午间评述（20261224）",
+      "url": "https://nenghua.mysteel.com/a/26122411/0D3D0D252A552970.html",
+      "canonical_url": "https://nenghua.mysteel.com/a/26122411/0D3D0D252A552970.html",
+      "publication_time": "2026-12-24T11:33:00+08:00",
+      "source_type": "ORIGINAL_MEDIA",
+      "source_tier": "T2_PROFESSIONAL",
+      "independence_group": "隆众资讯（Mysteel）",
+      "cross_check_required": false,
+      "cross_check_group": "",
+      "usage_policy": "PRIMARY",
+      "confidence": "MEDIUM",
+      "claim": "华中民用液化气价格回稳，主流区间5950至7080元/吨。",
+      "support_excerpt": "华中民用液化气价格回稳，主流区间5950至7080元/吨。；原文索引可见时点与价格；仅华中民用气市场区间，不代表进口纯丙烷、全国均价或实际吨数。",
+      "boundary": "原文索引可见时点与价格；仅华中民用气市场区间，不代表进口纯丙烷、全国均价或实际吨数。",
+      "notes": "发布日期、观察期及适用范围分开。",
+      "url_identity_status": "PASS",
+      "url_verified_date": "2026-12-25",
+      "source_identity_receipt": {
+        "verification_method": "SEARCH_RESULT_OBSERVED",
+        "observed_url": "https://nenghua.mysteel.com/a/26122411/0D3D0D252A552970.html",
+        "canonical_url": "https://nenghua.mysteel.com/a/26122411/0D3D0D252A552970.html",
+        "observed_title": "[液化气]：华中液化气市场午间评述（20261224）",
+        "observed_publisher": "隆众资讯（Mysteel）",
+        "title_match_status": "EXACT",
+        "verified_at": "2026-12-25T02:35:24.594Z"
+      },
+      "support": "DIRECT",
+      "proxy_disclosure": "NOT_A_PROXY",
+      "data_period_end": "2026-12-24",
+      "beijing_time": "2026-12-24T11:33:00.000+08:00",
+      "price_value": "5950",
+      "price_unit": "元/吨",
+      "price_currency": "CNY",
+      "price_geography": "华中",
+      "price_basis": "民用气主流价格区间下限（非均价）",
+      "price_observation_time": "2026-12-24"
+    },
+    {
+      "id": "E03",
+      "claim_id": "D20261225-C003",
+      "channel": "C",
+      "claim_type": "PRICE",
+      "claim_role": "MATERIAL",
+      "publisher": "新华网",
+      "source_publisher": "新华网",
+      "title": "国际油价24日涨跌不一",
+      "url": "https://www2.xinhuanet.com/20261225/d992fd71aaf1478bb32b8820180f7f79/c.html",
+      "canonical_url": "https://www2.xinhuanet.com/20261225/d992fd71aaf1478bb32b8820180f7f79/c.html",
+      "publication_time": "2026-12-25T06:41:18+08:00",
+      "source_type": "ORIGINAL_MEDIA",
+      "source_tier": "T2_PROFESSIONAL",
+      "independence_group": "新华网",
+      "cross_check_required": false,
+      "cross_check_group": "",
+      "usage_policy": "PRIMARY",
+      "confidence": "HIGH",
+      "claim": "纽约二月轻质原油收80.93美元/桶，跌0.36；伦敦二月Brent收90.80美元/桶，涨0.15。",
+      "support_excerpt": "纽约二月轻质原油收80.93美元/桶，跌0.36；伦敦二月Brent收90.80美元/桶，涨0.15。；新华社实际打开原文；12月24日交易日收盘、同交割月，不是现货。",
+      "boundary": "新华社实际打开原文；12月24日交易日收盘、同交割月，不是现货。",
+      "notes": "发布日期、观察期及适用范围分开。",
+      "url_identity_status": "PASS",
+      "url_verified_date": "2026-12-25",
+      "source_identity_receipt": {
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "observed_url": "https://www2.xinhuanet.com/20261225/d992fd71aaf1478bb32b8820180f7f79/c.html",
+        "canonical_url": "https://www2.xinhuanet.com/20261225/d992fd71aaf1478bb32b8820180f7f79/c.html",
+        "observed_title": "国际油价24日涨跌不一",
+        "observed_publisher": "新华网",
+        "title_match_status": "EXACT",
+        "verified_at": "2026-12-25T02:35:24.594Z"
+      },
+      "support": "DIRECT",
+      "proxy_disclosure": "NOT_A_PROXY",
+      "data_period_end": "2026-12-24",
+      "beijing_time": "2026-12-25T06:41:18.000+08:00",
+      "price_value": "80.93",
+      "price_unit": "美元/桶",
+      "price_currency": "USD",
+      "price_geography": "美国",
+      "price_basis": "NYMEX 2月轻质原油期货收盘",
+      "price_observation_time": "2026-12-24"
+    },
+    {
+      "id": "E04",
+      "claim_id": "D20261225-E004",
+      "channel": "E",
+      "claim_type": "EVENT",
+      "claim_role": "MATERIAL",
+      "publisher": "新华网",
+      "source_publisher": "新华网",
+      "title": "国内汽、柴油价格每吨分别下调275元、270元",
+      "url": "https://www.xinhuanet.com/fortune/20261224/076106f3619b4a8e9a9ee0dfa6dffef5/c.html",
+      "canonical_url": "https://www.xinhuanet.com/fortune/20261224/076106f3619b4a8e9a9ee0dfa6dffef5/c.html",
+      "publication_time": "2026-12-24T15:01:00+08:00",
+      "source_type": "ORIGINAL_MEDIA",
+      "source_tier": "T2_PROFESSIONAL",
+      "independence_group": "新华网",
+      "cross_check_required": false,
+      "cross_check_group": "",
+      "usage_policy": "PRIMARY",
+      "confidence": "HIGH",
+      "claim": "国家发改委宣布12月24日24时起标准品汽油、柴油每吨下调275、270元。",
+      "support_excerpt": "国家发改委宣布12月24日24时起标准品汽油、柴油每吨下调275、270元。；新华网转载国家发改委微信公众号的精确发布时间，发改委官网同日原文（https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html）已核同一事实；调价机制与零售上限，不代表每一实际交易。",
+      "boundary": "新华网转载国家发改委微信公众号的精确发布时间，发改委官网同日原文（https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html）已核同一事实；调价机制与零售上限，不代表每一实际交易。",
+      "notes": "发布日期、观察期及适用范围分开。",
+      "url_identity_status": "PASS",
+      "url_verified_date": "2026-12-25",
+      "source_identity_receipt": {
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "observed_url": "https://www.xinhuanet.com/fortune/20261224/076106f3619b4a8e9a9ee0dfa6dffef5/c.html",
+        "canonical_url": "https://www.xinhuanet.com/fortune/20261224/076106f3619b4a8e9a9ee0dfa6dffef5/c.html",
+        "observed_title": "国内汽、柴油价格每吨分别下调275元、270元",
+        "observed_publisher": "新华网",
+        "title_match_status": "EXACT",
+        "verified_at": "2026-12-25T02:35:24.594Z"
+      },
+      "support": "DIRECT",
+      "proxy_disclosure": "NOT_A_PROXY",
+      "data_period_end": "2026-12-24",
+      "beijing_time": "2026-12-24T15:01:00.000+08:00"
+    },
+    {
+      "id": "E05",
+      "claim_id": "D20261225-D005",
+      "channel": "D",
+      "claim_type": "EVENT",
+      "claim_role": "MATERIAL",
+      "publisher": "Reuters",
+      "source_publisher": "Reuters",
+      "title": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says",
+      "url": "https://www.reuters.com/business/energy/us-plans-45-billion-lng-sales-europe-over-next-13-years-ft-reports-2026-12-24/",
+      "canonical_url": "https://www.reuters.com/business/energy/us-plans-45-billion-lng-sales-europe-over-next-13-years-ft-reports-2026-12-24/",
+      "publication_time": "2026-12-24T05:16:29Z",
+      "source_type": "ORIGINAL_MEDIA",
+      "source_tier": "T2_PROFESSIONAL",
+      "independence_group": "Reuters",
+      "cross_check_required": false,
+      "cross_check_group": "",
+      "usage_policy": "PRIMARY",
+      "confidence": "MEDIUM",
+      "claim": "Reuters 引述FT与美国驻比利时大使访谈，称美国拟争取欧洲LNG销售、并推动替代俄方在比利时的码头服务；450亿美元为13年估计，不是签约金额。",
+      "support_excerpt": "Reuters 引述FT与美国驻比利时大使访谈，称美国拟争取欧洲LNG销售、并推动替代俄方在比利时的码头服务；450亿美元为13年估计，不是签约金额。；实际打开Reuters报道；时间为原文检索元数据；FT首发同窗但完整原页受限。只报道拟议动向，未有正式招标结果、合同货量和成交价。",
+      "boundary": "实际打开Reuters报道；时间为原文检索元数据；FT首发同窗但完整原页受限。只报道拟议动向，未有正式招标结果、合同货量和成交价。",
+      "notes": "发布日期、观察期及适用范围分开。",
+      "url_identity_status": "PASS",
+      "url_verified_date": "2026-12-25",
+      "source_identity_receipt": {
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "observed_url": "https://www.reuters.com/business/energy/us-plans-45-billion-lng-sales-europe-over-next-13-years-ft-reports-2026-12-24/",
+        "canonical_url": "https://www.reuters.com/business/energy/us-plans-45-billion-lng-sales-europe-over-next-13-years-ft-reports-2026-12-24/",
+        "observed_title": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says",
+        "observed_publisher": "Reuters",
+        "title_match_status": "EXACT",
+        "verified_at": "2026-12-25T02:35:24.594Z"
+      },
+      "support": "DIRECT",
+      "proxy_disclosure": "NOT_A_PROXY",
+      "data_period_end": "2026-12-24",
+      "beijing_time": "2026-12-24T13:16:29.000+08:00"
+    },
+    {
+      "id": "E06",
+      "claim_id": "D20261225-E006",
+      "channel": "E",
+      "claim_type": "EVENT",
+      "claim_role": "MATERIAL",
+      "publisher": "中国新闻网",
+      "source_publisher": "中国新闻网",
+      "title": "惠州LNG接收站二期项目主体工程全面动工",
+      "url": "https://www.chinanews.com/cj/2026/12-24/10754056.shtml",
+      "canonical_url": "https://www.chinanews.com/cj/2026/12-24/10754056.shtml",
+      "publication_time": "2026-12-24T14:16:57+08:00",
+      "source_type": "ORIGINAL_MEDIA",
+      "source_tier": "T2_PROFESSIONAL",
+      "independence_group": "中国新闻网",
+      "cross_check_required": false,
+      "cross_check_group": "",
+      "usage_policy": "PRIMARY",
+      "confidence": "HIGH",
+      "claim": "新增量化信息：一期最大处理能力610万吨/年，二期建成后745万吨/年，罐容由60万升至141万立方米；分阶段实施，一阶段先建1座27万立方米罐。",
+      "support_excerpt": "新增量化信息：一期最大处理能力610万吨/年，二期建成后745万吨/年，罐容由60万升至141万立方米；分阶段实施，一阶段先建1座27万立方米罐。；12月23日动工已由南方网18:35披露（https://m.itouchtv.cn/article/a722fae02a8c4c076aeb229c04d0ba2b），本窗只收录中新记者新增披露的一期基数、储量和分阶段数据，不重报开工为新事件；规划能力不等实际处理量。",
+      "boundary": "12月23日动工已由南方网18:35披露（https://m.itouchtv.cn/article/a722fae02a8c4c076aeb229c04d0ba2b），本窗只收录中新记者新增披露的一期基数、储量和分阶段数据，不重报开工为新事件；规划能力不等实际处理量。",
+      "notes": "发布日期、观察期及适用范围分开。",
+      "url_identity_status": "PASS",
+      "url_verified_date": "2026-12-25",
+      "source_identity_receipt": {
+        "verification_method": "OPENED_EXACT_DOCUMENT",
+        "observed_url": "https://www.chinanews.com/cj/2026/12-24/10754056.shtml",
+        "canonical_url": "https://www.chinanews.com/cj/2026/12-24/10754056.shtml",
+        "observed_title": "惠州LNG接收站二期项目主体工程全面动工",
+        "observed_publisher": "中国新闻网",
+        "title_match_status": "EXACT",
+        "verified_at": "2026-12-25T02:35:24.594Z"
+      },
+      "support": "DIRECT",
+      "proxy_disclosure": "NOT_A_PROXY",
+      "data_period_end": "2026-12-24",
+      "beijing_time": "2026-12-24T14:16:57.000+08:00"
+    }
+  ]
 }
