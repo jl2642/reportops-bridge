@@ -4,13 +4,15 @@
   "window_end": "2026-12-26T10:00:00+08:00",
   "scheduled_for": "2026-12-26T10:30:00+08:00",
   "started_at": "2026-12-26T02:29:45.187Z",
-  "status": "RESEARCH_IN_PROGRESS",
+  "status": "SUCCESS",
   "authority_version": 161,
   "authority_file_id": "file_00000000c21092a7b57df4e1e4f50c41",
   "authority_sha256": "9ea1a9c20e93da95d887a7a3f8875810775d55ed35f7531f52c5a802450aaa7d",
-  "queue_for_12_30_work": [],
+  "queue_for_12_30_work": [
+    "2026-12-26"
+  ],
   "research_checkpoint": {
-    "status": "VERIFIED_SOURCES_PARTIAL",
+    "status": "P1_FROZEN_AND_READ_BACK",
     "verified_sources": [
       {
         "id": "E01",
@@ -266,5 +268,42 @@
         "reason": "首次披露23日，非当前窗；W52核实。"
       }
     ]
+  },
+  "formal_queue_state": "P1_ACCEPTED_AWAITING_CONSUMER",
+  "production_receipt": {
+    "native_producer_gates": "PASS",
+    "candidate_files": [
+      {
+        "name": "public_core.md",
+        "sha": "60a2221a1b00d0f3336fb618b4c68fd6c276bcfc",
+        "sha256": "2f8a5846729ba9643eb495129edab5198f6ea4ac64a0cef79cc2a9e1a9018c63",
+        "match": true
+      },
+      {
+        "name": "evidence.json",
+        "sha": "025e77f8a1fdeb7d9bba59cdba8a58df8374882b",
+        "sha256": "1620575e44b376a82baf9af2d04ed20671d32ee2bf5b1598788f32e81dc5872c",
+        "match": true
+      },
+      {
+        "name": "evidence_ledger_v2_2026-12-26.csv",
+        "sha": "73f6681547868462d08e5dcbf765338fa4e9f4e2",
+        "sha256": "c76c9bca5375b443b9b9522250d9e6350945dbae2c1bf1c87b9633e602fa582f",
+        "match": true
+      },
+      {
+        "name": "manifest.json",
+        "sha": "7f7b8caf2dbad708f1f35b85792dbd57bfa06900",
+        "sha256": "5d58451a8fca1c1bb1b4afd0903b0228cd551c63680680276f93060681cfd201",
+        "match": true
+      }
+    ],
+    "double_raw_byte_readback": true,
+    "visual": "INHERITED_LOW_RISK_DAILY_NOT_RUN",
+    "formal_status": "NOT_FORMALLY_PROMOTED",
+    "work_usage": 0,
+    "work_quota": "UNKNOWN",
+    "wind": "NOT_CALLED_HOLIDAY_GAP_PUBLIC_SOURCES_ONLY",
+    "finished_at": "2026-12-26T02:34:02.858Z"
   }
 }
