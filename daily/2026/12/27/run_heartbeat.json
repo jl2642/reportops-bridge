@@ -1,0 +1,35 @@
+{
+  "target_date": "2026-12-27",
+  "window_start": "2026-12-26T10:00:00+08:00",
+  "window_end": "2026-12-27T10:00:00+08:00",
+  "scheduled_for": "2026-12-27T10:30:00+08:00",
+  "started_at": "2026-12-27T02:30:39.374Z",
+  "status": "IN_PROGRESS",
+  "authority_version": 162,
+  "authority_file_id": "file_00000000290092a795fbb5150f032a05",
+  "authority_sha256": "e438ebd08122ac52fcbd86637bdeaca13327e4dc56e53b3e9019ea5dd0cbeafc",
+  "queue_for_12_30_work": [],
+  "research_checkpoint": {
+    "status": "VERIFIED_RESEARCH_IN_PROGRESS",
+    "verified_sources": [
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34795302",
+        "title": "升顶成功！",
+        "publisher": "中核集团（澎湃号政务）",
+        "publication_time": "2026-12-26T14:51:00+08:00",
+        "claim": "福建LNG接收站7号27万立方米储罐完成顶升，六座16万立方米已建成；新罐及配套投产后预计储备能力提升约30%，不是投产或接卸提升。",
+        "boundary": "实际阅读政务发布正文，工程阶段非投产。"
+      },
+      {
+        "url": "https://www.hunantoday.cn/news/xhn/202612/34617998.html",
+        "title": "遵义-吉安天然气管道工程（怀化-衡阳段）开工建设",
+        "publisher": "湖南日报·新湖南",
+        "publication_time": "2026-12-26T13:48:22+08:00",
+        "claim": "怀化至衡阳段413.6公里开工；全线约1050公里，设计年输气90亿立方米。",
+        "boundary": "原刊记者报道；设计能力非已投产、非实际气量。"
+      }
+    ]
+  },
+  "formal_queue_state": "NOT_FROZEN",
+  "work_launched": false
+}
