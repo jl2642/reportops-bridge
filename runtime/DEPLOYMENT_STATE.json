@@ -123,7 +123,7 @@
   "public_daily_2026_10_20_download_sha256": "e6451e584fea7e43109aae2553c06c5b7fcfdc7353d6e73f8e03e3e2ecb0b93c",
   "public_weekly_2026_w42_download_sha256": "c240fd90c92fc3f61e54a0fc888c821c369cc0bac67e69ae6169d93f22855132",
   "github_role": "PUBLIC_SAFE_BRIDGE",
-  "github_readback_status": "PENDING_SELF_READBACK",
+  "github_readback_status": "PASS_8_OF_8_MAIN_AND_RELEASE_COMMIT_EXACT",
   "live_site_user_observation_as_of": "2026-10-20T13:24:00+08:00",
   "work_v103_success_receipt_disputed_by_user": true,
   "site_only_corrective_republish_receipt": {
@@ -5308,5 +5308,6 @@
       }
     ]
   },
-  "public_weekly_2026_w52_download_sha256": "c528da5e3d77b76534b6326b878d62ff8ea8be62f17b6d37c554fc6aaf359b39"
+  "public_weekly_2026_w52_download_sha256": "c528da5e3d77b76534b6326b878d62ff8ea8be62f17b6d37c554fc6aaf359b39",
+  "github_reconciled_release_commit": "23f3cde0d49eab940cf6d491d347626c78e5e9d2"
 }

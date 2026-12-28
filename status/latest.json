@@ -157,7 +157,7 @@
     "2026-W52"
   ],
   "github_write_status": "READY_FOR_ATOMIC_TERMINAL_COMMIT",
-  "github_readback_status": "PENDING_SELF_READBACK",
+  "github_readback_status": "PASS_8_OF_8_MAIN_AND_RELEASE_COMMIT_EXACT",
   "concurrency_reconciliation": {
     "detected": true,
     "issue": "LATE_HEARTBEAT_STALE_STATUS_OVERWRITE_FROM_IN_FLIGHT_10_15_RUN",
@@ -6750,5 +6750,6 @@
       }
     ]
   },
-  "public_weekly_2026_w52_download_sha256": "c528da5e3d77b76534b6326b878d62ff8ea8be62f17b6d37c554fc6aaf359b39"
+  "public_weekly_2026_w52_download_sha256": "c528da5e3d77b76534b6326b878d62ff8ea8be62f17b6d37c554fc6aaf359b39",
+  "github_reconciled_release_commit": "23f3cde0d49eab940cf6d491d347626c78e5e9d2"
 }
