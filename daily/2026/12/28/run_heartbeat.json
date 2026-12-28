@@ -4,13 +4,11 @@
   "window_end": "2026-12-28T10:00:00+08:00",
   "scheduled_for": "2026-12-28T10:30:00+08:00",
   "started_at": "2026-12-28T02:34:49Z",
-  "status": "SUCCESS",
+  "status": "FORMAL_PROMOTED__SITE_PUBLISHED",
   "authority_version": 163,
   "authority_file_id": "file_00000000dc549230a30a3cec111d94c2",
   "authority_sha256": "49cf4933e81da82a41beddfe7546f40b7af09587073aa0767b375761e712dd5c",
-  "queue_for_12_30_work": [
-    "2026-12-28"
-  ],
+  "queue_for_12_30_work": [],
   "research_checkpoint": {
     "status": "P1_FROZEN_AND_READ_BACK",
     "verified_sources": [
@@ -334,7 +332,7 @@
       "周一02:22 UTC油价新闻晚于窗口"
     ]
   },
-  "formal_queue_state": "AWAITING_NATIVE_CONSUMER",
+  "formal_queue_state": "FORMALLY_CONSUMED",
   "work_launched": false,
   "production_receipt": {
     "native_producer_gates": "PASS",
@@ -371,5 +369,174 @@
     "work_quota": "UNKNOWN",
     "wind": "NOT_CALLED_PUBLIC_SOURCES_ONLY",
     "finished_at": "2026-12-28T02:41:04.916Z"
-  }
+  },
+  "formal_release_receipt": {
+    "target_date": "2026-12-28",
+    "authority_version": 164,
+    "authority_file_id": "file_00000000a28891f793a69c7c0b3dcab4",
+    "authority_sha256": "acc09ee954e9d4f26b8497cd46585feadff0b1e7d752e456eefa2848295ff334",
+    "pointer_sha256": "37a02711d3e6409c5caec01cd43665afa73d8ae38dac791029bc8d2638242fd3",
+    "site_version": 166,
+    "site_deployment_id": "appgdep_6b31cd7527f081919dd3b204b1576a44",
+    "site_source_commit": "ad480852d9d42cd16cafa782feb513f74d6f488e",
+    "remote_zip_sha256": "6634582cd506a7684e99f05570a2bb6e36427b6e358b8e13ac8c37110dd53d94",
+    "formal_status": "FORMAL_PROMOTED",
+    "site_status": "SITE_PUBLISHED",
+    "mirror_readback": "15/15",
+    "p8g_precommit": "10/10 PASS",
+    "p8g_commit_verification": "24/24 NO_OP_ALREADY_COMMITTED",
+    "target_browser": "NOT_RUN",
+    "visual_disposition": "INHERITED_LOW_RISK_DAILY",
+    "remote_html_transport": "VERIFIED_PROVIDER_SCRIPT_ONLY",
+    "execution_mode": "DOT_NATIVE_FORMAL_RELEASE",
+    "work_launched": false,
+    "work_allowance": "UNKNOWN",
+    "dot_allowance": "UNKNOWN",
+    "wind_research": "NOT_CALLED_PUBLIC_SOURCES_ONLY",
+    "checked_at": "2026-12-28T02:47:23.619Z",
+    "real_remote_readback_status": "PASS_14_OF_14_DAILY_20261228",
+    "authority_cas_count": 1,
+    "committed_immutable_readback": "EXACT_ZIP_PTR_15_MIRRORS",
+    "protected_site_file_count_unchanged": 1024,
+    "site_changed_existing_files": 3,
+    "site_new_files": 4,
+    "source_count": 8,
+    "evidence_record_count": 8,
+    "article_cjk": 3085,
+    "signal_cards": 5,
+    "publication_debt": 0,
+    "mirror_readback_status": "PASS_15_OF_15_EXACT_V164_BYTES",
+    "remote_readback": [
+      {
+        "path": "index.html",
+        "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/",
+        "code": 200,
+        "local_sha": "9dfbc14951634fca235bf396fb2ccedb10176d0f9bb724bc6466cbe232608a62",
+        "remote_sha": "b232af06fddcd55dae475edbb204e97415bdc4b733ba7c5bd3b4dff5df0a7df5",
+        "normalized_sha": "9dfbc14951634fca235bf396fb2ccedb10176d0f9bb724bc6466cbe232608a62",
+        "status": "PASS_PROVIDER_SCRIPT_ONLY"
+      },
+      {
+        "path": "daily/index.html",
+        "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/daily/",
+        "code": 200,
+        "local_sha": "1fbb889f6ef75768e27c883ef8307f068175efcff35324dfb6d2c57b94fe5d77",
+        "remote_sha": "ac6849a8cbf91f701bcc93ae90079a8288f386ee17b9acf9bf5d45a22b5ce2f8",
+        "normalized_sha": "1fbb889f6ef75768e27c883ef8307f068175efcff35324dfb6d2c57b94fe5d77",
+        "status": "PASS_PROVIDER_SCRIPT_ONLY",
+        "retry_url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/daily/?v=166"
+      },
+      {
+        "path": "daily/2026-12-28/index.html",
+        "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/daily/2026-12-28/",
+        "code": 200,
+        "local_sha": "b8d26b21d70ed684d13f4bfda49d75f98b566f58634b372e67caa431f16cebb6",
+        "remote_sha": "70ea16fd23b108ddf075d0cbb9a00ebb03560002a59daaf1ddca866b9be0ed68",
+        "normalized_sha": "b8d26b21d70ed684d13f4bfda49d75f98b566f58634b372e67caa431f16cebb6",
+        "status": "PASS_PROVIDER_SCRIPT_ONLY"
+      },
+      {
+        "path": "downloads/index.html",
+        "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/downloads/",
+        "code": 200,
+        "local_sha": "754122be92208b7b7b9d166b0aeced94dd27c057f378a0cf00814f81b13ebbca",
+        "remote_sha": "d1efb471862c3e04320d479e527655b450191d6b7cd28421d06996f0298c56db",
+        "normalized_sha": "754122be92208b7b7b9d166b0aeced94dd27c057f378a0cf00814f81b13ebbca",
+        "status": "PASS_PROVIDER_SCRIPT_ONLY"
+      },
+      {
+        "path": "downloads/daily/2026-12-28/Energy_Intel_daily_2026-12-28_Public.html",
+        "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/downloads/daily/2026-12-28/Energy_Intel_daily_2026-12-28_Public",
+        "code": 200,
+        "local_sha": "b8d26b21d70ed684d13f4bfda49d75f98b566f58634b372e67caa431f16cebb6",
+        "remote_sha": "7363959db439dcdda0133c22c3b3cd5991a693813dce800f4238e65f60e24eeb",
+        "normalized_sha": "b8d26b21d70ed684d13f4bfda49d75f98b566f58634b372e67caa431f16cebb6",
+        "status": "PASS_PROVIDER_SCRIPT_ONLY"
+      },
+      {
+        "path": "downloads/daily/2026-12-28/Energy_Intel_daily_2026-12-28_Public.zip",
+        "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/downloads/daily/2026-12-28/Energy_Intel_daily_2026-12-28_Public.zip",
+        "code": 200,
+        "local_sha": "6634582cd506a7684e99f05570a2bb6e36427b6e358b8e13ac8c37110dd53d94",
+        "remote_sha": "6634582cd506a7684e99f05570a2bb6e36427b6e358b8e13ac8c37110dd53d94",
+        "normalized_sha": "6634582cd506a7684e99f05570a2bb6e36427b6e358b8e13ac8c37110dd53d94",
+        "status": "PASS_EXACT"
+      },
+      {
+        "path": "downloads/daily/2026-06-29/Energy_Intel_daily_2026-06-29_Public.html",
+        "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/downloads/daily/2026-06-29/Energy_Intel_daily_2026-06-29_Public",
+        "code": 200,
+        "local_sha": "a70e2272a6c9b694dca723b92d265faa0c176b154b5b80a8670bd63dc6a8ab48",
+        "remote_sha": "14c6e993d1d70093684ab6c76c4cc500f4568c3b526a85c4e9a5d66df0874928",
+        "normalized_sha": "a70e2272a6c9b694dca723b92d265faa0c176b154b5b80a8670bd63dc6a8ab48",
+        "status": "PASS_PROVIDER_SCRIPT_ONLY"
+      },
+      {
+        "path": "downloads/daily/2026-06-29/Energy_Intel_daily_2026-06-29_Public.zip",
+        "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/downloads/daily/2026-06-29/Energy_Intel_daily_2026-06-29_Public.zip",
+        "code": 200,
+        "local_sha": "e9f841167c81eb33019792aa8954136ce09670788bb56b7bbbad62850dd9563a",
+        "remote_sha": "e9f841167c81eb33019792aa8954136ce09670788bb56b7bbbad62850dd9563a",
+        "normalized_sha": "e9f841167c81eb33019792aa8954136ce09670788bb56b7bbbad62850dd9563a",
+        "status": "PASS_EXACT"
+      },
+      {
+        "path": "downloads/weekly/2026-W20/Energy_Intel_weekly_2026-W20_Public.html",
+        "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/downloads/weekly/2026-W20/Energy_Intel_weekly_2026-W20_Public",
+        "code": 200,
+        "local_sha": "dc37be19e11429e3c683e7489a937560bb10703b957693830b04719303265098",
+        "remote_sha": "983bd953ad24533fc141c73e3ac9e301e387f736253d647d6d0ab2b380787590",
+        "normalized_sha": "dc37be19e11429e3c683e7489a937560bb10703b957693830b04719303265098",
+        "status": "PASS_PROVIDER_SCRIPT_ONLY"
+      },
+      {
+        "path": "downloads/weekly/2026-W20/Energy_Intel_weekly_2026-W20_Public.zip",
+        "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/downloads/weekly/2026-W20/Energy_Intel_weekly_2026-W20_Public.zip",
+        "code": 200,
+        "local_sha": "63469a20a0d578cabbf44558b1af5b57fba3f88524b00435de71ae815dc8006f",
+        "remote_sha": "63469a20a0d578cabbf44558b1af5b57fba3f88524b00435de71ae815dc8006f",
+        "normalized_sha": "63469a20a0d578cabbf44558b1af5b57fba3f88524b00435de71ae815dc8006f",
+        "status": "PASS_EXACT"
+      },
+      {
+        "path": "downloads/weekly/2026-W25/Energy_Intel_weekly_2026-W25_Public.html",
+        "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/downloads/weekly/2026-W25/Energy_Intel_weekly_2026-W25_Public",
+        "code": 200,
+        "local_sha": "67855fb485da07934fc87ee29175f38365ac4211f68dd1b4ebb206c065ceba8a",
+        "remote_sha": "25e27bdd561f75f4dcd5e2d68adb5a7fe0409b16b6228d286b7137e45f1394a3",
+        "normalized_sha": "67855fb485da07934fc87ee29175f38365ac4211f68dd1b4ebb206c065ceba8a",
+        "status": "PASS_PROVIDER_SCRIPT_ONLY"
+      },
+      {
+        "path": "downloads/weekly/2026-W25/Energy_Intel_weekly_2026-W25_Public.zip",
+        "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/downloads/weekly/2026-W25/Energy_Intel_weekly_2026-W25_Public.zip",
+        "code": 200,
+        "local_sha": "7824acda9c1118a8b452fe71792e708a245a44ee8fcd7dd4483e5aa7a7baad16",
+        "remote_sha": "7824acda9c1118a8b452fe71792e708a245a44ee8fcd7dd4483e5aa7a7baad16",
+        "normalized_sha": "7824acda9c1118a8b452fe71792e708a245a44ee8fcd7dd4483e5aa7a7baad16",
+        "status": "PASS_EXACT"
+      },
+      {
+        "path": "downloads/weekly/2026-W26/Energy_Intel_weekly_2026-W26_Public.html",
+        "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/downloads/weekly/2026-W26/Energy_Intel_weekly_2026-W26_Public",
+        "code": 200,
+        "local_sha": "8bc757c598ca30d0094463f2d8cb4940d18c07e6a9b21f80c904520f9fb9a199",
+        "remote_sha": "c7d1b7bbd050b0f10734fd5159fe011bf6493c18f01f9600b6bd232a744f9f2b",
+        "normalized_sha": "8bc757c598ca30d0094463f2d8cb4940d18c07e6a9b21f80c904520f9fb9a199",
+        "status": "PASS_PROVIDER_SCRIPT_ONLY"
+      },
+      {
+        "path": "downloads/weekly/2026-W26/Energy_Intel_weekly_2026-W26_Public.zip",
+        "url": "https://energy-cycle-report-share.ljjx2020.chatgpt.site/downloads/weekly/2026-W26/Energy_Intel_weekly_2026-W26_Public.zip",
+        "code": 200,
+        "local_sha": "ca0c0166f438d93170c3997d9986d12237314325ffabe7355240379b9c02933f",
+        "remote_sha": "ca0c0166f438d93170c3997d9986d12237314325ffabe7355240379b9c02933f",
+        "normalized_sha": "ca0c0166f438d93170c3997d9986d12237314325ffabe7355240379b9c02933f",
+        "status": "PASS_EXACT"
+      }
+    ]
+  },
+  "formal_status": "FORMAL_PROMOTED",
+  "site_status": "SITE_PUBLISHED",
+  "finished_at": "2026-12-28T02:47:23.619Z"
 }
