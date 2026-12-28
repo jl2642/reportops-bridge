@@ -1,0 +1,249 @@
+{
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "work_may_rewrite": false,
+  "target_date": "2026-12-28",
+  "window_start": "2026-12-27T10:00:00+08:00",
+  "window_end": "2026-12-28T10:00:00+08:00",
+  "scheduled_for": "2026-12-28T10:30:00+08:00",
+  "scheduled_for_utc": "2026-12-28T02:30:00Z",
+  "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
+  "production_provenance": "DOT_NATURAL_1030_20261228",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_queue_eligible": false,
+  "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
+  "authority_version": 163,
+  "producer_authority_version": 163,
+  "authority_file_id": "file_00000000dc549230a30a3cec111d94c2",
+  "authority_sha256": "49cf4933e81da82a41beddfe7546f40b7af09587073aa0767b375761e712dd5c",
+  "producer_authority_sha256": "49cf4933e81da82a41beddfe7546f40b7af09587073aa0767b375761e712dd5c",
+  "authority_pointer_sha256": "7b7b66324edfaa4bd4e4957980c53d9d80ba09c36196af7f1258288c415603d3",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "inline_clickable_evidence_count": 68,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "signal_card_count": 5,
+  "cjk_characters_actual": 3085,
+  "executive_cjk_actual": 199,
+  "key_signal_cjk_actual": 1599,
+  "china_chain_cjk_actual": 167,
+  "global_energy_cjk_actual": 171,
+  "industry_operator_cjk_actual": 145,
+  "signal_card_cjk_actual": [
+    335,
+    325,
+    314,
+    310,
+    300
+  ],
+  "ledger_column_count": 43,
+  "ledger_row_count": 8,
+  "evidence_record_count": 8,
+  "source_url_count_distinct": 8,
+  "window_eligible_unique_source_count": 8,
+  "window_eligible_evidence_record_count": 8,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "source_matrix_status": "PASS_WITH_DISCLOSED_GAPS",
+  "guessed_url_count": 0,
+  "unverified_external_source_count": 0,
+  "unverified_source_count": 0,
+  "frozen_at": "2026-12-28T02:40:05.714201+00:00",
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "consumer_status": "PENDING",
+  "reader_status": "PENDING",
+  "post_run_self_audit_status": "PENDING_GITHUB_EXACT_READBACK",
+  "unsupported_core_claims": 0,
+  "source_matrix": [
+    {
+      "channel": "A",
+      "checked": "新华社山西统计及央视当窗原文、国内LNG供销及交易中心",
+      "admitted": [
+        "E03",
+        "E04"
+      ],
+      "excluded_or_limited": "未核同日同规格实货成交价"
+    },
+    {
+      "channel": "B",
+      "checked": "隆众、金联创、Mysteel实际检索与观察精确条目",
+      "admitted": [
+        "E06",
+        "E07"
+      ],
+      "excluded_or_limited": "供应商报价数值和成交缺权利及完整口径"
+    },
+    {
+      "channel": "C",
+      "checked": "国际原油复市与海湾航运、Reuters报道 exact time",
+      "admitted": [
+        "E08"
+      ],
+      "excluded_or_limited": "正午前新正式结算未取得；02:22 UTC路透油价报道窗外"
+    },
+    {
+      "channel": "D",
+      "checked": "越南政府两篇原文、巴基斯坦官方采购旧公告及国际LNG实物流",
+      "admitted": [
+        "E01",
+        "E02"
+      ],
+      "excluded_or_limited": "巴基斯坦12/24公告仅为历史待验证；日经首发时间未证"
+    },
+    {
+      "channel": "E",
+      "checked": "中国新闻网气象预报原文",
+      "admitted": [
+        "E05"
+      ],
+      "excluded_or_limited": "预报不是实际需求量"
+    }
+  ],
+  "expert_signal_priority_ranking": [
+    {
+      "rank": 1,
+      "evidence": [
+        "E01",
+        "E02"
+      ],
+      "reason": "越南接收站实际开工及潜在气电需求"
+    },
+    {
+      "rank": 2,
+      "evidence": [
+        "E03",
+        "E04"
+      ],
+      "reason": "国内供给和处理能力"
+    },
+    {
+      "rank": 3,
+      "evidence": [
+        "E05"
+      ],
+      "reason": "气温来回变化影响采购时点"
+    },
+    {
+      "rank": 4,
+      "evidence": [
+        "E06",
+        "E07"
+      ],
+      "reason": "局部实货市场报价分化"
+    },
+    {
+      "rank": 5,
+      "evidence": [
+        "E08"
+      ],
+      "reason": "国际航运持续风险"
+    }
+  ],
+  "candidate_files_sha256": {
+    "public_core.md": "1fc48148b9ba19bb132838299ae5c79defe333c9ecf629352dfac13ffacc5440",
+    "evidence.json": "a706f1f658c07a5784be4e4f1f62ad284675bf3eceea5ecc41ec953447170684",
+    "evidence_ledger_v2_2026-12-28.csv": "8fdfbc5eec43af790c3419a3f8f54c76f17445d34820976650172bdf9125a5f4"
+  },
+  "native_gate_execution": {
+    "v4": {
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "d9eb56e56eb9b93aaeb2192d4b9f16343a81e2ec5361cb83f53a9135d2339e1a"
+    },
+    "policy": {
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "status": "PASS",
+      "receipt": "source.json",
+      "receipt_sha256": "1fe6ff911968c8e54c35f0f809e453adfcd450005f32ba557db5493a817ca64d"
+    },
+    "citation": {
+      "status": "PASS",
+      "receipt": "inline.json",
+      "receipt_sha256": "d21a9da6862aae30f7358e130023f2f31d1b6869a064b982563670afaa20a19b"
+    },
+    "evidence": {
+      "status": "PASS",
+      "receipt": "evidence_gate.json",
+      "receipt_sha256": "0738d289ea045895c971130e4398f73111006bddb1f351cff87abc5614198ae0"
+    },
+    "temporal": {
+      "status": "PASS",
+      "receipt": "temporal.log",
+      "receipt_sha256": "d41993e982988458cb8904c1da690a9527786c469f0d3cb7e8810f5d8e4225a4"
+    },
+    "content": {
+      "status": "PASS",
+      "receipt": "content.log",
+      "receipt_sha256": "1c9a2648145329b4a3d2fed8d267b6702a9d40c203fdb48239c81f14d10039d7"
+    },
+    "numeric": {
+      "status": "PASS",
+      "receipt": "numeric.log",
+      "receipt_sha256": "d92d8e553b1e3b57ff17909abb1f8252b90ed5f0de590647d39a0f017e9b2043"
+    },
+    "reader_static": {
+      "status": "PASS",
+      "receipt": "static.json",
+      "receipt_sha256": "567dce6e187d244e68bf6c2d5e3c1b40d320fd9bc6feac5bfde70c0bb7259c04"
+    },
+    "reader_inline": {
+      "status": "PASS",
+      "receipt": "inline_html.json",
+      "receipt_sha256": "ed926b3c081fe40784894577b60786793479e4baabca9e7e1e7512b64203932a"
+    }
+  },
+  "inline_citation_gate_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "policy_drift_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "numeric_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "encoding_integrity_status": "PASS",
+  "window_status": "PASS",
+  "strict_v2_ledger_status": "PASS",
+  "evidence_status": "PASS",
+  "source_identity_gate_status": "PASS_V2",
+  "encoding_check_scope": "UTF8实际解码、无替换字符；现行V4",
+  "visual_risk_review": {
+    "disposition": "INHERITED_LOW_RISK_DAILY",
+    "target_day_desktop": "NOT_RUN",
+    "target_day_mobile": "NOT_RUN",
+    "comparator": "2026-12-27",
+    "native_static_status": "PASS",
+    "target_html_sha256": "0f4581363b99c0a1e2e9e33991dcc30ee65c2627b6200ff8461a10461685a0b5",
+    "approved_css_sha256": "c8ac8659b396547b6ada3b7128e86813b984dcdd51d1fc0ed2879a88de5a26ab",
+    "renderer_sha256": "e52d1af516768914dc081c91aab51e7c325a330713324bd82719bdbc745a2cba",
+    "visual_release_manifest_sha256": "7ac338d475b7d48f5216cb54077fad2238e111a9b19ae62ca74415d488e2379a",
+    "reason": "同一renderer/CSS/批准基线、原生静态及HTML引用通过；相同10个h2及6个h3，无表格或新组件，既有列表布局；目标浏览器未运行"
+  },
+  "unsupported_core_claims_provenance": {
+    "method": "CONSUMER_NATIVE_CLAIM_GROUPED_EVIDENCE_V2",
+    "core_claim_ids": [],
+    "evidence_records": 8,
+    "unique_claim_ids": 8,
+    "native_evidence_blocking": 0,
+    "formal_source_identity": "PASS",
+    "formal_inline_citation": "PASS",
+    "native_v4_content": "PASS",
+    "native_temporal": "PASS",
+    "ledger_sha256": "8fdfbc5eec43af790c3419a3f8f54c76f17445d34820976650172bdf9125a5f4",
+    "body_sha256": "1fc48148b9ba19bb132838299ae5c79defe333c9ecf629352dfac13ffacc5440"
+  }
+}
