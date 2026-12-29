@@ -4,12 +4,12 @@
   "window_end": "2026-12-29T10:00:00+08:00",
   "scheduled_for": "2026-12-29T10:30:00+08:00",
   "started_at": "2026-12-29T02:34:38Z",
-  "status": "RESEARCH_CHECKPOINT_VERIFIED",
+  "status": "SUCCESS",
   "authority_version": 165,
   "authority_file_id": "file_00000000521892a7971d6a2d80fa2cdd",
   "authority_sha256": "0d99bfe5451c5ea236b3127917860d4da16479e4e0d3aafdb3d2ebcb781012f8",
   "research_checkpoint": {
-    "status": "VERIFIED_SOURCES_ONLY",
+    "status": "P1_FROZEN_AND_READ_BACK",
     "verified_sources": [
       {
         "id": "E01",
@@ -373,5 +373,46 @@
     "result": "NO_DATA",
     "points": "UNKNOWN",
     "public_wind_data": false
+  },
+  "queue_for_12_30_work": [
+    "2026-12-29"
+  ],
+  "formal_queue_state": "AWAITING_NATIVE_CONSUMER",
+  "work_launched": false,
+  "production_receipt": {
+    "native_producer_gates": "PASS",
+    "candidate_files": [
+      {
+        "name": "public_core.md",
+        "sha": "1bc6c2e5c62a945bf065fd69106565d5a3c10161",
+        "sha256": "2b0bbfaa41131eadc677bbd9984954b475792bb59409d9f06201b6c5ccf7c185",
+        "match": true
+      },
+      {
+        "name": "evidence.json",
+        "sha": "5c3280aff003bed6f0cc3c1cdb22690e4179b561",
+        "sha256": "57e7a87dbe12801a04d7912d9b65722b47c4157e1310153cbb65352bab5ec598",
+        "match": true
+      },
+      {
+        "name": "evidence_ledger_v2_2026-12-29.csv",
+        "sha": "14d32d61615baaf3c7fe242df86aad24e3c5d606",
+        "sha256": "6f70dbd25be32907bf711a37fceeaf7875e605004f7ed588b6490924888e36e9",
+        "match": true
+      },
+      {
+        "name": "manifest.json",
+        "sha": "1e2aa24a3557fcb4efea6c0cb9eb2eb8f030a303",
+        "sha256": "5c5ef7c430641386198ee646b453174080b79e81f502c3f817425cbbe31f346f",
+        "match": true
+      }
+    ],
+    "double_raw_byte_readback": true,
+    "visual": "INHERITED_LOW_RISK_DAILY_NOT_RUN",
+    "formal_status": "NOT_FORMALLY_PROMOTED",
+    "work_usage": 0,
+    "work_quota": "UNKNOWN",
+    "wind": "ONE_BOUNDED_QUERY_NO_DATA_PUBLIC_SOURCES_ONLY_POINTS_UNKNOWN",
+    "finished_at": "2026-12-29T02:41:34.166Z"
   }
 }
