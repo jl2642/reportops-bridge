@@ -1,0 +1,53 @@
+{
+  "target_date": "2026-12-30",
+  "window_start": "2026-12-29T10:00:00+08:00",
+  "window_end": "2026-12-30T10:00:00+08:00",
+  "scheduled_for": "2026-12-30T10:30:00+08:00",
+  "started_at": "2026-12-30T02:30:00Z",
+  "status": "RESEARCH_IN_PROGRESS",
+  "authority_version": 166,
+  "authority_file_id": "file_00000000994891f5a0cac08ffcaa04a3",
+  "authority_sha256": "14d4223f6abfcdfea59660d3e8f102d265ba8424fed88cd8f063382446bf0b81",
+  "research_checkpoint": {
+    "status": "VERIFIED_RESEARCH_PARTIAL",
+    "verified_sources": [
+      {
+        "id": "E01",
+        "channel": "C",
+        "publisher": "新华社",
+        "title": "国际油价29日下跌",
+        "url": "https://www.xinhuanet.com/20261230/b0f35094f8ec4eab97f900ba12255d88/c.html",
+        "publication_time": "2026-12-30T04:37:10+08:00",
+        "claim": "29日纽约和伦敦二月交货原油期货收盘均继续下跌。",
+        "boundary": "仅交易会话方向，不发布权利未明的行情数值。",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      },
+      {
+        "id": "E02",
+        "channel": "A",
+        "publisher": "上海石油天然气交易中心",
+        "title": "关于开展中海石油气电集团浙江分公司LNG运力竞价交易的公告",
+        "url": "https://www.shpgx.com/html/jygg/20261229/10613.html",
+        "publication_time": "2026-12-29T16:55:13+08:00",
+        "claim": "浙江分公司拟于2027年1—3月常态开展LNG运力竞价。",
+        "boundary": "公告而非实际成交或交付，附件未核。",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      },
+      {
+        "id": "E03",
+        "channel": "B",
+        "publisher": "生意社",
+        "title": "生意社：12月29日金诚石化液化气报价上调",
+        "url": "https://www.rawmex.cn/ppinews-908395.html",
+        "publication_time": "2026-12-29T16:04:54+08:00",
+        "claim": "山东金诚石化炼厂液化气挂牌报价上调。",
+        "boundary": "挂牌方向，不作实际成交或全国均价；数值未取得公开传播授权。",
+        "verification_method": "OPENED_EXACT_DOCUMENT"
+      }
+    ]
+  },
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "canonical_promotion_performed": false,
+  "site_publication_performed": false,
+  "work_launched": false
+}
