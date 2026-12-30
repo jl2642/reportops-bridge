@@ -1,0 +1,236 @@
+{
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "work_may_rewrite": false,
+  "target_date": "2026-12-30",
+  "window_start": "2026-12-29T10:00:00+08:00",
+  "window_end": "2026-12-30T10:00:00+08:00",
+  "scheduled_for": "2026-12-30T10:30:00+08:00",
+  "scheduled_for_utc": "2026-12-30T02:30:00Z",
+  "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
+  "production_provenance": "DOT_NATURAL_1030_20261230",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_queue_eligible": false,
+  "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
+  "authority_version": 166,
+  "producer_authority_version": 166,
+  "authority_file_id": "file_00000000994891f5a0cac08ffcaa04a3",
+  "authority_sha256": "14d4223f6abfcdfea59660d3e8f102d265ba8424fed88cd8f063382446bf0b81",
+  "producer_authority_sha256": "14d4223f6abfcdfea59660d3e8f102d265ba8424fed88cd8f063382446bf0b81",
+  "authority_pointer_sha256": "c2d2b2441bdec7164b79b4cb688d16e944ca91ddea85e5454116b1eb92a8a2ad",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "inline_clickable_evidence_count": 56,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "signal_card_count": 4,
+  "cjk_characters_actual": 2936,
+  "executive_cjk_actual": 165,
+  "key_signal_cjk_actual": 1494,
+  "china_chain_cjk_actual": 171,
+  "global_energy_cjk_actual": 171,
+  "industry_operator_cjk_actual": 143,
+  "signal_card_cjk_actual": [
+    382,
+    380,
+    371,
+    349
+  ],
+  "ledger_column_count": 43,
+  "ledger_row_count": 9,
+  "evidence_record_count": 9,
+  "source_url_count_distinct": 9,
+  "window_eligible_unique_source_count": 9,
+  "window_eligible_evidence_record_count": 9,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "source_matrix_status": "PASS_WITH_DISCLOSED_GAPS",
+  "guessed_url_count": 0,
+  "unverified_external_source_count": 0,
+  "unverified_source_count": 0,
+  "frozen_at": "2026-12-30T02:33:28.139232+00:00",
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "consumer_status": "PENDING",
+  "reader_status": "PENDING",
+  "post_run_self_audit_status": "PENDING_GITHUB_EXACT_READBACK",
+  "unsupported_core_claims": 0,
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "新华社、WSJ、CME会话；SC/PG新闻；原油气数据口径",
+      "admitted": [
+        "E01",
+        "E06"
+      ],
+      "excluded_or_limited": "不采用公开权利未确认数值，交易所最终结算未独立获取。"
+    },
+    {
+      "channel": "D",
+      "checked": "Reuters、Bloomberg、EIA、中央气象台",
+      "admitted": [
+        "E04",
+        "E05",
+        "E09"
+      ],
+      "excluded_or_limited": "EIA仅日期、没有首发时分；航运方向，不分发第三方数值。"
+    },
+    {
+      "channel": "A",
+      "checked": "上油气交易中心、广东国资、中国石油、国家发改委",
+      "admitted": [
+        "E02",
+        "E07",
+        "E08"
+      ],
+      "excluded_or_limited": "潜江/安平图文公告与此前高度重复，不作为独立新增；惠州开工旧，采用更新数据；国家发改委12月24日旧数据。"
+    },
+    {
+      "channel": "B",
+      "checked": "生意社、LNG日评、期货行业报告",
+      "admitted": [
+        "E03"
+      ],
+      "excluded_or_limited": "Mysteel原文不可读；不采摘要报价及未经授权供应商数据。"
+    },
+    {
+      "channel": "E",
+      "checked": "按实质缺口补充CME报道、EIA及重庆交易中心",
+      "admitted": [],
+      "excluded_or_limited": "日期不满足固定窗或仅动态页面，未发现可确认权利的指定合约数据。"
+    }
+  ],
+  "expert_signal_priority_ranking": [
+    {
+      "rank": 1,
+      "evidence": [
+        "E04",
+        "E05"
+      ],
+      "reason": "现实LNG运输流向变化"
+    },
+    {
+      "rank": 2,
+      "evidence": [
+        "E02",
+        "E07"
+      ],
+      "reason": "国内LNG实际经营及运力服务"
+    },
+    {
+      "rank": 3,
+      "evidence": [
+        "E01",
+        "E06"
+      ],
+      "reason": "期货会话与换月方向"
+    },
+    {
+      "rank": 4,
+      "evidence": [
+        "E03",
+        "E08",
+        "E09"
+      ],
+      "reason": "燃料挂牌、供给实绩及跨年需求预期"
+    }
+  ],
+  "candidate_files_sha256": {
+    "public_core.md": "57b03ed84c9667dead273bb6e13ed72c598aa7826fcb60e92a5733c6a9c62917",
+    "evidence.json": "fdf65fee362037d00d045a7f669cb756d5e5ec9eed2e5e5dbfac0b31ee5bdc4b",
+    "evidence_ledger_v2_2026-12-30.csv": "0f0b6ac10e1e3a83ee866770e089dc50064f7083ce173f06afb098fae2785d7f"
+  },
+  "native_gate_execution": {
+    "v4": {
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "b95a288ba707f50a18dbed59e148e1daafb09aba0c923a8c48cfa68cc2db0914"
+    },
+    "policy": {
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "300c9131e67bac9ee4a19c20877dcfe75c4c0ea138562c0ee5de6add7469e0de"
+    },
+    "citation": {
+      "status": "PASS",
+      "receipt": "inline.json",
+      "receipt_sha256": "8e5cd444e75766b4b167da0d50b857ddf156a832b6291d38197bf8b0b7509d85"
+    },
+    "evidence": {
+      "status": "PASS",
+      "receipt": "evidence_gate.json",
+      "receipt_sha256": "68707d5338eb28fd240016b899e929e061ac022747765d438bb752bc040baf78"
+    },
+    "temporal": {
+      "status": "PASS",
+      "receipt": "temporal.log",
+      "receipt_sha256": "0809dbd52655e77462af7fa116e1ecbcc881a0d7985f4abdc14d45bd9bbd6458"
+    },
+    "content": {
+      "status": "PASS",
+      "receipt": "content.log",
+      "receipt_sha256": "c533206cfb66d1f045ef92a2e673b16a59614bf78b75c82b345d29c8d9deff02"
+    },
+    "numeric": {
+      "status": "PASS",
+      "receipt": "numeric.log",
+      "receipt_sha256": "58c1bd1a3bbcca3705d32c51dcb6c07f24415519507ffdd78ba3e451bf226444"
+    },
+    "reader_static": {
+      "status": "PASS",
+      "receipt": "static.json",
+      "receipt_sha256": "6d0a18c5cff6ebee13e95387ae17a693eafbc5200d6e2c322cdf25afd0510e19"
+    },
+    "reader_inline": {
+      "status": "PASS",
+      "receipt": "inline_html.json",
+      "receipt_sha256": "63d6e04b12ebbeb29b7fb6ea2e536d3d70ccb78304c4d2639d3848ebe4d32a6b"
+    }
+  },
+  "inline_citation_gate_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "policy_drift_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "numeric_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "encoding_integrity_status": "PASS",
+  "window_status": "PASS",
+  "strict_v2_ledger_status": "PASS",
+  "evidence_status": "PASS",
+  "source_identity_gate_status": "PASS_V2",
+  "encoding_check_scope": "现行V4四件套实读UTF8；legacy V3 sources/quality_check文件非现行交付。",
+  "visual_risk_review": {
+    "disposition": "INHERITED_LOW_RISK_DAILY",
+    "target_day_desktop": "NOT_RUN",
+    "target_day_mobile": "NOT_RUN",
+    "comparator": "2026-12-29",
+    "native_static_status": "PASS",
+    "target_html_sha256": "7d73bf0ee58503ade14e0db3208f48e8471daa731202dad94405c906063d07ee",
+    "approved_css_sha256": "c8ac8659b396547b6ada3b7128e86813b984dcdd51d1fc0ed2879a88de5a26ab",
+    "renderer_sha256": "e52d1af516768914dc081c91aab51e7c325a330713324bd82719bdbc745a2cba",
+    "visual_release_manifest_sha256": "7ac338d475b7d48f5216cb54077fad2238e111a9b19ae62ca74415d488e2379a",
+    "reason": "静态75项PASS；两日同h2/ul数量，目标h3及p数量更少，最大段长268<272，无表无图，无新组件，沿用批准CSS及renderer；未实际运行目标浏览器。"
+  },
+  "wind_research": {
+    "queries": 0,
+    "result": "NO_NEW_QUERY_PUBLIC_SOURCE_SCAN",
+    "points": "UNKNOWN",
+    "public_wind_data": false
+  }
+}
