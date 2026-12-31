@@ -1,0 +1,232 @@
+{
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "work_may_rewrite": false,
+  "target_date": "2026-12-31",
+  "window_start": "2026-12-30T10:00:00+08:00",
+  "window_end": "2026-12-31T10:00:00+08:00",
+  "scheduled_for": "2026-12-31T10:30:00+08:00",
+  "scheduled_for_utc": "2026-12-31T02:30:00Z",
+  "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
+  "production_provenance": "DOT_NATURAL_1030_20261231",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_queue_eligible": false,
+  "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
+  "authority_version": 167,
+  "producer_authority_version": 167,
+  "authority_file_id": "file_00000000ae5492a7b8b0a5f32f99e1fa",
+  "authority_sha256": "1fd71e3df4d12c153346667487f147b94cfe735c4b8d0d66d3423f13746c8769",
+  "producer_authority_sha256": "1fd71e3df4d12c153346667487f147b94cfe735c4b8d0d66d3423f13746c8769",
+  "authority_pointer_sha256": "2a7d975f8bc986326ed132acaad112e50d5afd5c2bf0aded66854e225b309876",
+  "authority_policy_sha256": "ed69573e48d0daedd1b899ab2d6cf15880f37705f88b44b1a9d2ca26715f9905",
+  "public_contract_sha256": "64770bf24f1280d11060d6a905a659241d5e483109fc8c3e34195a8264fc48f6",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "inline_clickable_evidence_count": 45,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "signal_card_count": 4,
+  "cjk_characters_actual": 2872,
+  "executive_cjk_actual": 174,
+  "key_signal_cjk_actual": 1436,
+  "china_chain_cjk_actual": 159,
+  "global_energy_cjk_actual": 164,
+  "industry_operator_cjk_actual": 155,
+  "signal_card_cjk_actual": [
+    364,
+    342,
+    381,
+    337
+  ],
+  "ledger_column_count": 43,
+  "ledger_row_count": 7,
+  "evidence_record_count": 7,
+  "source_url_count_distinct": 7,
+  "window_eligible_unique_source_count": 7,
+  "window_eligible_evidence_record_count": 7,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "source_matrix_status": "PASS_WITH_DISCLOSED_GAPS",
+  "guessed_url_count": 0,
+  "unverified_external_source_count": 0,
+  "unverified_source_count": 0,
+  "frozen_at": "2026-12-31T02:37:28.481561+00:00",
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "consumer_status": "PENDING",
+  "reader_status": "PENDING",
+  "post_run_self_audit_status": "PENDING_GITHUB_EXACT_READBACK",
+  "unsupported_core_claims": 0,
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "新华社、WSJ、欧洲TTF/NBP报道",
+      "admitted": [
+        "E01",
+        "E05"
+      ],
+      "excluded_or_limited": "指定交割月会话方向；欧洲近月缺完整观察时点及权利，不用数值。"
+    },
+    {
+      "channel": "D",
+      "checked": "EIA WPSR归档及官方日程、海洋天气公报、航运报道",
+      "admitted": [
+        "E02",
+        "E06"
+      ],
+      "excluded_or_limited": "EIA政府自有统计按公布日程；海洋实况非封航；Edison原声明12月18日，Seatrium原公告12月29日，均不作当窗新增。"
+    },
+    {
+      "channel": "A",
+      "checked": "央视网、国家管网媒体聚焦全文、交易中心、发改委",
+      "admitted": [
+        "E03"
+      ],
+      "excluded_or_limited": "央视原页标题/时点与管网转载全文交叉；重庆成交仅日期、权利未确认；发改委政策12月29日，新增资金公告未确认精确时分。"
+    },
+    {
+      "channel": "B",
+      "checked": "金投收盘、上海燃料油报价、生意社LNG及隆众",
+      "admitted": [
+        "E04",
+        "E07"
+      ],
+      "excluded_or_limited": "只采用方向，未分发专有价格；同花顺转载打不开正文。"
+    },
+    {
+      "channel": "E",
+      "checked": "EIA再使用政策、重庆交易中心、国内外同口径价格原源补检",
+      "admitted": [],
+      "excluded_or_limited": "未取得合格指定合约与逐票成交，不用代理；Wind未重复取数。"
+    }
+  ],
+  "expert_signal_priority_ranking": [
+    {
+      "rank": 1,
+      "evidence": [
+        "E01",
+        "E02"
+      ],
+      "reason": "官方油品供需库存新数据及原油会话"
+    },
+    {
+      "rank": 2,
+      "evidence": [
+        "E04",
+        "E07"
+      ],
+      "reason": "国内液态燃料实货报价与盘面差异"
+    },
+    {
+      "rank": 3,
+      "evidence": [
+        "E03"
+      ],
+      "reason": "国内接收站实际调峰及接卸"
+    },
+    {
+      "rank": 4,
+      "evidence": [
+        "E05",
+        "E06"
+      ],
+      "reason": "新近月美国气与实际海洋天气"
+    }
+  ],
+  "candidate_files_sha256": {
+    "public_core.md": "fdd92f0a5e40827e1b3928aeaae6812980b6cde86c81c24e53fd2ea7672fc4bc",
+    "evidence.json": "39078afd25a8686a7c63603a0643113184a25a21bc137dc161b084e7759cd043",
+    "evidence_ledger_v2_2026-12-31.csv": "cde8eac960727baaefcf37cbee2eb712b025782a8415d4b7cf889d15654956bd"
+  },
+  "native_gate_execution": {
+    "v4": {
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "895467ce1610e0f554dc99468102d9be979fb86394001a4c38024ecaffde4e69"
+    },
+    "policy": {
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "938ca36381aed0eb0cc8cfb6d4d907d5aeee48f35d7f6e6d197e590478cc2a29"
+    },
+    "identity": {
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "af5e8afee775ee23b9b39ccff8641beaa8240ed7c55840b9f7f23aa7af634c05"
+    },
+    "citation": {
+      "status": "PASS",
+      "receipt": "inline.json",
+      "receipt_sha256": "322b9709f9d1de73f28db1a670c240b71a7ecd70da163bd9055a3f1a0e5bc49c"
+    },
+    "evidence": {
+      "status": "PASS",
+      "receipt": "evidence_gate.json",
+      "receipt_sha256": "7b6dcf71fa61113e33b0972b5491de7578b7f1e5b52998dd456bb64584b47e25"
+    },
+    "temporal": {
+      "status": "PASS",
+      "receipt": "temporal.log",
+      "receipt_sha256": "632e87a778d3af47689aeec49662a531ec4bd69d6f5de57a479c0e6927f836d0"
+    },
+    "content": {
+      "status": "PASS",
+      "receipt": "content.log",
+      "receipt_sha256": "e3751f7ff730dbde144540d8f9b54bcd923c940a701076c2231a4cdfd2c0cfb0"
+    },
+    "numeric": {
+      "status": "PASS",
+      "receipt": "numeric.log",
+      "receipt_sha256": "61d9cf3130da8c98a091d1d305979595161579ed6efdf9a76cfc4b1de1393182"
+    },
+    "reader_static": {
+      "status": "PASS",
+      "receipt": "static.json",
+      "receipt_sha256": "30d7ce64700818096b8cdd9c17a39981d33bcf948b7ee86911de4fd065d1225d"
+    },
+    "reader_inline": {
+      "status": "PASS",
+      "receipt": "inline_html.json",
+      "receipt_sha256": "4913173fb15ea013ad15c0600c80af77d75b78ce8fe992bbf6bec335e6a5fb6e"
+    }
+  },
+  "inline_citation_gate_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "policy_drift_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "numeric_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "encoding_integrity_status": "PASS",
+  "window_status": "PASS",
+  "strict_v2_ledger_status": "PASS",
+  "evidence_status": "PASS",
+  "source_identity_gate_status": "PASS_V2",
+  "encoding_check_scope": "现行V4四件套实读UTF8；legacy V3 sources/quality_check文件非现行交付。",
+  "visual_risk_review": {
+    "disposition": "INHERITED_LOW_RISK_DAILY",
+    "target_day_desktop": "NOT_RUN",
+    "target_day_mobile": "NOT_RUN",
+    "comparator": "2026-12-30",
+    "native_static_status": "PASS",
+    "target_html_sha256": "dd0e20e3f13007cf6960d396c097c7db786ea563034a8c9801824f4bd5dd9486",
+    "approved_css_sha256": "c8ac8659b396547b6ada3b7128e86813b984dcdd51d1fc0ed2879a88de5a26ab",
+    "renderer_sha256": "e52d1af516768914dc081c91aab51e7c325a330713324bd82719bdbc745a2cba",
+    "visual_release_manifest_sha256": "7ac338d475b7d48f5216cb54077fad2238e111a9b19ae62ca74415d488e2379a",
+    "reason": "静态门禁PASS；两日h2、h3、ul、p数量分别同为10、5、3、15，目标最大段260<268，无表无图，无新组件，沿用批准CSS及renderer；未实际运行目标浏览器。"
+  },
+  "wind_research": {
+    "queries": 0,
+    "result": "NO_NEW_QUERY_PUBLIC_SOURCE_SCAN",
+    "points": "UNKNOWN",
+    "public_wind_data": false
+  }
+}
