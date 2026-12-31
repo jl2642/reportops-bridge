@@ -4,12 +4,12 @@
   "window_end": "2026-12-31T10:00:00+08:00",
   "scheduled_for": "2026-12-31T10:30:00+08:00",
   "started_at": "2026-12-31T02:30:00Z",
-  "status": "RESEARCH_IN_PROGRESS",
+  "status": "SUCCESS",
   "authority_version": 167,
   "authority_file_id": "file_00000000ae5492a7b8b0a5f32f99e1fa",
   "authority_sha256": "1fd71e3df4d12c153346667487f147b94cfe735c4b8d0d66d3423f13746c8769",
   "research_checkpoint": {
-    "status": "VERIFIED_RESEARCH_CHECKPOINT",
+    "status": "P1_FROZEN_AND_READ_BACK",
     "verified_sources": [
       {
         "id": "E01",
@@ -295,5 +295,33 @@
     "points": "UNKNOWN",
     "public_wind_data": false
   },
-  "work_may_rewrite": false
+  "work_may_rewrite": false,
+  "formal_queue_state": "ELIGIBLE",
+  "queue_for_12_30_work": true,
+  "production_receipt": {
+    "candidate_commit": "07f3dc39f7f067818920df6e119b048587292d66",
+    "raw_byte_readback": "PASS_8_OF_8_COMMIT_AND_MAIN_EXACT",
+    "files": [
+      {
+        "file": "public_core.md",
+        "sha256": "fdd92f0a5e40827e1b3928aeaae6812980b6cde86c81c24e53fd2ea7672fc4bc"
+      },
+      {
+        "file": "evidence.json",
+        "sha256": "39078afd25a8686a7c63603a0643113184a25a21bc137dc161b084e7759cd043"
+      },
+      {
+        "file": "evidence_ledger_v2_2026-12-31.csv",
+        "sha256": "cde8eac960727baaefcf37cbee2eb712b025782a8415d4b7cf889d15654956bd"
+      },
+      {
+        "file": "manifest.json",
+        "sha256": "2f51a99d1a74a0df83e9d1385d44ae34bfceee70972657a03f9131447bdc2d2b"
+      }
+    ],
+    "native_gate": "PUBLIC_V4_NATIVE_CONTENT_IDENTITY_EVIDENCE_TEMPORAL_PASS",
+    "cjk_characters": 2872,
+    "records": 7
+  },
+  "finished_at": "2026-12-31T02:38:09.072Z"
 }
