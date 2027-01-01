@@ -10,7 +10,7 @@ Daily answers: **固定窗口内出现了哪些新的、可验证、且对能源
 
 ## Runtime role
 
-10:15 Asia/Shanghai Scheduled Chat is the Daily continuity/editorial controller. 12:30 Work is the downstream formal reconciler/promoter/single-site publisher and must not redo public-web research or rewrite an Accepted public core.
+The existing ReportOps unified operating task starts or resumes at 10:30 and 13:30 Asia/Shanghai; it inherits the Producer and Consumer responsibilities and all gates from the pinned Authority. The retired scheduled Chat/Work roles are not restarted. Never redo accepted public-web research or rewrite an Accepted public core.
 
 Before production, pin one formal Authority version/immutable file_id, hash the ZIP and read internal CURRENT_POINTER.json for Current. CURRENT_PUBLIC and status/latest are repairable mirrors only. Produce target D first and register historical candidates for the Consumer. If Authority cannot be pinned, fail closed instead of selecting formal Current from external Pointer or GitHub.
 
@@ -28,7 +28,7 @@ Every external CORE/MATERIAL Evidence record used in narrative must have a click
 
 ## Expert signal-priority gate — BLOCKING
 
-Before selecting 3–5 cards, rank eligible evidence by physical/economic impact, magnitude, China/Asia relevance, incremental information and actionability.
+Before selecting 1–5 independently material cards (one on a quiet day when justified), rank eligible evidence by physical/economic impact, magnitude, China/Asia relevance, incremental information and actionability.
 
 ## Exact V4 machine composition — BLOCKING
 
@@ -41,7 +41,7 @@ The public runtime must load all Daily numerical depth thresholds from `runtime/
 That file is only a public-safe mirror of the machine Authority inside ReportOps:
 `scripts/product/PRODUCT_FINAL_COMPOSITION_POLICY_V4.json`.
 
-10:15 Chat must not maintain an independent governing threshold table in its prompt or prose. 12:30 Work must compute the public subset from the current Authority package and verify the mirror `public_contract_sha256`. Any mismatch is `RUNTIME_CONTRACT_VERSION_DRIFT` and is fail-closed until deterministically reconciled.
+The active Producer must not maintain an independent governing threshold table in its prompt or prose. The Consumer must compute the public subset from the pinned current Authority package and verify the mirror `public_contract_sha256`. Any mismatch is `RUNTIME_CONTRACT_VERSION_DRIFT` and is fail-closed until deterministically reconciled.
 
 Qualitative blocking requirements remain: explicit falsifier/counterevidence, explicit next-verification/trigger set, governed DATA_GAP boundary, strong claims with evidence + boundary, exact structure, privacy, Evidence and fixed-window compliance.
 

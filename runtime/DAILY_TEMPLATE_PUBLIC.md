@@ -13,7 +13,7 @@ language: zh-CN
 
 每个核心事实/判断链的事实端至少含一个正文内可点击Evidence链接。
 
-<!-- KEY_SIGNAL_CARDS:3-5 -->
+<!-- KEY_SIGNAL_CARDS:1-5 -->
 ## 2. 今日关键信号
 
 ### 信号卡1
