@@ -1,0 +1,214 @@
+{
+  "schema_version": "REPORTOPS_DAILY_MANIFEST_V1_5_SINGLE_SITE",
+  "execution_mode": "DOT_SCHEDULED_PRODUCTION",
+  "producer_status": "PUBLIC_CORE_ACCEPTED",
+  "product_status": "PRODUCER_CANDIDATE_PENDING_WORK",
+  "work_may_rewrite": false,
+  "target_date": "2027-01-02",
+  "window_start": "2027-01-01T10:00:00+08:00",
+  "window_end": "2027-01-02T10:00:00+08:00",
+  "scheduled_for": "2027-01-02T10:30:00+08:00",
+  "scheduled_for_utc": "2027-01-02T02:30:00Z",
+  "original_scheduled_run_status": "DOT_1030_NATURAL_PRODUCER",
+  "production_provenance": "DOT_NATURAL_1030_20270102",
+  "formal_status": "NOT_FORMALLY_PROMOTED",
+  "formal_queue_eligible": false,
+  "formal_queue_state_at_freeze": "FROZEN_AWAITING_DOUBLE_RAW_BYTE_READBACK",
+  "authority_version": 173,
+  "producer_authority_version": 173,
+  "authority_file_id": "file_00000000bf7891fda2bb110157441b62",
+  "authority_sha256": "299e1a83416efc5f4b4dad6a20b5c51904bdf4e65f4f1c7290db615150b187d0",
+  "producer_authority_sha256": "299e1a83416efc5f4b4dad6a20b5c51904bdf4e65f4f1c7290db615150b187d0",
+  "authority_pointer_sha256": "42039081b051cc39a786e911285ab5b44decb102c1f45f0d63fb4b5f51a1ba98",
+  "authority_policy_sha256": "1df0ec4fb363e735554949a6f545fee1a3d099b14018af80ff731fc80eb9a50c",
+  "public_contract_sha256": "75078d75bcf947f09584fd98e05467477477cf984af191b6481a6d5684c24a2a",
+  "policy_mirror_authority_policy_sha256_match": true,
+  "policy_mirror_public_contract_sha256_match": true,
+  "inline_clickable_evidence_count": 10,
+  "plain_unlinked_evidence_marker_count": 0,
+  "source_appendix_only_citation_count": 0,
+  "signal_card_count": 2,
+  "cjk_characters_actual": 1326,
+  "executive_cjk_actual": 104,
+  "key_signal_cjk_actual": 542,
+  "china_chain_cjk_actual": 97,
+  "global_energy_cjk_actual": 55,
+  "industry_operator_cjk_actual": 72,
+  "signal_card_cjk_actual": [
+    246,
+    290
+  ],
+  "ledger_column_count": 43,
+  "ledger_row_count": 3,
+  "evidence_record_count": 3,
+  "source_url_count_distinct": 3,
+  "window_eligible_unique_source_count": 3,
+  "window_eligible_evidence_record_count": 3,
+  "expert_signal_priority_status": "PASS_EDITORIAL_RANKING",
+  "source_matrix_status": "PASS_WITH_DISCLOSED_GAPS",
+  "guessed_url_count": 0,
+  "unverified_external_source_count": 0,
+  "unverified_source_count": 0,
+  "frozen_at": "2027-01-02T02:37:01.993Z",
+  "canonical_mutation_performed": false,
+  "site_publication_performed": false,
+  "formal_promotion_performed": false,
+  "consumer_status": "PENDING",
+  "reader_status": "PENDING",
+  "post_run_self_audit_status": "PENDING_GITHUB_EXACT_READBACK",
+  "unsupported_core_claims": 0,
+  "source_matrix": [
+    {
+      "channel": "C",
+      "checked": "欧盟元旦报道、印度当日市场反应、原油跨年调查",
+      "admitted": [
+        "E01",
+        "E02"
+      ],
+      "excluded_or_limited": "旧政策、公司原通知不当新发布；旧原油收盘出窗，证券价格不刊数值。"
+    },
+    {
+      "channel": "D",
+      "checked": "EIA库存、GIE与全球货流",
+      "admitted": [],
+      "excluded_or_limited": "已披露EIA库存不属于本窗，未取得当窗独立实际船货。"
+    },
+    {
+      "channel": "A",
+      "checked": "交易中心、海洋天气公报",
+      "admitted": [
+        "E03"
+      ],
+      "excluded_or_limited": "旧公告、仅日期或挂牌不当成交。天气不等于实际延误。"
+    },
+    {
+      "channel": "B",
+      "checked": "CP与国内LNG/LPG市场信息",
+      "admitted": [],
+      "excluded_or_limited": "CP旧公告、价格权利不明；1/1早间基准价出窗。"
+    },
+    {
+      "channel": "E",
+      "checked": "欧盟理事会原政策、专业补证",
+      "admitted": [],
+      "excluded_or_limited": "原政策旧，仅用语义核证；Wind零查询。"
+    }
+  ],
+  "expert_signal_priority_ranking": [
+    {
+      "rank": 1,
+      "evidence": [
+        "E01"
+      ],
+      "reason": "欧盟政策到期、实际贸易流重排"
+    },
+    {
+      "rank": 2,
+      "evidence": [
+        "E02"
+      ],
+      "reason": "印度新市场反应与替代接收能力及合同风险"
+    },
+    {
+      "rank": 3,
+      "evidence": [
+        "E03"
+      ],
+      "reason": "新增天气实况，未证明实际延误，简报不拆卡"
+    }
+  ],
+  "inline_citation_gate_status": "PASS",
+  "exact_v4_machine_structure_status": "PASS",
+  "v4_public_depth_gate_status": "PASS",
+  "policy_drift_status": "PASS",
+  "temporal_integrity_status": "PASS",
+  "numeric_integrity_status": "PASS",
+  "content_integrity_status": "PASS",
+  "data_gap_boundary_status": "PASS",
+  "privacy_status": "PASS",
+  "evidence_claim_role_status": "PASS",
+  "evidence_support_alignment_status": "PASS",
+  "source_binding_status": "PASS",
+  "producer_self_audit_status": "PASS",
+  "encoding_integrity_status": "PASS",
+  "window_status": "PASS",
+  "strict_v2_ledger_status": "PASS",
+  "evidence_status": "PASS",
+  "source_identity_gate_status": "PASS_V2",
+  "encoding_check_scope": "正文、证据及ledger实际UTF-8核对，三条当窗证据逐项实读",
+  "visual_risk_review": {
+    "disposition": "INHERITED_LOW_RISK_DAILY",
+    "target_day_desktop": "NOT_RUN",
+    "target_day_mobile": "NOT_RUN",
+    "comparator": "2027-01-01",
+    "native_static_status": "PASS",
+    "target_html_sha256": "3c808672954f140982939f301eae6666ec73fbb34f366840f4b5d807234fd9ec",
+    "approved_css_sha256": "c8ac8659b396547b6ada3b7128e86813b984dcdd51d1fc0ed2879a88de5a26ab",
+    "renderer_sha256": "e52d1af516768914dc081c91aab51e7c325a330713324bd82719bdbc745a2cba",
+    "visual_release_manifest_sha256": "7ac338d475b7d48f5216cb54077fad2238e111a9b19ae62ca74415d488e2379a",
+    "reason": "相同renderer/CSS/批准基线，静态PASS；与前日Reader对比无新增标签、class、表格或内联样式，正文更短。未运行本期浏览器。"
+  },
+  "wind_research": {
+    "queries": 0,
+    "result": "NO_NEW_QUERY_PUBLIC_SOURCE_SCAN",
+    "points": "UNKNOWN",
+    "public_wind_data": false
+  },
+  "candidate_files_sha256": {
+    "public_core.md": "272ef63e19a9e2629be396141d21938e9c7d0d7bfa400ede1c4d09711c28d1a3",
+    "evidence.json": "fb283894eff66f41e4bdae5e409a63b94813aa2d90f9f821d0b00d2c7c01868e",
+    "evidence_ledger_v2_2027-01-02.csv": "5d1fa55818084a391ef2ea761a1c2a169d174d55909673fd776f0620098c4413"
+  },
+  "native_gate_execution": {
+    "v4": {
+      "status": "PASS",
+      "receipt": "v4.json",
+      "receipt_sha256": "76478ce2282384c7d3095c0bcb2eedf014c2c9e7f6f630635e7e5898f33305c2"
+    },
+    "policy": {
+      "status": "PASS",
+      "receipt": "policy.json",
+      "receipt_sha256": "e5d2c87a4e72b05af970449544ba0bb04e7d9bffa6c2ad4d61ca14b1b7573380"
+    },
+    "identity": {
+      "status": "PASS",
+      "receipt": "identity.json",
+      "receipt_sha256": "be99136b5a189fb53c8eb2360157160a08a75dedfb0f3c8ccba2ded6a8901ab8"
+    },
+    "citation": {
+      "status": "PASS",
+      "receipt": "citation.json",
+      "receipt_sha256": "184b8be4cc04eb39f4dc252901b2c04a610e288c4c283c3a4d3e9f25bc481630"
+    },
+    "evidence": {
+      "status": "PASS",
+      "receipt": "evidence_gate.json",
+      "receipt_sha256": "d9ff10622b4cc98f836dd719be29239d1e3c4ae0ea18a7d4084eae40d9ee23d4"
+    },
+    "temporal": {
+      "status": "PASS",
+      "receipt": "temporal.log",
+      "receipt_sha256": "4ef64118c0b4242160adda1137a1c660c2c1b1d25453940fdaf3c63c9fe1808b"
+    },
+    "content": {
+      "status": "PASS",
+      "receipt": "content.log",
+      "receipt_sha256": "d65087b1e055f2a12a084c9a4a6468b18aa1b68cc98770e9dc3f753e47fb1496"
+    },
+    "numeric": {
+      "status": "PASS",
+      "receipt": "numeric.log",
+      "receipt_sha256": "e1c1983a31be9a991d5f0356055c04b6bad398156f1cc2c41357a106014a5933"
+    },
+    "reader_static": {
+      "status": "PASS",
+      "receipt": "reader_static.json",
+      "receipt_sha256": "d9a47c5c5b3e6378e911f152c2bbd90cfe3f8b49c59ada91f5d2fe707393523d"
+    },
+    "reader_inline": {
+      "status": "PASS",
+      "receipt": "html_citation.json",
+      "receipt_sha256": "cb7ce43c4e3eb1c566a792e28a8d0bc781d33afe70cdce8207e1fdf36d3c5af8"
+    }
+  }
+}
