@@ -52,7 +52,7 @@
   "public_site_version": 175,
   "public_site_status": "SITE_PUBLISHED",
   "manifest_reconciliation_status": "FROZEN_PRODUCER_MANIFEST_RETAINED__FORMAL_STATE_FROM_V174",
-  "metadata_freshness": "PASS_V174_13_CHECKS",
+  "metadata_freshness": "PASS_V176_13_CHECKS",
   "state_consistency_pointer_sha256": "4d95af757ef89a36abbe227ad116661250717506a7e91ec913954e2a051233b1",
   "failure_stage": null,
   "failure_reason": null,
@@ -61,7 +61,7 @@
   "queue_remaining": [],
   "pending_product": null,
   "manual_intervention_required": false,
-  "authority_package_sha256": "68170e5b02c0fd5d1af925ece32f0e2bc595525a17203c882de7ad5f7d0dfe5b",
+  "authority_package_sha256": "a9f5c93cfa16dc6488a2056c36f1f0041c2ebc70172b26135c5ec56443045f2c",
   "queue_initial": [
     "2026-12-30"
   ],
@@ -172,11 +172,11 @@
   "public_daily_2026_09_30_download_sha256": "c9cb876285ccf713b651bfc8b551c2fad8525e7149979fc6388ceb507724014d",
   "public_daily_2026_10_01_download_sha256": "98851fc1d8897fd2402c53b9e457a31e1cbc4136c48f4c2f58b5574289e18725",
   "authority_sha_runtime_reconciliation": {
-    "authority": "68170e5b02c0fd5d1af925ece32f0e2bc595525a17203c882de7ad5f7d0dfe5b",
-    "sidecar": "68170e5b02c0fd5d1af925ece32f0e2bc595525a17203c882de7ad5f7d0dfe5b",
+    "authority": "a9f5c93cfa16dc6488a2056c36f1f0041c2ebc70172b26135c5ec56443045f2c",
+    "sidecar": "a9f5c93cfa16dc6488a2056c36f1f0041c2ebc70172b26135c5ec56443045f2c",
     "status": "PASS"
   },
-  "runtime_sync_status": "V174_DAILY_20270102_FORMAL__SITE_V175",
+  "runtime_sync_status": "V176_RESEARCH_ONLY__SITE_V175_UNCHANGED",
   "recovery_provenance_2026_10_02": {
     "mode": "BOUNDED_INTERACTIVE_CONTINUITY_RECOVERY",
     "original_scheduled_run_observed": true,
@@ -277,7 +277,7 @@
   "monthly_2026_09_exact_source_status": "PASS__LIBRARY_CHAT_FINAL_R3_PRESERVED",
   "current_daily_canonical": "2027-01-02",
   "current_quarterly_public": "2026-Q4",
-  "library_sidecar_sha256": "68170e5b02c0fd5d1af925ece32f0e2bc595525a17203c882de7ad5f7d0dfe5b",
+  "library_sidecar_sha256": "a9f5c93cfa16dc6488a2056c36f1f0041c2ebc70172b26135c5ec56443045f2c",
   "stale_views": [],
   "candidate_2026_10_05": {
     "product_status": "PUBLIC_CORE_ACCEPTED_PENDING_WORK",
@@ -484,7 +484,7 @@
   "public_daily_2026_10_14_download_sha256": "7198e935f91376c06aad940c241be3066617a338a4e6977e3edacd42295927fd",
   "public_daily_2026_10_15_download_sha256": "85bf61157397670325c5c7cfb7853e1436f69c99efacad464ceb55678954b00b",
   "authority_sha_runtime_reconciliation_status": "PASS",
-  "current_derived_views_status": "PASS_15_OF_15_EXACT_LIBRARY_MIRRORS_V174",
+  "current_derived_views_status": "PASS_15_OF_15_EXACT_LIBRARY_MIRRORS_V176",
   "producer_automation_status": "UNATTENDED_RELIABILITY_NOT_ACCEPTED",
   "public_daily_2026_10_16_download_sha256": "5ee3f31227ba541f8e3b79a6045c5f25dd13d9c066322327bbf7354b366896ba",
   "public_daily_2026_10_17_download_sha256": "c5da3880a3439a600d27939eaa94df9cfdaf21687fc640813ca552e8073db5e0",
@@ -651,9 +651,9 @@
   "current_run_authority_sha256": "299e1a83416efc5f4b4dad6a20b5c51904bdf4e65f4f1c7290db615150b187d0",
   "current_run_pointer_sha256": "42039081b051cc39a786e911285ab5b44decb102c1f45f0d63fb4b5f51a1ba98",
   "stability_status": "LONG_TERM_STABILITY_NOT_ACCEPTED",
-  "external_mirror_readback_status": "PASS_15_OF_15_EXACT",
+  "external_mirror_readback_status": "PASS_15_OF_15_EXACT_LIBRARY_MIRRORS_V176",
   "stable_operation_status": "NATURAL_RUN_ACCEPTANCE_PENDING",
-  "derived_state_completeness_status": "PASS_15_OF_15_EXACT_LIBRARY_MIRRORS_V174",
+  "derived_state_completeness_status": "PASS_15_OF_15_EXACT_LIBRARY_MIRRORS_V176",
   "correction_backlog_status": "HISTORICAL_DAILY_AND_SITE_BACKLOG_ZERO_AS_OF_2026_11_13",
   "site_source_preparation": {
     "status": "PUSHED_AND_PACKAGED_SAME_ORIGINAL_SITE",
@@ -4455,7 +4455,7 @@
   "producer_self_audit_status": "PASS",
   "producer_handoff_note": "11/26 manual recovery four-file candidate ready; prior 11/25/W47 formal records must be idempotently checked against latest Authority and actual Site; do not re-promote. Original 10:15 failure preserved; not unattended success.",
   "current_annual": "NO_FORMAL_2026_PRODUCT",
-  "library_mirror_sync_status": "PASS_15_OF_15",
+  "library_mirror_sync_status": "PASS_15_OF_15_EXACT_LIBRARY_MIRRORS_V176",
   "library_mirror_pending_views": [],
   "library_mirror_sync_updated_at": "2027-01-01T12:50:07.617Z",
   "pointer_sha256": "42039081b051cc39a786e911285ab5b44decb102c1f45f0d63fb4b5f51a1ba98",
